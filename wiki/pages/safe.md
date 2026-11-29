@@ -3,7 +3,7 @@ title: "Safe (smart-contract multisig)"
 category: technology
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-11-29
 ---
 
 # Safe
@@ -23,11 +23,14 @@ spending limits and time locks enforced by the chain.
 ## How it fails
 
 Signers trust a front end; a malicious UI or blind signing drains funds.
-Owners and modules are public.
+Owners and modules are public. A module path can drain without any owner
+signature when the policy is too wide — see
+[smart-contract-vaults](smart-contract-vaults.md) for the 16 Nov 2026
+Roles-policy drain.
 
 ## Related
 
-[erc-4337](erc-4337.md) · [session-keys](session-keys.md) · [threshold-custody](threshold-custody.md)
+[erc-4337](erc-4337.md) · [session-keys](session-keys.md) · [smart-contract-vaults](smart-contract-vaults.md) · [threshold-custody](threshold-custody.md)
 
 ## Sources
 

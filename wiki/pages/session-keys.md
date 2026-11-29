@@ -3,7 +3,7 @@ title: "Session keys and spending permissions"
 category: technology
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-11-29
 ---
 
 # Session keys
@@ -26,7 +26,7 @@ verify correctly but still authorise the wrong thing
 
 ## Related
 
-[erc-4337](erc-4337.md) · [eip-7702](eip-7702.md) · [key-encumbrance](key-encumbrance.md)
+[erc-4337](erc-4337.md) · [eip-7702](eip-7702.md) · [smart-contract-vaults](smart-contract-vaults.md) · [key-encumbrance](key-encumbrance.md)
 
 ## Sources
 

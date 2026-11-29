@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Approaches map
@@ -64,7 +64,7 @@ live in their own pages (linked as they are written).
 | Legal wrapper with no natural-person control point | theory (no such form; nearest RMI DAO LLC keeps 4 human terminators) | [legal](approaches-legal.md) §agent-custody |
 | Timelock / timed-release escrow (no hardware) | research | [crypto](approaches-crypto.md) |
 | Bearer ecash (Cashu) cold storage | production | [privacy-organ](privacy-organ.md) |
-| Smart-contract vaults with policy | production | TODO |
+| Smart-contract vaults with policy | production as a scoped rail under a separate owner; `theory` as agent-sole control | [smart-contract-vaults](smart-contract-vaults.md) — Zodiac forbids the agent being an owner; 16 Nov 2026 tx moved 4,387,188.43 USDC + 1,717,918.96 syrupUSDC because a custom role policy allowed it |
 | Distributed physical key shards | prototype | [physical](approaches-physical.md) |
 
 ## E. Economy (self-funding)

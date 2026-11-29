@@ -3,7 +3,7 @@ title: "Prompt-injection drain"
 category: attack
 status: stable
 sources: []
-updated: 2026-11-23
+updated: 2026-11-29
 ---
 
 # Prompt-injection drain
@@ -39,7 +39,7 @@ quorum signs.
 
 ## Related
 
-[bankr-grok-permission-chain](bankr-grok-permission-chain.md) · [freysa](freysa.md) · [nostr-wallet-connect](nostr-wallet-connect.md) · [lit-protocol](lit-protocol.md)
+[bankr-grok-permission-chain](bankr-grok-permission-chain.md) · [freysa](freysa.md) · [smart-contract-vaults](smart-contract-vaults.md) · [nostr-wallet-connect](nostr-wallet-connect.md) · [lit-protocol](lit-protocol.md)
 
 ## Sources
 

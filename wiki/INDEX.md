@@ -107,7 +107,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Technologies
 
-60 pages.
+61 pages.
 
 | Page | Gist |
 |---|---|
@@ -163,6 +163,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Safe (smart-contract multisig)](pages/safe.md) | The dominant smart-contract account on EVM chains (formerly Gnosis Safe): m-of-n owners, modules and guards. |
 | [Session keys and spending permissions](pages/session-keys.md) | Short-lived keys with narrow rights (which contracts, how much, until when) granted by a smart account. |
 | [Signal SVR3 (cross-vendor recovery precedent)](pages/signal-svr3.md) | Signal's Secure Value Recovery v3 splits users' backup-key secrets across enclaves on three vendors (SGX on Azure, SEV-SNP on GCP, Nitro on AWS),… |
+| [Smart-contract vaults with policy](pages/smart-contract-vaults.md) | On-chain spending policy is production, and it is not self-custody. |
 | [Tor onion services](pages/tor-onion-services.md) | A server reachable at a .onion address without revealing its IP. |
 | [Tornado Cash](pages/tornado-cash.md) | Immutable Ethereum mixer contracts. |
 | [Turnkey](pages/turnkey.md) | Wallet infrastructure that generates keys and signs only inside AWS Nitro Enclaves, with a policy engine (asset, counterparty, spend limit,… |
