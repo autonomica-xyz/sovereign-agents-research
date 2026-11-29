@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Open questions (the live backlog)
@@ -291,3 +291,19 @@ topic page + log entry when answered. The 5 structural open problems live in
   marginal revenue (Sality ≈ USD 150,000 lifetime). The first measurement would
   settle whether a conscripted fleet is a cost centre or an asset. →
   [stealth-hosting-scavenging](pages/stealth-hosting-scavenging.md)
+
+## Added 2026-11-29 (rotation, smart-contract vaults cell + watch list)
+
+- P2: **A published vault whose only owners are an agent's keys, with
+  policy-widening (`enableModule`, `addOwner`, `allowTarget`, `assignRoles`)
+  behind a Delay the hot key cannot shortcut.** None found 29 Nov. Zodiac's
+  own agent guide forbids the agent being an owner, so the production pattern
+  keeps a separate principal. First such treasury upgrades the cell from
+  `theory` toward `prototype`. → [smart-contract-vaults](pages/smart-contract-vaults.md)
+- P3: **Roles Modifier v3 mastercopy deployed** (session keys, expiring roles,
+  `WithinRatio`). Docs last updated 19 Nov 2026: in development, no
+  deployments. → [smart-contract-vaults](pages/smart-contract-vaults.md)
+- P3: **ERC-7715 or ERC-7710 leaves Draft** with a shared permission-type set.
+  Both still Draft in ethereum/ERCs on 29 Nov 2026. Live redemptions are one
+  vendor's DelegationManager, not the standard.
+  → [smart-contract-vaults](pages/smart-contract-vaults.md)
