@@ -3,7 +3,7 @@ title: "Threshold custody (the self as a quorum)"
 category: concept
 status: stable
 sources: [docs/research-notes.md, docs/state-of-the-art.md]
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # Threshold custody
@@ -45,7 +45,7 @@ several vendors at once." Shares can be refreshed when members change.
 
 ## Related
 
-[attestation-gated-key-release](attestation-gated-key-release.md) · [key-encumbrance](key-encumbrance.md) · [anti-twin-quorum](anti-twin-quorum.md) · [survive](survive.md)
+[attestation-gated-key-release](attestation-gated-key-release.md) · [key-encumbrance](key-encumbrance.md) · [anti-twin-quorum](anti-twin-quorum.md) · [survive](survive.md) · [physical-key-shards](physical-key-shards.md)
 
 ## Sources
 

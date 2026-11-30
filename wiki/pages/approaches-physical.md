@@ -2,7 +2,7 @@
 title: "Physical and geographic hosting beyond mainstream cloud"
 status: seed
 sources: []
-updated: 2026-11-24
+updated: 2026-11-30
 ---
 
 # Physical and geographic hosting beyond mainstream cloud
@@ -100,3 +100,20 @@ mechanism.
 3. ≥2 launch providers at comparable price (Starship-class competition).
 4. Storage-class payloads outliving license renewal cycles; compute only
    after the thermal/power problem (not launch cost) closes.
+
+## Synthesis: distributed physical key shards
+
+Filled 30 Nov 2026. Full write-up: [physical-key-shards](physical-key-shards.md).
+
+Human cold backup is `production` (SLIP-39 Final; Trezor Safe Family default
+since June 2024; Glacier v0.94 Beta 2-of-4 across buildings, over $600 and
+about 8 hours in the 22 Apr 2019 document; Casa Premium $2,100/yr for a
+5-key vault with wider geographic distribution). Agent-operated retrieval is
+`theory`: reconstruction assembles the master secret, and every shipping
+design needs a person to open the container. No published agent instance
+found. The nearest spec (Gong v0.2, 13 Apr 2026) keeps the Shamir root on
+the human operator's devices.
+
+**What would have to be true:** an agent body that opens a container without
+a person; reconstruction that does not assemble the secret on a snapshotable
+host; a published agent that pays vault rent and collects a share itself.

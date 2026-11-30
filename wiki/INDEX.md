@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-27 pages.
+28 pages.
 
 | Page | Gist |
 |---|---|
@@ -93,6 +93,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Location hiding](pages/location-hiding.md) | If nobody can find the organism's hosts, nobody can seize or unplug them. |
 | [Mind file (SOUL.md and constitutions)](pages/mind-file.md) | A short document the agent loads every turn that says who it is, what it values and what it is trying to do. |
 | [Open-endedness and artificial life](pages/open-endedness.md) | Open-endedness is evolution that keeps producing new, more capable forms instead of converging. |
+| [Distributed physical key shards](pages/physical-key-shards.md) | Splitting a key across buildings is a production cold backup for a human, and it is not an agent signing organ. |
 | [Rehydration (restoring the organism on a new body)](pages/rehydration.md) | Rehydration is booting the organism on a fresh host and restoring its state and keys, so the death of any one machine is not the death of the… |
 | [Remote attestation](pages/remote-attestation.md) | A signed report from the hardware stating what code runs inside a TEE and at what patch level. |
 | [Rollback protection](pages/rollback-protection.md) | An attacker who controls a host can restart an enclave from an old sealed snapshot, replaying a state in which the organism still had money or a… |

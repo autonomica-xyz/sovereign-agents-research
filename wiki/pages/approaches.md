@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Approaches map
@@ -65,7 +65,7 @@ live in their own pages (linked as they are written).
 | Timelock / timed-release escrow (no hardware) | research | [crypto](approaches-crypto.md) |
 | Bearer ecash (Cashu) cold storage | production | [privacy-organ](privacy-organ.md) |
 | Smart-contract vaults with policy | production as a scoped rail under a separate owner; `theory` as agent-sole control | [smart-contract-vaults](smart-contract-vaults.md) — Zodiac forbids the agent being an owner; 16 Nov 2026 tx moved 4,387,188.43 USDC + 1,717,918.96 syrupUSDC because a custom role policy allowed it |
-| Distributed physical key shards | prototype | [physical](approaches-physical.md) |
+| Distributed physical key shards | production as human cold backup; `theory` as agent custody | [physical-key-shards](physical-key-shards.md) — SLIP-39 ships and Trezor defaults to it; reconstruction needs a person; no agent instance found 30 Nov 2026 |
 
 ## E. Economy (self-funding)
 
