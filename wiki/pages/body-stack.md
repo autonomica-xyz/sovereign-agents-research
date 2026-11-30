@@ -2,7 +2,7 @@
 title: "Body stack: Nostr + Blossom + iroh + Mesh-LLM"
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # Nostr + Blossom + iroh as the body of a digital organism
@@ -56,6 +56,10 @@ not agent-specific:
   v1.4.0–1.5.0 (19 Nov), Mesh-LLM v0.78–v0.80.0 (16 Nov; commits through 21
   Nov). **The public mesh is live**: public.meshllm.cloud, snapshot 16
   nodes / 285.4 GB pooled / 34 models on v0.80.0.
+- **Watch 30 Nov:** npack **v0.11.6** (released 29 Nov 05:17Z; was v0.11.4
+  on 21 Nov). The 0.11.5 and 0.11.6 commits are GUI (icons, progress, fewer
+  relay re-queries), not a wire-format change. NIP-82 still absent from
+  nostr-protocol/nips.
 - Caution: **FROSTR bifrost 2.0.2** has a disclosed nonce-reuse issue (8
   Nov); the in-repo deprecation warning was added and then reverted the same
   day — verify before using FROST-over-Nostr with it.

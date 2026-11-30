@@ -3,7 +3,7 @@ title: "Signed, content-addressed code distribution"
 category: concept
 status: stable
 sources: [docs/nostr-blossom-iroh.md, docs/state-of-the-art.md]
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # Signed, content-addressed code distribution
@@ -20,7 +20,8 @@ updated: 2026-11-23
   - [nsyte-nsite](nsyte-nsite.md): NIP-5A site manifests mapping paths to
     SHA-256 blobs on [blossom](blossom.md).
   - **npack:** publisher-signed Nostr kind-9900 release events with SHA-256
-    artifacts on Blossom and kind-9901 revocations (prototype; v0.11.4 on 21 Nov).
+    artifacts on Blossom and kind-9901 revocations (prototype; v0.11.6 on 29 Nov,
+    GUI-only since v0.11.4; NIP still unregistered).
   - **ngit 3.2.0** (19 Nov): publishes its own releases to Nostr/Blossom with
     checksums; GitHub is only a mirror. Its NIP-82-style software records are
     not yet merged upstream.
