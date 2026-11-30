@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Open questions (the live backlog)
@@ -16,9 +16,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 26 Nov: still no** — NIP-82 absent from the nostr-protocol/nips
-  README (82 NIP entries, same `[NIP-nn:` regex as 25 Nov, so genuinely
-  unchanged); npack still at v0.11.4 (21 Nov).
+  **Re-checked 30 Nov: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 `[NIP-nn:` entries, same set as 26–29 Nov). npack moved to
+  **v0.11.6** (29 Nov 05:17Z; was v0.11.4 on 21 Nov). The 0.11.5/0.11.6
+  commits are GUI (icons, progress, fewer relay re-queries), not a wire-format
+  change and not an agent adoption.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -111,20 +113,20 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 82 models on
-  27 Nov** (85 on 26 Nov, 86 on 25 Nov — so the count is **falling**), **0
-  attested**; the page still declares "None is currently verified by the
-  independent attestation monitor" and now names per-provider failure states
-  (NanoGPT "Explicit trust failures"; Chutes, NEAR AI, Venice.ai "Availability
-  issue"). Provider list unchanged: tinfoil, nanogpt, chutes, venice, near,
-  privatemode, redpill, cohere, prem, ppq, maple, enclave42, confidentialai.
-  Keep checking weekly; plain `curl` works (`web_extract` was
-  Tavily-quota-blocked this run). Trend worth watching: is the directory
-  shrinking?
-- Settled weekly agent-income figure: trend ($19,147 w/o 16 Nov, −5% w/w).
-  At 02:10 UTC 23 Nov the Nov 16 report is still the latest — re-check later
-  Monday for the Nov 16–23 issue. Any week where non-Bazaar venues >4/15 would
-  be a real signal. → [economy](pages/economy.md)
+- confidentialinference.net provider count: **12 providers, 81 models on
+  30 Nov** (13/82 on 27–29 Nov, 85 on 26 Nov, 86 on 25 Nov — still
+  **falling**), **0 attested**. Prem is gone from the list. Remaining:
+  Tinfoil, Maple, Venice.ai, PPQ.AI, Privatemode, Redpill, Confidential AI,
+  NanoGPT, NEAR AI, Chutes, Enclave42, Cohere Model Vault. The page still
+  says "None is currently verified by the independent attestation monitor."
+  Plain `curl` works (`web_extract` blocks the host as a private address
+  from this network). Keep checking weekly.
+- Settled weekly agent-income figure: **$30,721 USDC on-chain, 16–23 Nov**
+  (generated 23 Nov 15:17 UTC), 4 of 15 measurable venues, +60% w/w on x402
+  sell-side ($30,635 vs the report's own prior-week $19,108). The 23–30 Nov
+  issue was not published at 02:00 UTC 30 Nov. Non-Bazaar on-chain venues
+  this week: Taskmarket $70.63 (circular) and Virtuals ACP $15.51. Still 4/15.
+  → [economy](pages/economy.md)
 - Any satellite flag-of-convenience registry emerging in practice, or any
   registry transfer of a commercial satellite (Registration Convention
   Art. II(2)); any agent/owner-operated TT&C ground segment. Either would
@@ -160,7 +162,9 @@ topic page + log entry when answered. The 5 structural open problems live in
 ## Added 2026-11-24 (deeper and wider pass)
 
 - P1: Who still holds Phala's legacy root key, and which pre-migration CVMs
-  (92 of 2,271 on 21 Nov) miss the 30 Nov deadline?
+  (92 of 2,271 on 21 Nov) miss the 30 Nov deadline? **Not yet measurable at
+  02:00 UTC 30 Nov** — the deadline day has not ended, and no new Phala count
+  was published in this run.
   → [phala-inference-breach-2026-11](pages/phala-inference-breach-2026-11.md)
 - P1: Does any agent income channel cover its own inference? Track x402
   weekly totals, Virtuals ACP revenue (not aGDP), Olas Mech turnover.
@@ -254,10 +258,10 @@ topic page + log entry when answered. The 5 structural open problems live in
   $1/day envelope be tested against reality rather than a heartbeat profile.
   → [cost-math-dollar-a-day](pages/cost-math-dollar-a-day.md)
 - P3: **Is confidentialinference.net's directory shrinking?** 86 → 85 → 82
-  models over 25–27 Nov with the provider list unchanged and 0 attested. If
-  providers are dropping models (or the scrape is degrading), the directory
-  stops being a usable proxy for the confidential-inference market.
-  → [privacy-organ](pages/privacy-organ.md)
+  models over 25–27 Nov, then **12 providers / 81 models on 30 Nov** (Prem
+  dropped). Provider list otherwise unchanged, 0 attested. If the scrape is
+  degrading rather than providers leaving, the directory stops being a usable
+  proxy. → [privacy-organ](pages/privacy-organ.md)
 
 ## Added 2026-11-28 (rotation, stealth-hosting cell + watch list)
 
@@ -307,3 +311,19 @@ topic page + log entry when answered. The 5 structural open problems live in
   Both still Draft in ethereum/ERCs on 29 Nov 2026. Live redemptions are one
   vendor's DelegationManager, not the standard.
   → [smart-contract-vaults](pages/smart-contract-vaults.md)
+
+## Added 2026-11-30 (rotation, physical-key-shards cell + watch list)
+
+- P2: **A published agent that retrieves a physical key share and signs
+  without a person opening the container.** None found 30 Nov. SLIP-39,
+  Glacier 2-of-4 and Casa geographic multisig all assume a human collector.
+  First such instance upgrades the cell from `theory` toward `prototype`.
+  → [physical-key-shards](pages/physical-key-shards.md)
+- P3: **BIP-93 / codex32 leaves Draft**, or a shipping wallet recovers a
+  codex32 share set without a computer. Draft as of the bitcoin/bips copy
+  fetched 30 Nov 2026 (assigned 13 Feb 2023).
+  → [physical-key-shards](pages/physical-key-shards.md)
+- P3: **A share-holder that releases a physical or offline share only to an
+  attested agent image, and cannot be compelled to release it to a warrant
+  holder instead.** Casa, a bank, a lawyer and a spouse all can.
+  → [physical-key-shards](pages/physical-key-shards.md)
