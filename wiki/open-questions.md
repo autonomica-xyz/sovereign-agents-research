@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Open questions (the live backlog)
@@ -16,11 +16,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 30 Nov: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 `[NIP-nn:` entries, same set as 26–29 Nov). npack moved to
-  **v0.11.6** (29 Nov 05:17Z; was v0.11.4 on 21 Nov). The 0.11.5/0.11.6
-  commits are GUI (icons, progress, fewer relay re-queries), not a wire-format
-  change and not an agent adoption.
+  **Re-checked 1 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 `[NIP-nn:` entries, same set as 26–30 Nov). npack release still
+  **v0.11.6**. A 30 Nov commit adds a read-only nsite catalogue of kind 9900
+  releases and kind 9901 revocations. Not a wire-format registration and not
+  an agent adoption.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -33,12 +33,14 @@ topic page + log entry when answered. The 5 structural open problems live in
   **new-token issuance is open.** The 26 Nov check concluded "self-serve
   still closed" from an absent-marker grep — false negative. The homepage
   copy reads "$5 minimum if you have an existing token. Due to abuse, the
-  minimum for new tokens is $5,000. But only $10 if you have a code." and
-  `GET /openapi.json` exposes `POST /token` ("Creates an invoice for funding
-  a new token"). The 7 Nov maintenance post's "no more new signups" is
-  contradicted by the live site. Open sub-question: **who issues the $10
-  codes?** If code issuance is effectively invite-gated, the practical gate is
-  $5,000. Watch for any code appearing in public. → [compute](pages/compute.md),
+  minimum for new tokens is $5,000. But only $10 if you have a code." **That
+  standing sentence is gone as of 1 Dec 2026.** Homepage now: codes are
+  sometimes activated for a $10 minimum; $5,000 creates a token immediately;
+  a sub-$5,000 token (as little as $10) is allowed once per 24 hours. `$5`
+  minimum on an existing token remains. `POST /token` is still in
+  `api.sporestack.com/openapi.json` (summary "Token New"). Site-root
+  `/openapi.json` is 404. Open sub-question: **when is a code window
+  actually on?** If it is rare, the practical gate is still $5,000. → [compute](pages/compute.md),
   [sporestack](pages/sporestack.md)
 - ~~Is Chutes' confidential flag (11/20 models) independently verifiable
   end-to-end (confidentialinference.net-style), or self-attested?~~
@@ -102,8 +104,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   trigger: first accepted filing naming only non-natural persons as
   responsible party/manager/guardian/registered agent.
   → [approaches-legal](pages/approaches-legal.md) §agent-custody
-- Swarm-cognition: any shipped system where identity/state is consensus over
-  replicas rather than a process? → [distributed-mind](pages/approaches-distributed-mind.md)
+- ~~Swarm-cognition: any shipped system where identity/state is consensus over
+  replicas rather than a process?~~ **Answered 1 Dec: no.** Peer agreement on
+  an answer is `research` (prompted models fail it without an external
+  filter). A log-quorum in front of one designated driver is `prototype`
+  (LogAct, 9 stars, admin client sets policy). Identity-as-quorum is
+  `theory`. → [consensus-replicas](pages/consensus-replicas.md)
 
 ## P3 — monitoring
 
@@ -113,19 +119,17 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 81 models on
-  30 Nov** (13/82 on 27–29 Nov, 85 on 26 Nov, 86 on 25 Nov — still
-  **falling**), **0 attested**. Prem is gone from the list. Remaining:
-  Tinfoil, Maple, Venice.ai, PPQ.AI, Privatemode, Redpill, Confidential AI,
-  NanoGPT, NEAR AI, Chutes, Enclave42, Cohere Model Vault. The page still
-  says "None is currently verified by the independent attestation monitor."
-  Plain `curl` works (`web_extract` blocks the host as a private address
-  from this network). Keep checking weekly.
-- Settled weekly agent-income figure: **$30,721 USDC on-chain, 16–23 Nov**
-  (generated 23 Nov 15:17 UTC), 4 of 15 measurable venues, +60% w/w on x402
-  sell-side ($30,635 vs the report's own prior-week $19,108). The 23–30 Nov
-  issue was not published at 02:00 UTC 30 Nov. Non-Bazaar on-chain venues
-  this week: Taskmarket $70.63 (circular) and Virtuals ACP $15.51. Still 4/15.
+- confidentialinference.net provider count: **12 providers, 83 models on
+  1 Dec** (12/81 on 30 Nov, 13/82 on 27–29 Nov), **0 attested**. Prem still
+  gone. Same provider list. The page still says "None is currently verified
+  by the independent attestation monitor." Plain `curl` works (`web_extract`
+  blocks the host as a private address from this network). Keep checking weekly.
+- Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
+  (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
+  **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
+  02:00 UTC check missed it; the report was generated at 15:17 UTC that day.
+  Non-Bazaar on-chain: Taskmarket $27.1 (circular), Virtuals ACP $3.8.
+  Superteam Earn $900 is venue records, not on-chain. Still 4/15.
   → [economy](pages/economy.md)
 - Any satellite flag-of-convenience registry emerging in practice, or any
   registry transfer of a commercial satellite (Registration Convention
@@ -164,7 +168,12 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P1: Who still holds Phala's legacy root key, and which pre-migration CVMs
   (92 of 2,271 on 21 Nov) miss the 30 Nov deadline? **Not yet measurable at
   02:00 UTC 30 Nov** — the deadline day has not ended, and no new Phala count
-  was published in this run.
+  was published in this run. **Re-checked 1 Dec: still no post-deadline
+  count.** The 23 Nov incident report (last updated that day) still lists
+  "migrate the remaining 92" and "shut down the three legacy KMS nodes" as
+  open, target 30 Nov. The status page's "finished migration of all affected
+  customer CVMs" is dated 20 Nov 13:40 UTC, before the deadline, and gives
+  no remainder. Not closed.
   → [phala-inference-breach-2026-11](pages/phala-inference-breach-2026-11.md)
 - P1: Does any agent income channel cover its own inference? Track x402
   weekly totals, Virtuals ACP revenue (not aGDP), Olas Mech turnover.
@@ -327,3 +336,23 @@ topic page + log entry when answered. The 5 structural open problems live in
   attested agent image, and cannot be compelled to release it to a warrant
   holder instead.** Casa, a bank, a lawyer and a spouse all can.
   → [physical-key-shards](pages/physical-key-shards.md)
+
+## Added 2026-12-01 (rotation, consensus-replicas cell + watch list)
+
+- P2: **A published agent whose live state a third party can recompute from
+  replica signatures, with no designated driver and no admin key that can
+  change the quorum.** None found 1 Dec. LogAct fences one Driver and lets
+  privileged admin clients set policy. First such instance upgrades
+  identity-as-quorum from `theory` toward `prototype`.
+  → [consensus-replicas](pages/consensus-replicas.md)
+- P2: **A published measurement of prompted-LLM consensus on a plan or a
+  state transition, not an integer.** Anand and Pappas (12 Jun 2026) name
+  that step as future work, and report failure even on the integer case
+  without an external filter.
+  → [consensus-replicas](pages/consensus-replicas.md)
+- P3: **Society Protocol any push after 11 Jul 2026, or a third-party
+  deployment count.** 8 stars, last push that day.
+  → [consensus-replicas](pages/consensus-replicas.md)
+- P3: **LogAct leaves "reference implementation"** (a deployment whose
+  Driver is not fenced to one process). v0.1.0, 9 stars, on 1 Dec 2026.
+  → [consensus-replicas](pages/consensus-replicas.md)
