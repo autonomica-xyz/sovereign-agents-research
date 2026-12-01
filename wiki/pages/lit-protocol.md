@@ -3,7 +3,7 @@ title: "Lit Protocol"
 category: technology
 status: stable
 sources: [docs/research-notes.md]
-updated: 2026-11-23
+updated: 2026-12-01
 ---
 
 # Lit Protocol
@@ -40,3 +40,4 @@ example "only pay hosts on this list", "only release key to this measurement").
 
 - Lit developer docs — <https://developer.litprotocol.com/>
 - Chipotle releases (AMD attestation, 21 Nov 2026) — <https://github.com/LIT-Protocol/chipotle/releases>
+- Chipotle commit 1 Dec 2026, "Keychain 2.4.1": agents must name the vaults they accept; SDK verifies AMD SEV-SNP endpoints. Release tag still v1.1.23 — <https://github.com/LIT-Protocol/chipotle/commit/f5a621e900>
