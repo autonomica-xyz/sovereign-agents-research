@@ -2,7 +2,7 @@
 title: "The distributed mind: identity without a single process"
 status: seed
 sources: []
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 # The distributed mind: identity without a single process
@@ -116,3 +116,11 @@ Maturity: `research` — substrate `production` in simulation, wild-agent
 application unshipped; the falsifiable trigger is the first live agent whose
 fork/spawn events are provably signed by its own key and readable by
 third parties.
+
+## § Synthesis — consensus among replicas (map cell C, filled 2026-12-01)
+
+**Verdict: no shipped system where identity or cognitive state is a consensus
+over replicas rather than a process.** Peer agreement on an answer is
+`research` (prompted models fail it without an external filter). A log-quorum
+in front of one designated driver is `prototype` (LogAct). Identity-as-quorum
+is `theory`. Full write-up: [consensus-replicas](consensus-replicas.md).
