@@ -3,27 +3,32 @@ title: "SporeStack (and Slow Servers)"
 category: compute
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # SporeStack
 
 > The archetypal machine-buyable VPS: fund a token with XMR, BTC or BCH and
 > drive servers through an API reachable over Tor and I2P, with no account.
-> EternalSeedBox was built on it. New-token issuance is **open again at a
-> $5,000 minimum** ($10 with a code) as of 27 Nov 2026 — the 7 Nov 2026
-> maintenance post said "no more new signups", but the homepage copy and
-> `POST /token` contradict it.
+> EternalSeedBox was built on it. New-token issuance is **open**. As of
+> 1 Dec 2026 the homepage no longer offers a standing $10-with-a-code rate:
+> codes are sometimes activated for a $10 minimum, $5,000 creates a token
+> immediately, and a sub-$5,000 token (as little as $10) is allowed once per
+> 24 hours. The 7 Nov 2026 maintenance post said "no more new signups";
+> `POST /token` still contradicts that.
 
 ## Details
 
 - Resold DigitalOcean and Vultr capacity, so it never offered confidential
   execution.
 - Token model: a 32–64 char secret is the account. `$5` minimum top-up on an
-  existing token; **new tokens: $5,000 minimum**, or **$10 with a
-  coupon-style code** (homepage copy, 27 Nov 2026). `POST /token` in
-  `api.sporestack.com/openapi.json` = "Creates an invoice for funding a new
-  token. Invoice includes your new token." — so new tokens really do issue.
+  existing token (homepage, 1 Dec 2026). **New tokens:** "Codes will sometimes
+  be activated to offer a $10 minimum deposit. $5,000 will let you create a
+  token if you are impatient. Sub-$5,000 (as little as $10) tokens are allowed
+  once per 24 hours." The standing "$10 if you have a code" sentence from
+  27 Nov is gone. `POST /token` is still in
+  `api.sporestack.com/openapi.json` (summary "Token New"). The site-root
+  `/openapi.json` is 404; the API host is the one that answers.
 - Same operator runs **Slow Servers** (SSH-based signup, Tor; committed to run
   to ≥2030). The 7 Nov post also says the operator is open to selling
   SporeStack for $100k–$1M.

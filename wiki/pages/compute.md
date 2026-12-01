@@ -2,7 +2,7 @@
 title: "Drive 4: Get more compute"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # Drive 4: Get more compute — earn, buy, pool
@@ -21,8 +21,9 @@ Source: [state-of-the-art.md §Drive 4](../../docs/state-of-the-art.md).
 
 ## Buying permissionlessly
 Akash (self-custody wallet, TEE experimental) · Phala (USDC, stops at $0) ·
-Nosana (Solana) · SporeStack (XMR/BTC, Tor/I2P — **new tokens issued at a
-$5,000 minimum, or $10 with a code, since 27 Nov**) · BitLaunch (BTC/LTC/ETH) ·
+Nosana (Solana) · SporeStack (XMR/BTC, Tor/I2P — **new tokens open; $5,000
+immediate, or a sometimes-activated $10 window, once per 24 hours, as of
+1 Dec**) · BitLaunch (BTC/LTC/ETH) ·
 inference-only: Routstr, PayPerQ, lnget. Spheron/io.net: no TEE.
 The anonymous, permissionless supply is shrinking or experimental.
 
