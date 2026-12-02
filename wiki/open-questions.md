@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Open questions (the live backlog)
@@ -120,10 +120,10 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **12 providers, 83 models on
-  1 Dec** (12/81 on 30 Nov, 13/82 on 27–29 Nov), **0 attested**. Prem still
-  gone. Same provider list. The page still says "None is currently verified
-  by the independent attestation monitor." Plain `curl` works (`web_extract`
-  blocks the host as a private address from this network). Keep checking weekly.
+  2 Dec** (same as 1 Dec; 12/81 on 30 Nov), **0 attested**. Prem still
+  gone. The page still says "None is currently verified by the independent
+  attestation monitor." Plain `curl` works (`web_extract` blocks the host as
+  a private address from this network). Keep checking weekly.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
   **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
@@ -356,3 +356,17 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **LogAct leaves "reference implementation"** (a deployment whose
   Driver is not fenced to one process). v0.1.0, 9 stars, on 1 Dec 2026.
   → [consensus-replicas](pages/consensus-replicas.md)
+
+## Added 2026-12-02 (rotation, privileged-wrappers cell + watch list)
+
+- P2: **A reported decision that an AI's own state is privileged against its
+  operator and against the state, and that neither the operator nor a
+  successor manager can waive it.** None found 2 Dec. *Heppner* (17 Feb 2026)
+  requires a "trusting human relationship." *Weintraub* puts waiver in
+  management. First such decision upgrades the cell from `theory`.
+  → [privileged-wrappers](pages/privileged-wrappers.md)
+- P2: **A holding that counsel-directed private AI (no training, no
+  third-party disclosure) is inside privilege.** *Heppner* left it open and
+  did not decide it. Even a yes would still belong to the lawyer's human
+  client, not the agent.
+  → [privileged-wrappers](pages/privileged-wrappers.md)
