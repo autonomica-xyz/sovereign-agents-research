@@ -3,7 +3,7 @@ title: "Lit Protocol"
 category: technology
 status: stable
 sources: [docs/research-notes.md]
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Lit Protocol
@@ -20,6 +20,11 @@ updated: 2026-12-01
 - The Chipotle release line puts key orchestration on-chain with a TEE root of
   trust; AMD attestation is the first two-vendor move by a deployed signing
   network ([amd-sev-snp](amd-sev-snp.md)).
+- Agent Keychain, the hosted vault app in this repo, was retired on 1 Dec
+  2026 (PR #777, merged 23:54 UTC): 298 files, 55,195 deletions. The PR says
+  existing vault owners can still reach the hosted app during a recovery
+  window. The Chipotle signing network is not what was removed. Release tag
+  still v1.1.23.
 
 ## How it serves the organism
 
@@ -41,3 +46,4 @@ example "only pay hosts on this list", "only release key to this measurement").
 - Lit developer docs — <https://developer.litprotocol.com/>
 - Chipotle releases (AMD attestation, 21 Nov 2026) — <https://github.com/LIT-Protocol/chipotle/releases>
 - Chipotle commit 1 Dec 2026, "Keychain 2.4.1": agents must name the vaults they accept; SDK verifies AMD SEV-SNP endpoints. Release tag still v1.1.23 — <https://github.com/LIT-Protocol/chipotle/commit/f5a621e900>
+- Chipotle PR #777, merged 1 Dec 2026, retires Agent Keychain — <https://github.com/LIT-Protocol/chipotle/pull/777>
