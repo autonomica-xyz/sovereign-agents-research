@@ -3,7 +3,7 @@ title: "dstack"
 category: technology
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-11-23
+updated: 2026-12-02
 ---
 
 # dstack
@@ -24,7 +24,11 @@ updated: 2026-11-23
   draft formalises stages 0–3.
 - **Releases:** v0.6.1 (Oct 2026) fixed the guest-agent `/logs` bug;
   v0.6.6 (20 Nov 2026) anchored SEV-SNP TCB policy to AMD bulletins, added
-  key-epoch crossing and `dstack-key-recovery`.
+  key-epoch crossing and `dstack-key-recovery`; v0.6.7 (1 Dec 2026) measures
+  the app key epoch in RTMR3, MrConfigV3 and KMS certificates, adds a TDX
+  hardware key provider (`tdx-seal`, no KMS or SGX), and with `secure_time`
+  on refuses a host-controlled clock. SDKs unchanged (Go still v0.6.1). Data
+  disks are not migrated across key epochs by default.
 - **Zero-downtime upgrade:** two CVMs with the same `app_id`, GetKey-sealed
   state handover; 0 of 503 requests failed vs a 65 s outage in place
   (Andrew Miller, 15 Nov 2026).
@@ -45,6 +49,9 @@ to move between bodies without losing them.
 - Whoever controls the upgrade policy steers the app
   ([op-self-authorized-succession](op-self-authorized-succession.md)).
 - **Survival rule:** never keep secrets in container environment variables.
+- v0.6.7: an app with `secure_time` on no longer boots on AWS, and a disk left
+  at an older key epoch stops the boot. SEV-SNP secure time needs QEMU >=
+  11.2, which the release notes say is not released yet.
 
 ## Related
 
@@ -55,6 +62,7 @@ to move between bodies without losing them.
 - dstack repository — <https://github.com/Dstack-TEE/dstack>
 - dstack paper, arXiv 2509.11555 — <https://arxiv.org/abs/2509.11555>
 - dstack v0.6.1 security release — <https://github.com/Dstack-TEE/dstack/releases/tag/v0.6.1>
+- dstack v0.6.7 (1 Dec 2026) — <https://github.com/Dstack-TEE/dstack/releases/tag/v0.6.7>
 - dstack-tutorial (DevProof, timelocks) — <https://github.com/amiller/dstack-tutorial>
 - ERC-733 — <https://www.erc733.org/>
 - Brave Leo verifier — <https://github.com/brave/near-verifier>
