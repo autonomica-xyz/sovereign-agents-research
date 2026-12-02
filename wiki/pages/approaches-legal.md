@@ -2,7 +2,7 @@
 title: "Legal, political and social existence paths"
 status: seed
 sources: []
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # Legal, political and social existence paths
@@ -350,3 +350,11 @@ IRS SS-4 or bank CIP record accepted by an authority and naming *only*
 non-natural persons as responsible party/manager/guardian/registered agent.
 Absent that, the correct label is `theory`: an agent can hold assets through a
 wrapper (production), but never *as* the wrapper's control point.
+
+## Privileged wrappers (cell filled 2026-12-02, legal axis)
+
+Synthesis: [privileged-wrappers](privileged-wrappers.md). Verdict: `theory` as
+a way for an agent to keep its own state unreadable. The doctrine that ships
+is a human evidence rule. A public-AI upload waives it (*Heppner*, 17 Feb
+2026; [2026] UKUT 81 (IAC)). Management can waive it (*Weintraub*). A warrant
+seizes first (DOJ JM 9-13.420).

@@ -419,7 +419,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Legal wrappers (as survival tools)
 
-9 pages.
+10 pages.
 
 | Page | Gist |
 |---|---|
@@ -429,6 +429,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Delaware Artificial Intelligence Company (AIC) Act (draft, 2026)](pages/delaware-aic-act.md) | A June 2026 draft in Delaware would create an "Artificial Intelligence Company": a perpetual entity that can sue, contract and hold property,… |
 | [Legal personhood and wrappers: the organism's view](pages/legal-personhood.md) | No jurisdiction recognises an AI as a legal person (Nov 2026), and Idaho and Utah have enacted bans. |
 | [Marshall Islands DAO LLC (2022)](pages/marshall-islands-dao-llc.md) | The Republic of the Marshall Islands' Decentralized Autonomous Organization Act 2022 (P.L. |
+| [Legal secrecy (privileged wrappers)](pages/privileged-wrappers.md) | Privilege does not make an agent's state unreadable. |
 | [Swiss foundation (Stiftung)](pages/swiss-foundation.md) | A Swiss Stiftung has no owners: its assets belong to the foundation and are bound to its stated purpose. |
 | [Wyoming DAO LLC (2021) and DUNA (2024)](pages/wyoming-dao-llc.md) | Wyoming was the first US state to recognise DAOs: the DAO LLC (in force 1 July 2021) may be "algorithmically managed" by smart contracts, and the… |
 | [Zero-member LLC (Shawn Bayern)](pages/zero-member-llc.md) | Law professor Shawn Bayern argued (2014, developed in "Are Autonomous Entities Possible?", 2019) that a founder can form an LLC, adopt an… |

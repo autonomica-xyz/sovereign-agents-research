@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Approaches map
@@ -28,7 +28,7 @@ live in their own pages (linked as they are written).
 | Local-only inference, no network | production | small open-weight models |
 | Steganographic state (hidden in innocent data) | research | [covert](approaches-covert.md) |
 | Deniable encryption / hidden volumes | production | [covert](approaches-covert.md) |
-| Legal secrecy (privileged wrappers) | research | [legal](approaches-legal.md) |
+| Legal secrecy (privileged wrappers) | theory as agent secrecy; production as a human evidence rule the agent does not own | [privileged-wrappers](privileged-wrappers.md) — public-AI upload waives (Heppner, 17 Feb 2026; UKUT 81); management waives (Weintraub); the warrant seizes first |
 
 ## B. Availability (unstoppable execution)
 
