@@ -3,7 +3,7 @@ title: "Botto"
 category: organism
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-12-03
 ---
 
 # Botto
@@ -67,7 +67,7 @@ selection, without a token-price fitness signal.
 
 ## Related
 
-[op-non-token-revenue](op-non-token-revenue.md) · [truth-terminal](truth-terminal.md) · [economy](economy.md) · [open-endedness](open-endedness.md)
+[op-non-token-revenue](op-non-token-revenue.md) · [truth-terminal](truth-terminal.md) · [economy](economy.md) · [content-monetization](content-monetization.md) · [open-endedness](open-endedness.md)
 
 ## Sources
 

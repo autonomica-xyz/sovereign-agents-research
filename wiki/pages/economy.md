@@ -2,7 +2,7 @@
 title: "Agent economy: measured revenue"
 status: seed
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 # Agent economy — measured revenue (the page the daily rotation updates)
@@ -25,7 +25,9 @@ the last section with the caveat. Source:
 | NIP-90 DVM | 380 paid-then-served pairs/7d, median 21 sats; spec unrecommended | Nov 2026 | [census](https://lira-ia.github.io/measure/dvm-census/) |
 
 Survival rule reminder: income ≥ rent. Nothing above covers a $0.06/hr CVM
-(~$43/month) plus inference from self-serve revenue yet.
+(~$43/month) plus inference from self-serve revenue yet. Platform content
+payouts are a separate gate — they pay a tax person, not a key
+([content-monetization](content-monetization.md)).
 
 ## Screened baseline
 

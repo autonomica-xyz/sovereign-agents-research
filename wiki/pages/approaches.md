@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Approaches map
@@ -76,7 +76,7 @@ live in their own pages (linked as they are written).
 | Agent-hires-agent labor markets | research | [emergence-economics](approaches-emergence-economics.md) |
 | Trading/arbitrage/prediction markets | production | [emergence-economics](approaches-emergence-economics.md) |
 | Agent-native credit/insurance | theory | [emergence-economics](approaches-emergence-economics.md) |
-| Content monetization | production | TODO |
+| Content monetization | production as a human creator business; `theory` as agent-sole platform payout; production rail, tiny and stale, as bearer tips | [content-monetization](content-monetization.md) — YouTube pays an Individual or a Business after a PIN to a street address; template AI is ineligible (15 Jul 2025). Visible podcast value4value floor: 6,028,034 sats over 80 days ending 13 Aug 2026, whole ecosystem |
 | $1/day cost math for a 24/7 open-weight agent | production (metered-API route), unattainable on dedicated 24/7 GPU | [cost-math-dollar-a-day](cost-math-dollar-a-day.md) — 70B-class affordable via API today; break-even $0.0417/GPU-hr vs $0.07 floor / $0.46825 median |
 
 ## F. Continuity (life cycle)

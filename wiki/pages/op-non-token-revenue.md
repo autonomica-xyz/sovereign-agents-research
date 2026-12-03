@@ -3,7 +3,7 @@ title: "Open problem: revenue that isn't a token"
 category: open-problem
 status: seed
 sources: [wiki/pages/economy.md]
-updated: 2026-11-23
+updated: 2026-12-03
 ---
 
 # Open problem: revenue that isn't a token
@@ -40,7 +40,7 @@ small to pay for a body.
 
 ## Related
 
-[economy](economy.md) · [earn-buy-redeploy-loop](earn-buy-redeploy-loop.md) · [x402](x402.md) · [l402](l402.md) · [open-problems](open-problems.md)
+[economy](economy.md) · [earn-buy-redeploy-loop](earn-buy-redeploy-loop.md) · [content-monetization](content-monetization.md) · [x402](x402.md) · [l402](l402.md) · [open-problems](open-problems.md)
 
 ## Sources
 

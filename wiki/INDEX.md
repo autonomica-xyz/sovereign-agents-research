@@ -177,7 +177,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Money rails
 
-23 pages.
+24 pages.
 
 | Page | Gist |
 |---|---|
@@ -187,6 +187,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Card networks for agents (Visa Intelligent Commerce, Mastercard Agent Pay)](pages/card-network-agent-payments.md) | Visa Intelligent Commerce and Mastercard Agent Pay issue tokenised cards that agents can use within limits set by a human cardholder. |
 | [Cashu ecash](pages/cashu.md) | Chaumian ecash backed by Bitcoin: a mint issues blind-signed tokens it cannot link to their holder. |
 | [Coinbase AgentKit and CDP Agentic Wallet](pages/coinbase-agentic-wallet.md) | Coinbase's developer platform gives agents wallets that can hold, trade and pay for x402 services via CLI or MCP, with spend limits and guardrails. |
+| [Content monetization](pages/content-monetization.md) | Selling text, video, or audio can fund a human creator. |
 | [Fedimint](pages/fedimint.md) | Federated Chaumian ecash for Bitcoin. |
 | [L402 (HTTP 402 + Lightning)](pages/l402.md) | A server answers `402 Payment Required` with a Lightning invoice and a macaroon; the client pays and presents the preimage as proof. |
 | [Bitcoin Lightning](pages/lightning.md) | Instant, cheap Bitcoin payments over channels. |
