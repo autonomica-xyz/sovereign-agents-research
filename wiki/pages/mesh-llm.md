@@ -3,7 +3,7 @@ title: "Mesh LLM"
 category: technology
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-11-27
+updated: 2026-12-03
 ---
 
 # Mesh LLM
@@ -25,6 +25,13 @@ updated: 2026-11-27
   (Nov 2026). Spiral presented the plan publicly (Oct 2026).
 - A third-party project with a token ("meshllmcloud", contract posted on X)
   appeared on 25 Oct 2026; it is not the upstream project.
+- **2 Dec 2026:** commit `144de3d011` (PR #2981) adds CommitLLM receipts.
+  A client can check that a peer ran the model it claims, not a cheaper
+  quantization. It audits about one turn in ten on its own CPU, without a
+  copy of the model, by reading a few weight rows from Hugging Face. A peer
+  that fails a provable check is blocked for seven days. Experimental; every
+  setting is off by default, so both the serving node and the client opt in.
+  Release tag still v0.80.0.
 
 ## How it serves the organism
 
@@ -36,6 +43,9 @@ sell spare capacity for sats ([earn-buy-redeploy-loop](earn-buy-redeploy-loop.md
 - Prompts travel in the clear to peers unless the mesh is private; peers see
   the organism's thoughts ([op-inference-confidentiality](op-inference-confidentiality.md)).
 - No confidential execution on peers; a malicious peer can return wrong output.
+  CommitLLM receipts (2 Dec 2026) can block a peer after a provable mismatch
+  on about one audited turn in ten, but they are experimental and off by
+  default.
 - Payment plugin not production-ready.
 
 ## Related
@@ -45,6 +55,7 @@ sell spare capacity for sats ([earn-buy-redeploy-loop](earn-buy-redeploy-loop.md
 ## Sources
 
 - Mesh-LLM repository — <https://github.com/Mesh-LLM/mesh-llm>
+- CommitLLM receipts, commit `144de3d011` (2 Dec 2026) — <https://github.com/Mesh-LLM/mesh-llm/commit/144de3d011>
 - Mesh LLM plugins docs — <https://meshllm.cloud/docs/pages/plugins/>
 - ln-payments-plugin — <https://github.com/Mesh-LLM/ln-payments-plugin>
 - Spiral on Mesh LLM payments (Presidio Bitcoin, X, 7 Oct 2026) — <https://x.com/PresidioPod/status/2107905600432845130>
