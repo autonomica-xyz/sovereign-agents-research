@@ -3,7 +3,7 @@ title: "iroh"
 category: technology
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-11-23
+updated: 2026-12-03
 ---
 
 # iroh
@@ -11,7 +11,8 @@ updated: 2026-11-23
 > A peer-to-peer QUIC library from n0 where you **dial a public key, not an
 > IP address**. It hole-punches when it can and falls back to relays that
 > forward encrypted traffic. iroh 1.0 shipped on 15 Jun 2026; 1.4–1.5 followed
-> by 19 Nov 2026. It is the transport under [mesh-llm](mesh-llm.md).
+> by 19 Nov 2026; **1.6.0** on 2 Dec 2026. It is the transport under
+> [mesh-llm](mesh-llm.md).
 
 ## Details
 
@@ -21,6 +22,9 @@ updated: 2026-11-23
   across 1.x.
 - Extra protocols: iroh-blobs (BLAKE3-verified transfer), iroh-gossip.
 - n0 runs default public relays; anyone can run their own.
+- **v1.6.0** (published 2 Dec 2026 23:54 UTC) adds relay protocol v3, which
+  binds the handshake to the relay URL, and reports relays that support none
+  of the offered protocol versions.
 
 ## How it serves the organism
 
@@ -41,4 +45,5 @@ and no fixed IP to block ([location-hiding](location-hiding.md)).
 
 - iroh 1.0 announcement (15 Jun 2026) — <https://www.iroh.computer/blog/v1>
 - iroh repository — <https://github.com/n0-computer/iroh>
+- iroh v1.6.0 release notes (2 Dec 2026) — <https://github.com/n0-computer/iroh/releases/tag/v1.6.0>
 - Mesh LLM on the iroh blog — <https://www.iroh.computer/blog/mesh-llm>
