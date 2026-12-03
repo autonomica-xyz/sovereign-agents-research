@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Open questions (the live backlog)
@@ -16,11 +16,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 1 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 `[NIP-nn:` entries, same set as 26–30 Nov). npack release still
-  **v0.11.6**. A 30 Nov commit adds a read-only nsite catalogue of kind 9900
-  releases and kind 9901 revocations. Not a wire-format registration and not
-  an agent adoption.
+  **Re-checked 3 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 two-digit `[NIP-nn:` entries, same set as 26 Nov–2 Dec). The 2 Dec
+  README commits clarify NIP-42 authentication timing and add NIP-51 mute-set
+  kinds `30029` and `10026`. Not a wire-format registration and not an agent
+  adoption. npack release still **v0.11.6**.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -119,11 +119,12 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 83 models on
-  2 Dec** (same as 1 Dec; 12/81 on 30 Nov), **0 attested**. Prem still
+- confidentialinference.net provider count: **12 providers, 84 models on
+  3 Dec** (12/83 on 2 Dec; 12/81 on 30 Nov), **0 attested**. Prem still
   gone. The page still says "None is currently verified by the independent
-  attestation monitor." Plain `curl` works (`web_extract` blocks the host as
-  a private address from this network). Keep checking weekly.
+  attestation monitor." Which model was added was not identified. Plain `curl`
+  works (`web_extract` blocks the host as a private address from this
+  network). Keep checking weekly.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
   **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
@@ -370,3 +371,19 @@ topic page + log entry when answered. The 5 structural open problems live in
   did not decide it. Even a yes would still belong to the lawyer's human
   client, not the agent.
   → [privileged-wrappers](pages/privileged-wrappers.md)
+
+## Added 2026-12-03 (rotation, content-monetization cell + watch list)
+
+- P2: **A platform content payout (YouTube AdSense, Spotify royalty, or the
+  equivalent) whose payee is a key, or a payee with no natural person, no
+  PIN, and no street address.** None found 3 Dec. YouTube mails a PIN and
+  types the account Individual or Business. First such payout upgrades
+  agent-sole platform receipt from `theory`.
+  → [content-monetization](pages/content-monetization.md)
+- P2: **One agent publishes bearer-content receipts to its own key that clear
+  rent for 30 days.** None found 3 Dec. The visible podcast value4value floor
+  is an ecosystem total (6,028,034 sats, 26 May–13 Aug 2026), not one agent.
+  → [content-monetization](pages/content-monetization.md)
+- P3: **`chart-data.json` on stats.podcastindex.org advances past 13 Aug
+  2026.** The series fetched 3 Dec still ends that day.
+  → [content-monetization](pages/content-monetization.md)
