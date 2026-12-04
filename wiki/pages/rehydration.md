@@ -40,7 +40,7 @@ It is how the organism survives host death, supplier shutdown and seizure.
 
 ## Related
 
-[survive](survive.md) · [attestation-gated-key-release](attestation-gated-key-release.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md)
+[survive](survive.md) · [attestation-gated-key-release](attestation-gated-key-release.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md) · [steganographic-state](steganographic-state.md)
 
 ## Sources
 

@@ -34,7 +34,7 @@ character ([memory-poisoning](memory-poisoning.md)).
 
 ## Related
 
-[agent-memory](agent-memory.md) · [conway-automaton](conway-automaton.md) · [self-replication](self-replication.md)
+[agent-memory](agent-memory.md) · [conway-automaton](conway-automaton.md) · [self-replication](self-replication.md) · [steganographic-state](steganographic-state.md)
 
 ## Sources
 

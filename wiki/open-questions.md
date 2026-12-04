@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Open questions (the live backlog)
@@ -119,12 +119,12 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 84 models on
-  3 Dec** (12/83 on 2 Dec; 12/81 on 30 Nov), **0 attested**. Prem still
-  gone. The page still says "None is currently verified by the independent
-  attestation monitor." Which model was added was not identified. Plain `curl`
-  works (`web_extract` blocks the host as a private address from this
-  network). Keep checking weekly.
+- confidentialinference.net provider count: **12 providers, 85 models on
+  4 Dec** (12/84 on 3 Dec; 12/83 on 2 Dec; 12/81 on 30 Nov), **0 attested**.
+  Prem still gone. The page still says "None is currently verified by the
+  independent attestation monitor." Which model was added was not identified.
+  Plain `curl` works (`web_extract` blocks the host as a private address from
+  this network). Keep checking weekly.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
   **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
@@ -387,3 +387,13 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **`chart-data.json` on stats.podcastindex.org advances past 13 Aug
   2026.** The series fetched 3 Dec still ends that day.
   → [content-monetization](pages/content-monetization.md)
+
+## Added 2026-12-04 (rotation, steganographic-state cell + watch list)
+
+- P3: **A published recovery of an agent's keys plus a rehydration spec from
+  a steganographic cover, after the obvious copy is deleted, with the cover
+  still passing a current detector** (SADBench-class image detector, or a
+  column reorder that leaves the model intact). None found 4 Dec. A 32-bit
+  text channel and a 2015 filesystem with a 123MB cap do not count. First
+  such recovery upgrades the organism use from `theory`.
+  → [steganographic-state](pages/steganographic-state.md)

@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-29 pages.
+30 pages.
 
 | Page | Gist |
 |---|---|
@@ -103,6 +103,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Self-replication](pages/self-replication.md) | Making a funded copy of itself on a new host is how the organism outlives any one body and starts a lineage. |
 | [Signed, content-addressed code distribution](pages/signed-code-distribution.md) | The organism should fetch its own code by hash from many places, and accept only versions its upgrade policy allows. |
 | [Sovereignty levels L0–L5](pages/sovereignty-levels.md) | A ladder from "a bot an operator runs" (L0) to "a digital organism that is its own principal" (L5). |
+| [Steganographic state](pages/steganographic-state.md) | Hiding an agent's durable state inside data that looks innocent is not a mind, and it is not yet a backup. |
 | [Survival tiers (degraded modes)](pages/survival-tiers.md) | When money runs low the organism should not just stop. |
 | [Threshold custody (the self as a quorum)](pages/threshold-custody.md) | The organism's long-term key is split into shares held by independent machines, ideally on different TEE vendors and owners. |
 | [Resilience patterns from worms](pages/worm-resilience-patterns.md) | Filling a companion to the site explainer Resilience patterns from worms (28 Nov 2026). |

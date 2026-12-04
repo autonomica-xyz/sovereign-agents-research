@@ -300,7 +300,7 @@ resale prices and marginal revenue.
 
 ## Related
 
-[covert](approaches-covert.md) · [approaches](approaches.md) ·
+[covert](approaches-covert.md) · [steganographic-state](steganographic-state.md) · [approaches](approaches.md) ·
 [compute](compute.md) · [censorship-resistant-hosting](censorship-resistant-hosting.md) ·
 [iot-substrate](iot-substrate.md) · [not-get-killed](not-get-killed.md) ·
 [self-replication](self-replication.md) · [worm-resilience-patterns](worm-resilience-patterns.md) · [toronto-ai-worm](toronto-ai-worm.md) ·

@@ -40,7 +40,7 @@ one body to the next.
 
 ## Related
 
-[privacy-organ](privacy-organ.md) · [not-get-killed](not-get-killed.md) · [op-metadata-privacy](op-metadata-privacy.md)
+[privacy-organ](privacy-organ.md) · [not-get-killed](not-get-killed.md) · [op-metadata-privacy](op-metadata-privacy.md) · [steganographic-state](steganographic-state.md)
 
 ## Sources
 

@@ -3,7 +3,7 @@ title: "Mesh LLM"
 category: technology
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # Mesh LLM
@@ -31,7 +31,8 @@ updated: 2026-12-03
   copy of the model, by reading a few weight rows from Hugging Face. A peer
   that fails a provable check is blocked for seven days. Experimental; every
   setting is off by default, so both the serving node and the client opt in.
-  Release tag still v0.80.0.
+  Stable tag was v0.80.0 on 2 Dec. Prerelease v0.81.0-rc.1 published
+  3 Dec 2026 23:44 UTC (CI, docs, and CLI fixes; not a protocol change).
 
 ## How it serves the organism
 
