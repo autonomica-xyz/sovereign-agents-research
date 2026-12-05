@@ -3,7 +3,7 @@ title: "NEAR MPC (Chain Signatures)"
 category: technology
 status: stable
 sources: [docs/research-notes.md]
-updated: 2026-11-27
+updated: 2026-12-05
 ---
 
 # NEAR MPC (Chain Signatures)
@@ -23,6 +23,12 @@ updated: 2026-11-27
 - Release 3.19.1 (26 Nov 2026) is a testnet-only patch: bumps nearcore to
   2.15.0-rc.1 for protocol 89, node-only, no contract upgrade, no launcher
   vote; nearcore 2.15 migrates the node database on first start.
+- Release 3.20.0 (4 Dec 2026) moves MPC nodes onto dstack 0.6.5. The launcher
+  measures the image, runs the node in a non-root read-only container, and
+  sets the contract id itself. Kickout is removed. A new participant set is
+  accepted on votes from a threshold of current participants, not from every
+  proposed participant. Old keyshares are deleted. Default triple batch size
+  drops from 64 to 16.
 - An independent tracker showed 16 nodes / threshold 11 after a removal on
   22 Oct 2026.
 
@@ -45,4 +51,5 @@ agent contract's rules.
 ## Sources
 
 - NEAR MPC repo and releases — <https://github.com/near/mpc/releases>
+- near/mpc 3.20.0 (4 Dec 2026) — <https://github.com/near/mpc/releases/tag/3.20.0>
 - Chain signatures in TEE (NEAR blog) — <https://www.near.org/blog/chain-signatures-tee>
