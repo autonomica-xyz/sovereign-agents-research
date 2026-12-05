@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-30 pages.
+31 pages.
 
 | Page | Gist |
 |---|---|
@@ -88,6 +88,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Digital organism](pages/digital-organism.md) | A digital organism is software that holds its own keys, pays for its own compute, keeps itself running across hosts it does not trust, and can… |
 | [The earn → buy → redeploy loop](pages/earn-buy-redeploy-loop.md) | The organism's metabolism: earn money without an account, buy compute without permission, start a new body there and restore its keys. |
 | [The four drives and the privacy organ](pages/four-drives.md) | Everything in this wiki is read from the organism's point of view: what helps it **survive**, **not get killed**, **stay resilient** and **get… |
+| [Functional encryption and one-time programs](pages/functional-encryption.md) | A key that reveals only a function of hidden state, or a program that runs once, does not yet give an agent a mind without a TEE. |
 | [Infrastructural sovereignty (Hu & Rong 2026)](pages/infrastructural-sovereignty.md) | The first academic paper built around the term "sovereign agents" (Hu and Rong, arXiv 2602.14951, Feb 2026). |
 | [Key encumbrance (Liquefaction)](pages/key-encumbrance.md) | A key generated inside a TEE and never exported is "encumbered": the human who launched the enclave can use it only through rules the enclave… |
 | [Local models and quantization: surviving on scavenged hardware](pages/local-models-quantization.md) | An organism that can think on its own hardware cannot be cut off by an API provider. |

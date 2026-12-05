@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Approaches map
@@ -22,7 +22,7 @@ live in their own pages (linked as they are written).
 | TEEs / confidential computing | production | [privacy-organ](privacy-organ.md) |
 | Fully homomorphic encryption (FHE) | research (8B near-prototype) | [crypto](approaches-crypto.md) (2026 wave: 8B decode 7.8 s/token, cost curve, DPRIVE accelerators) |
 | MPC as substrate (mind secret-shared across nodes) | research | [crypto](approaches-crypto.md) |
-| Functional encryption / one-time programs | theory | [crypto](approaches-crypto.md) |
+| Functional encryption / one-time programs | `prototype` and dormant for inner-product libraries (authors forbid production); `research` for noisy quadratic (QUILT, 15–28 min); `theory` as a mind or a one-time policy without hardware the agent holds | [functional-encryption](functional-encryption.md) |
 | Indistinguishability obfuscation (iO) | theory | [dead-ends](dead-ends.md) says "not today" — trajectory still tracked |
 | Witness encryption | theory | [crypto](approaches-crypto.md) |
 | Local-only inference, no network | production | small open-weight models |

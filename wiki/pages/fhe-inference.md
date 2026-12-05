@@ -3,7 +3,7 @@ title: "FHE inference (thinking while encrypted)"
 category: technology
 status: seed
 sources: []
-updated: 2026-11-23
+updated: 2026-12-05
 ---
 
 # FHE inference
@@ -36,7 +36,7 @@ needed: whoever holds the FHE secret key reads everything.
 
 ## Related
 
-[approaches-crypto](approaches-crypto.md) · [nvidia-confidential-computing](nvidia-confidential-computing.md) · [op-inference-confidentiality](op-inference-confidentiality.md)
+[approaches-crypto](approaches-crypto.md) · [functional-encryption](functional-encryption.md) · [nvidia-confidential-computing](nvidia-confidential-computing.md) · [op-inference-confidentiality](op-inference-confidentiality.md)
 
 ## Sources
 

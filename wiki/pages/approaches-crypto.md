@@ -2,7 +2,7 @@
 title: "Cryptographic alternatives to trusted hardware"
 status: seed
 sources: []
-updated: 2026-11-29
+updated: 2026-12-05
 ---
 
 # Cryptographic alternatives to trusted hardware
@@ -65,9 +65,9 @@ Findings from a 23 Nov sweep; each number was read from the linked paper's own t
 - **The hybrid (local nonlinear + FHE linear) mode works today** (Concrete ML HybridFHEModel at 1B, ~18 MB encrypted transfer/token) and 2026 packing advances shrink its dominant cost (ciphertext transfer + weight encoding), but **no published 8B hybrid number exists** — that remains the measurement gap. The pragmatic near-term configuration for a sovereign agent is Sylph-shaped: public context in plaintext, only private state encrypted.
 - **What would have to be true**: (a) decode <1 s/token via speedrun compounding or CraterLake-class ASIC availability (Cerium shows GPUs at 4.4× of ASIC); (b) a published 8B hybrid-FHE latency measurement; (c) weights-at-rest under FHE is already deployable — the open frontier is the thinking loop, not storage.
 
-Rotated-axis note (23 Nov): the FHE 8B cell above is filled. The 29 Nov
-rotation filled section D's smart-contract-vaults cell on
-[smart-contract-vaults](smart-contract-vaults.md): `production` as a scoped
-rail under a separate owner, `theory` as agent-sole control. Next crypto
-rotation claims a different thin crypto cell (functional encryption is the
-thinnest remaining row).
+Rotated-axis note (5 Dec): the functional-encryption / one-time-programs
+cell is filled on [functional-encryption](functional-encryption.md).
+Inner-product libraries are a dormant prototype. A one-time policy without
+hardware the agent holds is `theory`. Next thin crypto row is witness
+encryption (still scan bullets only; the PIPEs ciphertext size was not
+re-read this run).
