@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Open questions (the live backlog)
@@ -16,11 +16,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 3 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 two-digit `[NIP-nn:` entries, same set as 26 Nov–2 Dec). The 2 Dec
-  README commits clarify NIP-42 authentication timing and add NIP-51 mute-set
-  kinds `30029` and `10026`. Not a wire-format registration and not an agent
-  adoption. npack release still **v0.11.6**.
+  **Re-checked 5 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 two-digit `[NIP-nn:` entries, same set as 26 Nov–4 Dec). No nips
+  commits since 4 Dec 02:00 UTC. npack release is now **v0.12.1** (4 Dec
+  23:20 UTC; notes empty). Commits are GUI, platform-aware resolve, and an
+  ngit forge-mirror pull from GitHub. Not a wire-format registration and not
+  an agent adoption.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -119,12 +120,12 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 85 models on
-  4 Dec** (12/84 on 3 Dec; 12/83 on 2 Dec; 12/81 on 30 Nov), **0 attested**.
-  Prem still gone. The page still says "None is currently verified by the
-  independent attestation monitor." Which model was added was not identified.
-  Plain `curl` works (`web_extract` blocks the host as a private address from
-  this network). Keep checking weekly.
+- confidentialinference.net provider count: **12 providers, 86 models on
+  5 Dec** (12/85 on 4 Dec; 12/84 on 3 Dec; 12/83 on 2 Dec; 12/81 on 30 Nov),
+  **0 attested**. Prem still gone. The page still says "None is currently
+  verified by the independent attestation monitor." Which model was added
+  was not identified. Plain `curl` works (`web_extract` blocks the host as a
+  private address from this network). Keep checking weekly.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
   **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
@@ -397,3 +398,23 @@ topic page + log entry when answered. The 5 structural open problems live in
   text channel and a 2015 filesystem with a 123MB cap do not count. First
   such recovery upgrades the organism use from `theory`.
   → [steganographic-state](pages/steganographic-state.md)
+
+## Added 2026-12-05 (rotation, functional-encryption cell + watch list)
+
+- P2: **A published FE evaluation of an agent policy (spend, migrate, or
+  refuse), in seconds, whose ciphertext fits a message, and where more than
+  n keys do not recover the state.** None found 5 Dec. Inner-product
+  libraries are dormant and their authors forbid production use. QUILT's
+  fastest published training is 15 minutes on 189 rows. First such
+  evaluation upgrades the organism use from `theory`.
+  → [functional-encryption](pages/functional-encryption.md)
+- P2: **A one-time compiler a classical host can run, whose one-time state
+  that host cannot reset, and that does not reduce to an enclave or a phone
+  secure element the agent does not hold.** None found 5 Dec. Eldridge et al.
+  (TCC 2022) need a counter lockbox. First such compiler upgrades classical
+  OTP from hardware-`research`.
+  → [functional-encryption](pages/functional-encryption.md)
+- P3: **CiFEr or GoFE master moves, or either README drops "should not be
+  used in production."** CiFEr master last commit 19 Feb 2021. GoFE master
+  last commit 29 Aug 2022.
+  → [functional-encryption](pages/functional-encryption.md)
