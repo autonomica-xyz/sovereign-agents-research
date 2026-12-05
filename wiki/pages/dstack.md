@@ -3,7 +3,7 @@ title: "dstack"
 category: technology
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 # dstack
@@ -29,6 +29,10 @@ updated: 2026-12-02
   hardware key provider (`tdx-seal`, no KMS or SGX), and with `secure_time`
   on refuses a host-controlled clock. SDKs unchanged (Go still v0.6.1). Data
   disks are not migrated across key epochs by default.
+- **Watch 5 Dec:** release still v0.6.7. Main merged three pulls on 4 Dec
+  after 02:00 UTC: GPU host slot (#1710), volume reflink pack (#1706),
+  SEV-SNP v5 reports (#1704). Not a release. near/mpc 3.20.0 targets
+  dstack 0.6.5, not 0.6.7.
 - **Zero-downtime upgrade:** two CVMs with the same `app_id`, GetKey-sealed
   state handover; 0 of 503 requests failed vs a 65 s outage in place
   (Andrew Miller, 15 Nov 2026).
