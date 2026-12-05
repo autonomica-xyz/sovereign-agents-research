@@ -3,7 +3,7 @@ title: "Mesh LLM"
 category: technology
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Mesh LLM
@@ -32,7 +32,11 @@ updated: 2026-12-04
   that fails a provable check is blocked for seven days. Experimental; every
   setting is off by default, so both the serving node and the client opt in.
   Stable tag was v0.80.0 on 2 Dec. Prerelease v0.81.0-rc.1 published
-  3 Dec 2026 23:44 UTC (CI, docs, and CLI fixes; not a protocol change).
+  3 Dec 2026 23:44 UTC. Prerelease v0.81.0-rc.2 published 5 Dec 2026 01:00 UTC
+  (CI, docs, CLI; not a protocol change). A 4 Dec README commit (`1f0d1d6`)
+  drops the project's own "experimental software" sentence. That is a
+  self-description edit, not a change to CommitLLM, which stays experimental
+  and off by default.
 
 ## How it serves the organism
 
