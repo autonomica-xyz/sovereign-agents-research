@@ -3,7 +3,7 @@ title: "Cashu ecash"
 category: money-rail
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-23
+updated: 2026-12-06
 ---
 
 # Cashu
@@ -21,6 +21,9 @@ updated: 2026-11-23
   BUD-07 uses it for paid storage ([blossom](blossom.md)).
 - CDK v0.18 (Q3 2026): NUT-25 BOLT12, NUT-16 animated QR, durable melts.
 - Used by [routstr](routstr.md) to pay for inference per request.
+- **Watch 6 Dec:** `cashubtc/nuts` commit `91c7cde` (5 Dec 12:55 UTC),
+  "Keysets v3: BLS12-381 signatures and nutroot secrets" (#443), 79 files.
+  No release. Spec text not re-read beyond the commit message.
 
 ## How it serves the organism
 

@@ -3,7 +3,7 @@ title: "Open problem: inference confidentiality"
 category: open-problem
 status: seed
 sources: [wiki/pages/compute.md]
-updated: 2026-11-23
+updated: 2026-12-06
 ---
 
 # Open problem: inference confidentiality
@@ -13,6 +13,9 @@ updated: 2026-11-23
 > Phala's CVMs and an unhardened GPU server (Nov), and three providers whose
 > front doors were copied (Dragos). An independent checker still showed 0
 > of 13 confidential-inference providers fully attested on 22 Nov 2026.
+> On 6 Dec 2026 the same directory listed 12 providers, 89 models, and 1
+> provider verified at the cluster, with 0/1 catalog models explicitly
+> checked.
 
 ## Details
 
@@ -47,6 +50,7 @@ when the router, logs or management plane read everything.
 ## Sources
 
 - confidentialinference.net — <https://confidentialinference.net/>
+- Confidential AI provider record (fetched 6 Dec 2026) — <https://confidentialinference.net/providers/confidentialai>
 - Dragos canary study (Nov 2026) — <https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens>
 - Phala November detailed report (23 Nov 2026) — <https://phala.com/posts/phala-november-detailed-incident-report>
 - Chutes TEE page — <https://chutes.ai/tee>

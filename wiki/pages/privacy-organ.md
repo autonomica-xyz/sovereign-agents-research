@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,7 +33,11 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **0 of 13 providers fully attested** (22 Nov 2026).
+confidentialinference.net: **12 providers, 89 models on 6 Dec 2026; 1
+provider end-to-end verified at the cluster** (Confidential AI / Inexorable,
+Inc.; observed 5 Dec 23:00 UTC). That provider's page says 0/1 catalog
+models have an explicit check, and raw GPU reports are not served. Was
+12/86/0 on 5 Dec. The old "none is currently verified" sentence is gone.
 → [open problems](open-problems.md) #4.
 
 

@@ -79,6 +79,9 @@ Pluralis Agora · Nous Psyche · idle GPUs (Gensyn, Tribler donations).
   confidential** — [chutes.ai/tee](https://chutes.ai/tee); Solana
   Confidential Compute with Nito, 13 Nov.
 - confidentialinference.net: **still 0 of 13 fully attested** (22 Nov).
+  **6 Dec 2026:** 12 providers, 89 models, 1 provider end-to-end verified
+  at the cluster (Confidential AI); that page says 0/1 catalog models have
+  an explicit check.
 
 ### Earning (new measured numbers)
 - Settled weekly report (9–16 Nov): **$19,147/week USDC paid on-chain to

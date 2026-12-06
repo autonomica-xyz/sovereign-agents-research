@@ -2,7 +2,7 @@
 title: "The 5 hard open problems"
 status: stable
 sources: [docs/adversarial-review.md, docs/research-notes.md]
-updated: 2026-11-22
+updated: 2026-12-06
 ---
 
 # Hard open problems
@@ -48,6 +48,8 @@ fact-checked) and [research-notes.md](../../docs/research-notes.md).
   timelock-exit + on-chain upgrade authorization; IETF
   draft-reddy-seat-cc-workload-identity (Oct 2026) on binding attestable
   identity to rotating keys. No agent-authorized succession yet.
-- **#4**: confidentialinference.net still 0/13; Chutes flags 11/20 models
-  confidential with nonce-bound TDX + GPU attestation — progress on supply,
-  not on independent verification.
+- **#4**: confidentialinference.net on 6 Dec 2026 lists 12 providers and
+  89 models, with 1 provider (Confidential AI) end-to-end verified at the
+  cluster and 0/1 catalog models explicitly checked. Was 0 attested through
+  5 Dec. Chutes still flags models confidential — supply is not the same as
+  a model-level independent check.

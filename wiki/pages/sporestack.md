@@ -3,7 +3,7 @@ title: "SporeStack (and Slow Servers)"
 category: compute
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 # SporeStack
@@ -15,7 +15,8 @@ updated: 2026-12-01
 > codes are sometimes activated for a $10 minimum, $5,000 creates a token
 > immediately, and a sub-$5,000 token (as little as $10) is allowed once per
 > 24 hours. The 7 Nov 2026 maintenance post said "no more new signups";
-> `POST /token` still contradicts that.
+> `POST /token` still contradicts that. As of 6 Dec 2026 unused tokens are
+> also deleted; the 90-day never-used rule is stated as not yet in effect.
 
 ## Details
 
@@ -29,6 +30,11 @@ updated: 2026-12-01
   27 Nov is gone. `POST /token` is still in
   `api.sporestack.com/openapi.json` (summary "Token New"). The site-root
   `/openapi.json` is 404; the API host is the one that answers.
+- **6 Dec 2026:** homepage 25,564 bytes (was 24,827 on 2–5 Dec). Deposit
+  copy unchanged. New: "We delete tokens that meet the following criteria"
+  — banned 90+ days; never used and 90+ days old ("a new policy and not in
+  effect yet"); unused a whole year with less than $1; unused 3 years with
+  any balance. "Not used" means no active servers or paid invoices.
 - Same operator runs **Slow Servers** (SSH-based signup, Tor; committed to run
   to ≥2030). The 7 Nov post also says the operator is open to selling
   SporeStack for $100k–$1M.

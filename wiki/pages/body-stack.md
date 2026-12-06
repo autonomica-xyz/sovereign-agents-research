@@ -56,6 +56,12 @@ not agent-specific:
   v1.4.0–1.5.0 (19 Nov), Mesh-LLM v0.78–v0.80.0 (16 Nov; commits through 21
   Nov). **The public mesh is live**: public.meshllm.cloud, snapshot 16
   nodes / 285.4 GB pooled / 34 models on v0.80.0.
+- **Watch 6 Dec:** npack **v0.13.3** (5 Dec 22:48 UTC; also v0.13.2, v0.13.1,
+  v0.13.0 the same evening). Release notes empty. Commits are opt-in
+  post-install scripts, then "always allow" them from trusted publishers.
+  Not a wire-format change and not an agent adoption. NIP-82 still absent:
+  82 `[NIP-nn:` entries, same set. No nips commits since 5 Dec 02:00 UTC.
+  ngit GitHub path 404 again.
 - **Watch 5 Dec:** npack **v0.12.1** (4 Dec 23:20 UTC) and v0.12.0 (20:32 UTC).
   Release notes empty. Commits are GUI, platform-aware resolve, and an ngit
   forge-mirror pull from GitHub. Not a wire-format change and not an agent
