@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # Open questions (the live backlog)
@@ -16,12 +16,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 5 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 two-digit `[NIP-nn:` entries, same set as 26 Nov–4 Dec). No nips
-  commits since 4 Dec 02:00 UTC. npack release is now **v0.12.1** (4 Dec
-  23:20 UTC; notes empty). Commits are GUI, platform-aware resolve, and an
-  ngit forge-mirror pull from GitHub. Not a wire-format registration and not
-  an agent adoption.
+  **Re-checked 6 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 two-digit `[NIP-nn:` entries, same set as 26 Nov–5 Dec). No nips
+  commits since 5 Dec 02:00 UTC. npack release is now **v0.13.3** (5 Dec
+  22:48 UTC; notes empty). The evening's commits are opt-in post-install
+  scripts, then always-allow from trusted publishers. Not a wire-format
+  registration and not an agent adoption.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -40,8 +40,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   a sub-$5,000 token (as little as $10) is allowed once per 24 hours. `$5`
   minimum on an existing token remains. `POST /token` is still in
   `api.sporestack.com/openapi.json` (summary "Token New"). Site-root
-  `/openapi.json` is 404. Open sub-question: **when is a code window
-  actually on?** If it is rare, the practical gate is still $5,000. → [compute](pages/compute.md),
+  `/openapi.json` is 404. **6 Dec:** homepage 25,564 bytes (was 24,827 on
+  2–5 Dec). Deposit copy unchanged. New deletion rule: banned 90+ days;
+  never-used and 90+ days old (stated as not in effect yet); unused a year
+  with under $1; unused 3 years at any balance. Open sub-question: **when is
+  a code window actually on?** If it is rare, the practical gate is still
+  $5,000. → [compute](pages/compute.md),
   [sporestack](pages/sporestack.md)
 - ~~Is Chutes' confidential flag (11/20 models) independently verifiable
   end-to-end (confidentialinference.net-style), or self-attested?~~
@@ -120,12 +124,17 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 86 models on
-  5 Dec** (12/85 on 4 Dec; 12/84 on 3 Dec; 12/83 on 2 Dec; 12/81 on 30 Nov),
-  **0 attested**. Prem still gone. The page still says "None is currently
-  verified by the independent attestation monitor." Which model was added
-  was not identified. Plain `curl` works (`web_extract` blocks the host as a
-  private address from this network). Keep checking weekly.
+- confidentialinference.net provider count: **12 providers, 89 models on
+  6 Dec** (12/86/0 on 5 Dec; 12/85 on 4 Dec). **1 provider attested at the
+  cluster, 0 at the model.** Confidential AI (Inexorable, Inc.) is
+  "End-to-end verified" on a c8s front-door check observed 5 Dec 23:00 UTC.
+  The same page says "0/1 current catalog models have an explicit check"
+  and raw GPU reports are not served. The catalog model is DeepSeek V4.1
+  Flash at $0.30/M in (declared). The old sentence "None is currently
+  verified by the independent attestation monitor" is gone. Site-wide the
+  attestation page says 10/105 checks are end-to-end verified, not 10
+  providers. Prem still absent. Which of the three added models (86→89)
+  was not identified.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
   **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
@@ -270,9 +279,10 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [cost-math-dollar-a-day](pages/cost-math-dollar-a-day.md)
 - P3: **Is confidentialinference.net's directory shrinking?** 86 → 85 → 82
   models over 25–27 Nov, then **12 providers / 81 models on 30 Nov** (Prem
-  dropped). Provider list otherwise unchanged, 0 attested. If the scrape is
-  degrading rather than providers leaving, the directory stops being a usable
-  proxy. → [privacy-organ](pages/privacy-organ.md)
+  dropped), then back up: **12/89 on 6 Dec**. Not a shrink this week. The
+  attested count left zero: 1 provider cluster-verified, 0/1 model checks.
+  If the scrape is degrading rather than providers leaving, the directory
+  stops being a usable proxy. → [privacy-organ](pages/privacy-organ.md)
 
 ## Added 2026-11-28 (rotation, stealth-hosting cell + watch list)
 
@@ -418,3 +428,24 @@ topic page + log entry when answered. The 5 structural open problems live in
   used in production."** CiFEr master last commit 19 Feb 2021. GoFE master
   last commit 29 Aug 2022.
   → [functional-encryption](pages/functional-encryption.md)
+
+## Added 2026-12-06 (rotation, home-lab cell + watch list)
+
+- P2: **A published agent whose lease, utility account, and ISP account name
+  no natural person, or a set of premises where one warrant does not end
+  it.** None found 6 Dec. A person's mini PC is production as a hobby body.
+  → [home-lab-fleets](pages/home-lab-fleets.md)
+- P2: **Wide-area joining of home machines that does not need one LAN.**
+  exo (48,708 stars, last push 6 Nov 2026) discovers devices on the local
+  network only. First such join upgrades the fleet half from LAN software.
+  → [home-lab-fleets](pages/home-lab-fleets.md)
+- P3: **A wall measurement of idle watts for the Mac mini Apple lists on
+  6 Dec 2026 (M6 / M5 Pro).** The $4.14/year figure is the 15 Nov 2024 M4
+  review (2.6 W) at the September 2026 EIA rate. Current street price was
+  not on the pages fetched (store page is a pre-order shell).
+  → [home-lab-fleets](pages/home-lab-fleets.md)
+- P3: **Confidential AI's catalog model gets an explicit check, or the
+  directory serves a GPU report.** On 6 Dec the cluster check is
+  end-to-end verified and model coverage is 0/1. A model-level pass is the
+  upgrade from "front door verified."
+  → [privacy-organ](pages/privacy-organ.md)
