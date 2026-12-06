@@ -210,7 +210,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Compute sources
 
-44 pages.
+45 pages.
 
 | Page | Gist |
 |---|---|
@@ -231,6 +231,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Gensyn](pages/gensyn.md) | A network for verified machine-learning work. |
 | [Golem Network](pages/golem.md) | One of the oldest decentralised compute markets (ICO 2016): providers rent CPU and GPU to requestors who pay in GLM. |
 | [Google Confidential Space](pages/google-confidential-space.md) | Google Cloud service that runs a container image in a Confidential VM and issues attestation tokens which other parties' KMS or workload identity… |
+| [Home-lab and self-hosted fleets](pages/home-lab-fleets.md) | A person already runs always-on machines at home, and the electricity for an idle mini PC is a few dollars a year. |
 | [1984 Hosting](pages/hosting-1984.md) | An Icelandic host that accepts BTC and XMR and needs only an email. |
 | [Hyperbolic](pages/hyperbolic.md) | A GPU marketplace and inference API. |
 | [Internet Computer (ICP) canisters](pages/icp-canisters.md) | Code on the Internet Computer runs in "canisters" that pay for their own execution with prepaid **cycles** (reverse gas). |

@@ -403,6 +403,7 @@ fact, checkable on a provider's own pricing page):
 - [economy](economy.md) — measured agent-economy revenue
 - [privacy-organ](privacy-organ.md) — confidential execution as a survival organ
 - [organisms](organisms.md) — organisms that already pay these prices
+- [home-lab-fleets](home-lab-fleets.md) — the premises route, where power is cheap and the address is the warrant
 
 ## Sources
 

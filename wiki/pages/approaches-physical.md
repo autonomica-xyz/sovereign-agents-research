@@ -2,7 +2,7 @@
 title: "Physical and geographic hosting beyond mainstream cloud"
 status: seed
 sources: []
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 
 # Physical and geographic hosting beyond mainstream cloud
@@ -117,3 +117,20 @@ the human operator's devices.
 **What would have to be true:** an agent body that opens a container without
 a person; reconstruction that does not assemble the secret on a snapshotable
 host; a published agent that pays vault rent and collects a share itself.
+
+## Synthesis: home-lab and self-hosted fleets
+
+Filled 6 Dec 2026. Full write-up: [home-lab-fleets](home-lab-fleets.md).
+
+The single `production` label was right about the human practice and wrong
+about availability. A 2025 survey (850+ respondents) has Proxmox at 30.1%
+and 68.3% exposing services. A 15 Nov 2024 wall measurement of a Mac mini
+M4 is 2.6–2.7 W idle, which is $4.14/year at the September 2026 US
+residential rate (18.17 ¢/kWh, preliminary). exo (48,708 stars, last push
+6 Nov 2026) joins devices on one LAN only. Agent premises — lease, utility
+account, and ISP account with no natural person — were not found.
+Artikel 5 e.V. (16 Aug 2024) was searched at the board member's home
+because that was the registered address; the exit node was in a datacenter.
+Xfinity's residential AUP (effective 1 Feb 2021, still served) can suspend
+the line for serving anyone outside the LAN. US IEEE SAIDI for 2024 is
+662.6 minutes with major event days.

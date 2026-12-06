@@ -309,7 +309,8 @@ resale prices and marginal revenue.
 [dns-seizure](dns-seizure.md) · [supplier-shutdown](supplier-shutdown.md) ·
 [petals](petals.md) · [gensyn](gensyn.md) · [io-net](io-net.md) ·
 [salad](salad.md) · [vast-ai](vast-ai.md) · [akash](akash.md) ·
-[prime-intellect](prime-intellect.md) · [cost-math-dollar-a-day](cost-math-dollar-a-day.md)
+[prime-intellect](prime-intellect.md) · [cost-math-dollar-a-day](cost-math-dollar-a-day.md) ·
+[home-lab-fleets](home-lab-fleets.md)
 
 ## Sources
 
