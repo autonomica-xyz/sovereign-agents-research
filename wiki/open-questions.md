@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Open questions (the live backlog)
@@ -16,12 +16,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 6 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 two-digit `[NIP-nn:` entries, same set as 26 Nov–5 Dec). No nips
-  commits since 5 Dec 02:00 UTC. npack release is now **v0.13.3** (5 Dec
-  22:48 UTC; notes empty). The evening's commits are opt-in post-install
-  scripts, then always-allow from trusted publishers. Not a wire-format
-  registration and not an agent adoption.
+  **Re-checked 7 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 `[NIP-nn:` entries, same set as 26 Nov–6 Dec). No nips
+  commits since 6 Dec 02:00 UTC. npack release is now **v0.14.0** (6 Dec
+  21:07 UTC; notes empty). The commit message says "NIP-82 Flatpak/AppImage,
+  NIP-5A nsites, and NixOS support." That is a packaging claim, not a
+  wire-format registration and not an agent adoption.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -124,17 +124,13 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 89 models on
-  6 Dec** (12/86/0 on 5 Dec; 12/85 on 4 Dec). **1 provider attested at the
-  cluster, 0 at the model.** Confidential AI (Inexorable, Inc.) is
-  "End-to-end verified" on a c8s front-door check observed 5 Dec 23:00 UTC.
-  The same page says "0/1 current catalog models have an explicit check"
-  and raw GPU reports are not served. The catalog model is DeepSeek V4.1
-  Flash at $0.30/M in (declared). The old sentence "None is currently
-  verified by the independent attestation monitor" is gone. Site-wide the
-  attestation page says 10/105 checks are end-to-end verified, not 10
-  providers. Prem still absent. Which of the three added models (86→89)
-  was not identified.
+- confidentialinference.net provider count: **12 providers, 92 models on
+  7 Dec** (12/89 on 6 Dec). Attestation page: **9/105 end-to-end verified**
+  (was 10/105 on 6 Dec), 90/105 hardware+TCB verified. Confidential AI
+  remains cluster-verified and **0/1 catalog models** with an explicit
+  check (latest attempt observed 6 Dec 19:00 UTC). Raw GPU reports are not
+  served. Prem still absent. The three models added since 6 Dec were not
+  identified.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
   **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
@@ -142,6 +138,9 @@ topic page + log entry when answered. The 5 structural open problems live in
   Non-Bazaar on-chain: Taskmarket $27.1 (circular), Virtuals ACP $3.8.
   Superteam Earn $900 is venue records, not on-chain. Still 4/15.
   → [economy](pages/economy.md)
+- Settled W50 (30 Nov–7 Dec) was **not published** at 02:00 UTC 7 Dec.
+  `GET /v1/reports/latest` is still `weekly:2026-W49`, generated 30 Nov
+  15:17 UTC. Same miss pattern as the prior Monday.
 - Any satellite flag-of-convenience registry emerging in practice, or any
   registry transfer of a commercial satellite (Registration Convention
   Art. II(2)); any agent/owner-operated TT&C ground segment. Either would
@@ -446,6 +445,25 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [home-lab-fleets](pages/home-lab-fleets.md)
 - P3: **Confidential AI's catalog model gets an explicit check, or the
   directory serves a GPU report.** On 6 Dec the cluster check is
-  end-to-end verified and model coverage is 0/1. A model-level pass is the
-  upgrade from "front door verified."
+  end-to-end verified and model coverage is 0/1. **Re-checked 7 Dec:
+  still 0/1** (latest attempt observed 6 Dec 19:00 UTC). A model-level
+  pass is the upgrade from "front door verified."
   → [privacy-organ](pages/privacy-organ.md)
+
+## Added 2026-12-07 (rotation, constitution cell + watch list)
+
+- P2: **A published agent that refuses to act unless its constitution hash
+  matches a genesis entry the operator cannot append to, and whose checker
+  is not a parent process.** None found 7 Dec. Conway stores the hash in
+  the parent's SQLite. Anthropic's constitution is a living training
+  document with no hash. First such refusal upgrades the cell from
+  `theory`.
+  → [constitution-tamper-evident](pages/constitution-tamper-evident.md)
+- P3: **PunkGo any push after 2 Jul 2026, or a deployment that stores a
+  constitution rather than action claims.** 4 stars on 7 Dec. The paper
+  (23 Feb 2026) records what the actor claims, for a human approver.
+  → [constitution-tamper-evident](pages/constitution-tamper-evident.md)
+- P3: **Conway public repo any commit after 26 Aug 2026 that moves the
+  constitution hash out of the parent's database.** Still dormant. The
+  `exec` forbidden-pattern list does not name `constitution.md`.
+  → [constitution-tamper-evident](pages/constitution-tamper-evident.md)
