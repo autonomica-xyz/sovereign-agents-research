@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,11 +33,13 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **12 providers, 89 models on 6 Dec 2026; 1
-provider end-to-end verified at the cluster** (Confidential AI / Inexorable,
-Inc.; observed 5 Dec 23:00 UTC). That provider's page says 0/1 catalog
-models have an explicit check, and raw GPU reports are not served. Was
-12/86/0 on 5 Dec. The old "none is currently verified" sentence is gone.
+confidentialinference.net: **12 providers, 92 models on 7 Dec 2026** (was 12/89
+on 6 Dec). Attestation page: **9/105 end-to-end verified**, 90/105
+hardware+TCB verified. Confidential AI remains the cluster-verified
+provider; its page still says **0/1 catalog models have an explicit
+check** (latest attempt observed 6 Dec 19:00 UTC). Raw GPU reports are
+not served. Prem still absent. The three models added since 6 Dec were
+not identified.
 → [open problems](open-problems.md) #4.
 
 

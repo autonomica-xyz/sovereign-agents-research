@@ -3,7 +3,7 @@ title: "Open problem: inference confidentiality"
 category: open-problem
 status: seed
 sources: [wiki/pages/compute.md]
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Open problem: inference confidentiality
@@ -13,9 +13,9 @@ updated: 2026-12-06
 > Phala's CVMs and an unhardened GPU server (Nov), and three providers whose
 > front doors were copied (Dragos). An independent checker still showed 0
 > of 13 confidential-inference providers fully attested on 22 Nov 2026.
-> On 6 Dec 2026 the same directory listed 12 providers, 89 models, and 1
-> provider verified at the cluster, with 0/1 catalog models explicitly
-> checked.
+> On 7 Dec 2026 the same directory listed 12 providers, 92 models, 9/105
+> checks end-to-end verified, and 1 provider verified at the cluster, with
+> 0/1 catalog models explicitly checked.
 
 ## Details
 

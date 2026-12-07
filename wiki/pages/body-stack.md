@@ -2,7 +2,7 @@
 title: "Body stack: Nostr + Blossom + iroh + Mesh-LLM"
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 # Nostr + Blossom + iroh as the body of a digital organism
@@ -56,6 +56,12 @@ not agent-specific:
   v1.4.0–1.5.0 (19 Nov), Mesh-LLM v0.78–v0.80.0 (16 Nov; commits through 21
   Nov). **The public mesh is live**: public.meshllm.cloud, snapshot 16
   nodes / 285.4 GB pooled / 34 models on v0.80.0.
+- **Watch 7 Dec:** npack **v0.14.0** (6 Dec 21:07 UTC). Commit message says
+  "NIP-82 Flatpak/AppImage, NIP-5A nsites, and NixOS support." Release notes
+  empty. NIP-82 still absent from nostr-protocol/nips (82 `[NIP-nn:` entries,
+  same set, no commits since 6 Dec 02:00 UTC). Not a registration and not an
+  agent adoption. ngit GitHub path 404 again. nsyte `main` moved (6 Dec
+  08:51 UTC, secrets-scan grouping, #171); release still v0.29.0.
 - **Watch 6 Dec:** npack **v0.13.3** (5 Dec 22:48 UTC; also v0.13.2, v0.13.1,
   v0.13.0 the same evening). Release notes empty. Commits are opt-in
   post-install scripts, then "always allow" them from trusted publishers.
