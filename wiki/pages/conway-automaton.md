@@ -85,7 +85,7 @@ degrades gracefully and reproduces.
 
 ## Related
 
-[conway-cloud](conway-cloud.md) · [x402](x402.md) · [organisms](organisms.md) · [self-replication](self-replication.md)
+[conway-cloud](conway-cloud.md) · [x402](x402.md) · [organisms](organisms.md) · [self-replication](self-replication.md) · [constitution-tamper-evident](constitution-tamper-evident.md)
 
 ## Sources
 

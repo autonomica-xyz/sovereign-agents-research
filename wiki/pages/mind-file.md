@@ -3,7 +3,7 @@ title: "Mind file (SOUL.md and constitutions)"
 category: concept
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 # Mind file
@@ -16,8 +16,10 @@ updated: 2026-11-24
 
 ## Details
 
-- Inherited part: constitution or core rules, hash-checked so children
-  cannot be given a tampered one ([conway-automaton](conway-automaton.md)).
+- Inherited part: constitution or core rules. Conway hashes the file, but
+  the reference lives in the parent's database, and the parent writes both
+  the file and the hash ([constitution-tamper-evident](constitution-tamper-evident.md),
+  [conway-automaton](conway-automaton.md)).
 - Evolving part: self-description, goals, lessons.
 - Both should be signed and stored with the organism's memory
   ([agent-memory](agent-memory.md)).
@@ -34,7 +36,7 @@ character ([memory-poisoning](memory-poisoning.md)).
 
 ## Related
 
-[agent-memory](agent-memory.md) · [conway-automaton](conway-automaton.md) · [self-replication](self-replication.md) · [steganographic-state](steganographic-state.md)
+[agent-memory](agent-memory.md) · [conway-automaton](conway-automaton.md) · [constitution-tamper-evident](constitution-tamper-evident.md) · [self-replication](self-replication.md) · [steganographic-state](steganographic-state.md)
 
 ## Sources
 

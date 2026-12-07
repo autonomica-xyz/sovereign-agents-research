@@ -2,7 +2,7 @@
 title: "The distributed mind: identity without a single process"
 status: seed
 sources: []
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 # The distributed mind: identity without a single process
@@ -124,3 +124,14 @@ over replicas rather than a process.** Peer agreement on an answer is
 `research` (prompted models fail it without an external filter). A log-quorum
 in front of one designated driver is `prototype` (LogAct). Identity-as-quorum
 is `theory`. Full write-up: [consensus-replicas](consensus-replicas.md).
+
+## § Synthesis — constitution in tamper-evident storage (map cell C, filled 2026-12-07)
+
+A parent-checked file and a lab PDF are not a constitution the organism cannot
+be forced to rewrite. Conway hashes the file into the parent's database
+(dormant since 26 Aug 2026). Anthropic's constitution (22 Jan 2026) is a
+living training document with no hash on the page. Rekor's active shard held
+4,163,459,471 entries on 7 Dec 2026
+(<https://rekor.sigstore.dev/api/v1/log>) and does not refuse a new one. PunkGo
+records action claims for a human approver. Agent-held refusal is `theory`.
+Full write-up: [constitution-tamper-evident](constitution-tamper-evident.md).

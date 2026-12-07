@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 # Approaches map
@@ -49,7 +49,7 @@ live in their own pages (linked as they are written).
 | Mechanism | Maturity | Page/notes |
 |---|---|---|
 | Open weights + owned harness | production | [building-blocks](building-blocks.md) |
-| Constitution in tamper-evident storage | prototype | [distributed-mind](approaches-distributed-mind.md) |
+| Constitution in tamper-evident storage | `prototype` and dormant as a parent-checked file (Conway, last push 26 Aug 2026); `production` as a lab training text and as a public signature log; `theory` as a constitution the agent itself refuses to replace | [constitution-tamper-evident](constitution-tamper-evident.md) |
 | Consensus among replicas on actions | research (peer agreement; prompted models fail without an external filter); `prototype` for a log-quorum in front of one driver (LogAct, 9 stars); `theory` as identity-is-the-quorum — no instance | [consensus-replicas](consensus-replicas.md) |
 | Formal verification of critical paths | research | TODO |
 | Threshold-governed self-upgrade | research | [open-problems](open-problems.md) #2 |
