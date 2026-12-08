@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Open questions (the live backlog)
@@ -125,11 +125,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **12 providers, 92 models on
-  7 Dec** (12/89 on 6 Dec). Attestation page: **9/105 end-to-end verified**
-  (was 10/105 on 6 Dec), 90/105 hardware+TCB verified. Confidential AI
-  remains cluster-verified and **0/1 catalog models** with an explicit
-  check (latest attempt observed 6 Dec 19:00 UTC). Raw GPU reports are not
-  served. Prem still absent. The three models added since 6 Dec were not
+  8 Dec** (unchanged from 7 Dec). Attestation page: **10/106 end-to-end
+  verified** (was 9/105 on 7 Dec), **92/106** hardware+TCB (was 90/105).
+  Confidential AI cluster still end-to-end verified; latest attempt observed
+  8 Dec 01:00 UTC. Catalog model coverage still **0/1**. Raw GPU reports are
+  not served. Prem still absent. Which check moved the aggregate was not
   identified.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
@@ -138,9 +138,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   Non-Bazaar on-chain: Taskmarket $27.1 (circular), Virtuals ACP $3.8.
   Superteam Earn $900 is venue records, not on-chain. Still 4/15.
   → [economy](pages/economy.md)
-- Settled W50 (30 Nov–7 Dec) was **not published** at 02:00 UTC 7 Dec.
-  `GET /v1/reports/latest` is still `weekly:2026-W49`, generated 30 Nov
-  15:17 UTC. Same miss pattern as the prior Monday.
+- ~~Settled W50 (30 Nov–7 Dec) was not published at 02:00 UTC 7 Dec.~~
+  **Answered 8 Dec:** `GET /v1/reports/latest` is `weekly:2026-W50`, generated
+  7 Dec 15:17 UTC. On-chain **$8,394.86** (x402 $8,356.08 / 358,330 payments,
+  −54% vs the report's prior-week $18,151.99). Still 4 paying of 30 tracked.
+  Superteam Earn still $900 venue records. → [economy](pages/economy.md)
 - Any satellite flag-of-convenience registry emerging in practice, or any
   registry transfer of a commercial satellite (Registration Convention
   Art. II(2)); any agent/owner-operated TT&C ground segment. Either would
@@ -445,9 +447,10 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [home-lab-fleets](pages/home-lab-fleets.md)
 - P3: **Confidential AI's catalog model gets an explicit check, or the
   directory serves a GPU report.** On 6 Dec the cluster check is
-  end-to-end verified and model coverage is 0/1. **Re-checked 7 Dec:
-  still 0/1** (latest attempt observed 6 Dec 19:00 UTC). A model-level
-  pass is the upgrade from "front door verified."
+  end-to-end verified and model coverage is 0/1. **Re-checked 8 Dec:
+  still 0/1.** Cluster attempt observed 8 Dec 01:00 UTC is still
+  end-to-end verified. A model-level pass is the upgrade from "front door
+  verified."
   → [privacy-organ](pages/privacy-organ.md)
 
 ## Added 2026-12-07 (rotation, constitution cell + watch list)
@@ -467,3 +470,24 @@ topic page + log entry when answered. The 5 structural open problems live in
   constitution hash out of the parent's database.** Still dormant. The
   `exec` forbidden-pattern list does not name `constitution.md`.
   → [constitution-tamper-evident](pages/constitution-tamper-evident.md)
+
+## Added 2026-12-08 (rotation, purpose-trust cell + watch list)
+
+- P2: **A filed purpose trust whose declared purpose is a named agent's
+  continued operation, with no human beneficiary who has standing, and
+  whose enforcer a court cannot replace.** None found 8 Dec. Delaware
+  §3556 already lets the trustee pay a recipient without making it a
+  beneficiary. The court appointment power is the gap. First such
+  instrument upgrades the cell from `theory`.
+  → [purpose-trust-endowment](pages/purpose-trust-endowment.md)
+- P3: **A Cayman Trusts Act consolidation after the 2021 Revision that
+  states a duration rule for STAR trusts.** Part VIII of the revision
+  fetched 8 Dec states no cap. The Perpetuities Act was not fetched.
+  → [purpose-trust-endowment](pages/purpose-trust-endowment.md)
+- P3: **Oversight Board trust agreement (December 2025 PDF) readable, and
+  its enforcer is not a natural person.** The governance page lists named
+  human trustees. The PDF returned 401 on 8 Dec.
+  → [purpose-trust-endowment](pages/purpose-trust-endowment.md)
+- P3: **Settled W51** (due Monday 14 Dec, and likely after 02:00 UTC if
+  the 15:17 pattern holds). W50 on-chain was $8,394.86.
+  → [economy](pages/economy.md)
