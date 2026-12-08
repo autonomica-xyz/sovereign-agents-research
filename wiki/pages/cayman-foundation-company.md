@@ -3,7 +3,7 @@ title: "Cayman foundation company (2017)"
 category: legal
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-12-08
 ---
 
 # Cayman foundation company
@@ -32,7 +32,7 @@ sanctions and beneficial-ownership regimes.
 
 ## Related
 
-[swiss-foundation](swiss-foundation.md) · [legal-personhood](legal-personhood.md)
+[swiss-foundation](swiss-foundation.md) · [legal-personhood](legal-personhood.md) · [purpose-trust-endowment](purpose-trust-endowment.md)
 
 ## Sources
 

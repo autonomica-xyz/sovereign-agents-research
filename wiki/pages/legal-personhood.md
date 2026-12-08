@@ -3,7 +3,7 @@ title: "Legal personhood and wrappers: the organism's view"
 category: legal
 status: stable
 sources: [wiki/pages/approaches-legal.md]
-updated: 2026-11-24
+updated: 2026-12-08
 ---
 
 # Legal personhood and wrappers
@@ -26,6 +26,7 @@ updated: 2026-11-24
 | Cayman foundation company (2017) | Can have no members | At least one supervisor; directors | [cayman-foundation-company](cayman-foundation-company.md) |
 | Zero-member LLC (Bayern theory) | Yes, if the statute allows | Disputed whether any state allows it | [zero-member-llc](zero-member-llc.md) |
 | Delaware AIC Act (draft 2026) | AI as "manager" | One human/entity member | [delaware-aic-act](delaware-aic-act.md) |
+| Purpose trust (Delaware §3556; Cayman STAR) | No beneficiary with standing | Enforcer; court appoints if none serves | [purpose-trust-endowment](purpose-trust-endowment.md) |
 
 - Academic map: [algorithmic-entities](algorithmic-entities.md) (LoPucki)
   argues such entities are unstoppable under current law; bans are the
@@ -46,7 +47,7 @@ killed, so it should never hold the keys.
 
 ## Related
 
-[approaches-legal](approaches-legal.md) · [terra0](terra0.md) · [custodian-seizure](custodian-seizure.md) · [provider-kyc](provider-kyc.md)
+[approaches-legal](approaches-legal.md) · [terra0](terra0.md) · [custodian-seizure](custodian-seizure.md) · [provider-kyc](provider-kyc.md) · [purpose-trust-endowment](purpose-trust-endowment.md)
 
 ## Sources
 

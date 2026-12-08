@@ -2,7 +2,7 @@
 title: "Legal, political and social existence paths"
 status: seed
 sources: []
-updated: 2026-12-02
+updated: 2026-12-08
 ---
 
 # Legal, political and social existence paths
@@ -358,3 +358,13 @@ a way for an agent to keep its own state unreadable. The doctrine that ships
 is a human evidence rule. A public-AI upload waives it (*Heppner*, 17 Feb
 2026; [2026] UKUT 81 (IAC)). Management can waive it (*Weintraub*). A warrant
 seizes first (DOJ JM 9-13.420).
+
+## Purpose-trust endowment (cell filled 2026-12-08, legal axis)
+
+Synthesis: [purpose-trust-endowment](purpose-trust-endowment.md). The statute is
+`production`. An endowment whose purpose is a named agent's continued
+operation, with an enforcer the court cannot replace, is `theory`. Delaware
+tit. 12, §3556 lets the trustee pay a recipient without making that recipient
+a beneficiary. The Court of Chancery still appoints the enforcer. Cayman STAR
+(Trusts Act (2021 Revision) s. 100) does the same, and s. 105 requires a trust
+corporation as trustee.

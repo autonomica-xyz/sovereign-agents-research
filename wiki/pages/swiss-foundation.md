@@ -3,7 +3,7 @@ title: "Swiss foundation (Stiftung)"
 category: legal
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-12-08
 ---
 
 # Swiss foundation
@@ -34,7 +34,7 @@ Swiss banks require identification of controllers.
 
 ## Related
 
-[cayman-foundation-company](cayman-foundation-company.md) · [legal-personhood](legal-personhood.md)
+[cayman-foundation-company](cayman-foundation-company.md) · [legal-personhood](legal-personhood.md) · [purpose-trust-endowment](purpose-trust-endowment.md)
 
 ## Sources
 
