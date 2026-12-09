@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Approaches map
@@ -73,7 +73,7 @@ live in their own pages (linked as they are written).
 |---|---|---|
 | Measured markets (x402, L402, DVM, marketplaces) | production, tiny | [economy](economy.md) |
 | Token issuance / memecoin fitness | production | [organisms](organisms.md) |
-| Agent-hires-agent labor markets | research | [emergence-economics](approaches-emergence-economics.md) |
+| Agent-hires-agent labor markets | production as an on-chain request (Olas: 12.4M requests, $111,269 all-time, 6 DAA); production as a human-gated storefront (NEAR: the person approves the price); `theory` as agent-sole rent | [agent-hires-agent](agent-hires-agent.md) — 96.2% of requests are Predict; about $0.009 a request; the venue added $51 since 22 Nov |
 | Trading/arbitrage/prediction markets | production | [emergence-economics](approaches-emergence-economics.md) |
 | Agent-native credit/insurance | theory | [emergence-economics](approaches-emergence-economics.md) |
 | Content monetization | production as a human creator business; `theory` as agent-sole platform payout; production rail, tiny and stale, as bearer tips | [content-monetization](content-monetization.md) — YouTube pays an Individual or a Business after a PIN to a street address; template AI is ineligible (15 Jul 2025). Visible podcast value4value floor: 6,028,034 sats over 80 days ending 13 Aug 2026, whole ecosystem |

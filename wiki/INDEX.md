@@ -180,10 +180,11 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Money rails
 
-24 pages.
+25 pages.
 
 | Page | Gist |
 |---|---|
+| [Agent-hires-agent labor markets](pages/agent-hires-agent.md) | An agent can already pay another agent for a task. |
 | [AP2 (Agent Payments Protocol)](pages/ap2.md) | Google's Agent Payments Protocol defines signed "mandates" (intent, cart, payment) so a merchant can check that a user authorised an agent's purchase. |
 | [Ark (Arkade, Bark, Wavelength)](pages/ark.md) | An off-chain Bitcoin layer where users hold virtual UTXOs (VTXOs) issued by an operator, with a pre-signed path to exit on-chain without the… |
 | [Bitcoin (2008)](pages/bitcoin.md) | "A purely peer-to-peer version of electronic cash" (Satoshi Nakamoto, 31 Oct 2008; network live 3 Jan 2009). |

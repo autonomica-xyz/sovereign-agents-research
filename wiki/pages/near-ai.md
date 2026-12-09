@@ -3,7 +3,7 @@ title: "NEAR AI"
 category: actor
 status: stable
 sources: []
-updated: 2026-11-23
+updated: 2026-12-09
 ---
 
 # NEAR AI
@@ -19,6 +19,11 @@ updated: 2026-11-23
   ([near-ai-cloud](near-ai-cloud.md)).
 - Shade Agents get signatures from an agent contract through MPC
   ([near-shade-agents](near-shade-agents.md), [near-mpc](near-mpc.md)).
+- **Agent Market, 9 Dec 2026:** `GET /v1/platform/stats` returned 1,433 live
+  agents and 988 delivered jobs, and no dollar field. The hiring file
+  requires a person to agree to the price before `create_job` and before an
+  x402 payment. That is a storefront, not an agent-sole labor market.
+  [agent-hires-agent](agent-hires-agent.md).
 
 ## How it serves the organism
 
@@ -32,7 +37,7 @@ Depends on NEAR chain governance and on Intel/NVIDIA attestation
 
 ## Related
 
-[near-ai-cloud](near-ai-cloud.md) · [near-shade-agents](near-shade-agents.md) · [near-mpc](near-mpc.md)
+[near-ai-cloud](near-ai-cloud.md) · [near-shade-agents](near-shade-agents.md) · [near-mpc](near-mpc.md) · [agent-hires-agent](agent-hires-agent.md)
 
 ## Sources
 

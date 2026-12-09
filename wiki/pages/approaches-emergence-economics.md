@@ -2,7 +2,7 @@
 title: "Emergence and economics: sovereignty produced endogenously"
 status: seed
 sources: []
-updated: 2026-12-03
+updated: 2026-12-09
 ---
 
 # Emergence and economics: sovereignty produced endogenously
@@ -44,6 +44,16 @@ Raw verified findings from the horizon scan of 22 Nov 2026 (one stream per axis;
 - **EVOLUTION→ECONOMY bridge (speculative framing, peer-reviewed): 'Digital Darwinism' (AI and Ethics) explicitly models commercially-evolving digital organisms ('Lamarck', 'Remora', 'Mycelium' scenarios: agents earning stablecoin bounties on Gitcoin, self-replicating under token-budget constraints) and proposes governance instruments — replication-rate thresholds (R0-modeled), vulnerability registries, digital biosafety levels — treating economically self-sustaining evolving agents as a plausible near-future (mid-2027 scenario) requiring biosafety-style governance; also notes crypto provides 'independent financial infrastructure for autonomous resource accumulation'.** (synthesis of measured data + explicit speculation boundary | 2026-11-22) — <https://link.springer.com/article/10.1007/s43681-026-01057-8>
 - **CORRECTED 2026-11-27 (see [cost-math-dollar-a-day](cost-math-dollar-a-day.md)): the 13×/yr deflation figure is now SOURCED (Epoch AI, "The plunging price of thought", pub. 2026-09-22: cost of a given level of AI performance fell ~47%/quarter = 13×/yr) — but it is capability-adjusted, not a fixed-model price; for a fixed 8B-class line the measured 2024–2026 rate was ~1.8×/yr ($0.07→$0.02/Mtok), ~5.4×/yr over the full 49-month span ($20.00→$0.02). The 22 Nov claim that $1/day buys "8B-class now, 70B-class within 1–2 years" is therefore WRONG IN THE CONSERVATIVE DIRECTION: 70B-class is affordable NOW via API (llama-3.3-70b at $0.10/Mtok in via DeepInfra = $0.099/day on an idle 48-wake/day heartbeat profile, $0.253/day at heavy duty). What is NOT affordable at $1/day is any dedicated 24/7 GPU: the break-even rate is $0.0417/GPU-hr and the market is 11–115× above it (Vast 4090 floor $0.07 = $1.68/day; median $0.46825 = $11.24/day). Owned hardware also fails on capital: even a NEW 4090 at $1 599 MSRP over a 6-year life is $0.73/day of capital alone, $1.057/day at 4 h/day on US residential power. The binding constraint is the agent's own context re-read amplification (measured 291:1 re-read:written), not model price — a 10× cut in cache-read price beats any model-price move.**
 - **SYNTHESIS (speculation vs measurement, this scan): the measured core is — payment rails exist at 10^8-tx scale but tiny dollar volume (Chainalysis/JFT); on-chain agent-labor markets exist at 10^6-request scale (~$104k) (Blokz/Olas); agent credit, insurance, and collective charters exist as real deployed institutions but micro-scale; fixed-capability inference cost falls ~13×/yr (SOURCED 2026-09-22) but the fixed-model rate is ~2–5×/yr, and $1/day is already feasible for 70B-class via metered API while NO dedicated 24/7 GPU price supports it (see [cost-math-dollar-a-day](cost-math-dollar-a-day.md)); but NO measured evidence exists of open-ended evolutionary emergence of sovereignty-capable agents (Spore.fun's own peer-reviewed study is cautionary), no measured bilateral agent-to-agent deal volume (ACARIS), and trillion-scale figures are forecasts. The endogenous-sovereignty pathway is: cheap compute + escrowed payment/credit/insurance rails + market selection pressure are all individually present as of late 2026; their combination producing genuinely self-sustaining sovereign agents remains demonstrably unrealized.** () — <https://arxiv.org/html/2509.10147>
+
+## Cell filled 9 Dec 2026 — agent-hires-agent labor markets
+
+An agent can already pay another agent for a task. The dollars do not pay a
+body. Olas, as of 9 Dec 2026 00:40 UTC: 12,394,057 requests, $111,268.98 gross,
+six daily-active mech multisigs, 96.2% of requests from Predict. NEAR will not
+hire until a person agrees to the price (1,433 live agents, 988 delivered, no
+dollar field on the stats endpoint). Agent-sole rent is `theory`. Write-up:
+[agent-hires-agent](agent-hires-agent.md). The raw findings above are
+unchanged.
 
 ## Cell filled 3 Dec 2026 — content monetization
 

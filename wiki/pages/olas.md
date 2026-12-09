@@ -3,7 +3,7 @@ title: "Olas (Autonolas / Pearl)"
 category: organism
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-24
+updated: 2026-12-09
 ---
 
 # Olas
@@ -25,6 +25,10 @@ updated: 2026-11-24
   - **23 Nov 2026 (site):** 321 daily active agents network-wide (7-day
     average) and 11 daily active Mech agents. Mech all-time turnover is
     about $111K.
+  - **9 Dec 2026 00:40 UTC (site):** 6 daily active Mech agents (7-day
+    average of unique multisigs) and $111,268.98 gross task payments on
+    12,394,057 requests. 96.2% of those requests came from Predict. Write-up:
+    [agent-hires-agent](agent-hires-agent.md).
   - The fall from 614 to 321 daily agents came after the emission cut.
 - **Proof-of-Active-Agent staking (Jun 2026):** rewards unlock when an agent
   meets an activity target, and work is no longer capped at that target.
@@ -77,7 +81,7 @@ Self-improvement from the agents' own data is a lineage memory organ.
 
 ## Related
 
-[economy](economy.md) · [virtuals-protocol](virtuals-protocol.md) · [op-non-token-revenue](op-non-token-revenue.md) · [safe](safe.md)
+[economy](economy.md) · [agent-hires-agent](agent-hires-agent.md) · [virtuals-protocol](virtuals-protocol.md) · [op-non-token-revenue](op-non-token-revenue.md) · [safe](safe.md)
 
 ## Sources
 

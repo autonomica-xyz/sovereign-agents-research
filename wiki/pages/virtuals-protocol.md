@@ -63,7 +63,7 @@ from many vendors.
 
 ## Related
 
-[elizaos](elizaos.md) · [olas](olas.md) · [economy](economy.md) · [erc-8004](erc-8004.md) · [privy](privy.md)
+[elizaos](elizaos.md) · [olas](olas.md) · [economy](economy.md) · [agent-hires-agent](agent-hires-agent.md) · [erc-8004](erc-8004.md) · [privy](privy.md)
 
 ## Sources
 
