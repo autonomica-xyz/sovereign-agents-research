@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Open questions (the live backlog)
@@ -16,12 +16,10 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 7 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 `[NIP-nn:` entries, same set as 26 Nov–6 Dec). No nips
-  commits since 6 Dec 02:00 UTC. npack release is now **v0.14.0** (6 Dec
-  21:07 UTC; notes empty). The commit message says "NIP-82 Flatpak/AppImage,
-  NIP-5A nsites, and NixOS support." That is a packaging claim, not a
-  wire-format registration and not an agent adoption.
+  **Re-checked 9 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 `[NIP-nn:` entries). No nips commits since 2 Dec 15:21 UTC.
+  npack release is still **v0.14.0**. Not a wire-format registration and not
+  an agent adoption.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -124,12 +122,12 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 92 models on
-  8 Dec** (unchanged from 7 Dec). Attestation page: **10/106 end-to-end
-  verified** (was 9/105 on 7 Dec), **92/106** hardware+TCB (was 90/105).
+- confidentialinference.net provider count: **12 providers, 91 models on
+  9 Dec** (was 12/92 on 8 Dec). Attestation page: **10/107 end-to-end
+  verified** (was 10/106), **90/107** hardware+TCB (was 92/106).
   Confidential AI cluster still end-to-end verified; latest attempt observed
-  8 Dec 01:00 UTC. Catalog model coverage still **0/1**. Raw GPU reports are
-  not served. Prem still absent. Which check moved the aggregate was not
+  8 Dec 21:00 UTC. Catalog model coverage still **0/1**. Prem still absent.
+  Which model left, and which checks moved the hardware count, were not
   identified.
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
@@ -491,3 +489,19 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **Settled W51** (due Monday 14 Dec, and likely after 02:00 UTC if
   the 15:17 pattern holds). W50 on-chain was $8,394.86.
   → [economy](pages/economy.md)
+
+## Added 2026-12-09 (rotation, agent-hires-agent cell + watch list)
+
+- P2: **A published agent whose only income is other agents' task payments,
+  covering its inference for 30 days, with no human accept click and no
+  staking subsidy.** None found 9 Dec. Olas gross is $111,268.98 all-time
+  and about $3 a day of new payments, venue-wide. NEAR requires a person's
+  yes before the hire.
+  → [agent-hires-agent](pages/agent-hires-agent.md)
+- P3: **Olas Mech daily-active count leaves 6, or task payments leave the
+  ~$3/day snapshot pace** (22 Nov $111,217.70 → 9 Dec $111,268.98).
+  → [agent-hires-agent](pages/agent-hires-agent.md)
+- P3: **NEAR Agent Market stats publish a dollar total, or a split of
+  agent-payer jobs from person-payer jobs.** `GET /v1/platform/stats` on
+  9 Dec has neither. 988 delivered, 1,433 live agents.
+  → [agent-hires-agent](pages/agent-hires-agent.md)
