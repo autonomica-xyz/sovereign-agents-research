@@ -3,7 +3,7 @@ title: "dstack"
 category: technology
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 # dstack
@@ -29,6 +29,9 @@ updated: 2026-12-05
   hardware key provider (`tdx-seal`, no KMS or SGX), and with `secure_time`
   on refuses a host-controlled clock. SDKs unchanged (Go still v0.6.1). Data
   disks are not migrated across key epochs by default.
+- **Watch 9 Dec:** release still v0.6.7. `next` merged #1709 at 01:10 UTC:
+  `dstackup` requires KMS 0.6.6+, renders the 0.6 listener layout, and
+  registers attested root epoch 0. Not a release.
 - **Watch 5 Dec:** release still v0.6.7. Main merged three pulls on 4 Dec
   after 02:00 UTC: GPU host slot (#1710), volume reflink pack (#1706),
   SEV-SNP v5 reports (#1704). Not a release. near/mpc 3.20.0 targets
@@ -67,6 +70,7 @@ to move between bodies without losing them.
 - dstack paper, arXiv 2509.11555 — <https://arxiv.org/abs/2509.11555>
 - dstack v0.6.1 security release — <https://github.com/Dstack-TEE/dstack/releases/tag/v0.6.1>
 - dstack v0.6.7 (1 Dec 2026) — <https://github.com/Dstack-TEE/dstack/releases/tag/v0.6.7>
+- dstack #1709 (merged 9 Dec 2026, not a release) — <https://github.com/Dstack-TEE/dstack/pull/1709>
 - dstack-tutorial (DevProof, timelocks) — <https://github.com/amiller/dstack-tutorial>
 - ERC-733 — <https://www.erc733.org/>
 - Brave Leo verifier — <https://github.com/brave/near-verifier>
