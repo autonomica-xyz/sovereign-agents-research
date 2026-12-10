@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,13 +33,17 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **12 providers, 91 models on 9 Dec 2026** (was 12/92
-on 8 Dec). Attestation page, observed 9 Dec 02:02 UTC: **10/107 end-to-end
-verified** (was 10/106), **90/107** hardware+TCB (was 92/106). Confidential
-AI cluster still end-to-end verified; latest attempt observed 8 Dec 21:00
-UTC. Catalog model coverage still **0/1**. Prem still absent. Which model
-left the directory, and which checks moved the hardware count, were not
-identified. Provider data synced 8 Dec 08:49 UTC.
+confidentialinference.net: **12 providers, 89 models on 10 Dec 2026** (was
+12/91 on 9 Dec). Homepage: **1 attested now** (Confidential AI,
+end-to-end verified). Attestation page, fetched 10 Dec: **2/106
+end-to-end verified** (was 10/107), **90/106** hardware+TCB (was 90/107).
+The two end-to-end check counts on the page are Confidential AI 1 (latest
+attempt 9 Dec 17:00 UTC) and Tinfoil 1 (latest attempt 9 Dec 18:01 UTC);
+Tinfoil the provider is still incomplete evidence. A Confidential AI
+cluster (c8s) check on the same page is marked verified. Catalog coverage
+was not re-read as a 0/1 figure. Prem still absent. Which models left
+(91→89), and which checks left the prior 10/107 set, were not identified
+check by check. Provider data synced 9 Dec 07:17 UTC.
 → [open problems](open-problems.md) #4.
 
 
