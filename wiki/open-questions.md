@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Open questions (the live backlog)
@@ -16,7 +16,7 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 9 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  **Re-checked 10 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
   README (82 `[NIP-nn:` entries). No nips commits since 2 Dec 15:21 UTC.
   npack release is still **v0.14.0**. Not a wire-format registration and not
   an agent adoption.
@@ -122,13 +122,20 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 91 models on
-  9 Dec** (was 12/92 on 8 Dec). Attestation page: **10/107 end-to-end
-  verified** (was 10/106), **90/107** hardware+TCB (was 92/106).
-  Confidential AI cluster still end-to-end verified; latest attempt observed
-  8 Dec 21:00 UTC. Catalog model coverage still **0/1**. Prem still absent.
-  Which model left, and which checks moved the hardware count, were not
-  identified.
+- confidentialinference.net provider count: **12 providers, 89 models on
+  10 Dec** (was 12/91 on 9 Dec). Homepage: **1 attested now**. Attestation
+  page: **2/106 end-to-end verified** (was 10/107), **90/106** hardware+TCB
+  (was 90/107). The two end-to-end checks are Confidential AI 1 (latest
+  attempt 9 Dec 17:00 UTC) and Tinfoil 1 (9 Dec 18:01 UTC; provider still
+  incomplete). A Confidential AI cluster (c8s) check is marked verified.
+  Catalog 0/1 was not re-read. Prem still absent. Which models left, and
+  which checks left the prior 10, were not identified.
+  → [privacy-organ](pages/privacy-organ.md)
+- Any published agent whose seized disk plus a decoy password yields only
+  the decoy, and a later hidden-password boot restores keys that were not
+  in the decoy. Also: Shufflecake's multi-snapshot padding daemon shipped
+  and measured, or the VeraCrypt hidden-OS networking rule lifted.
+  → [deniable-encryption](pages/deniable-encryption.md)
 - Settled weekly agent-income figure: **$18,185 USDC on-chain, 23–30 Nov**
   (generated 30 Nov 15:17 UTC), 4 of 15 measurable venues. x402 sell-side
   **$18,154** / 700,477 payments, prior week $30,635 (**−41%**). The Monday
