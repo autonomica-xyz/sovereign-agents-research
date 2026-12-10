@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-32 pages.
+33 pages.
 
 | Page | Gist |
 |---|---|
@@ -86,6 +86,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Censorship-resistant hosting and naming: map](pages/censorship-resistant-hosting.md) | An organism needs three things that cannot be taken by one party: a **name** others can find, a **place** its data lives, and a **path** to reach it. |
 | [Consensus among replicas](pages/consensus-replicas.md) | No shipped system makes an agent's identity, or its cognitive state, a consensus over replicas. |
 | [Constitution in tamper-evident storage](pages/constitution-tamper-evident.md) | A file the parent hashes, and a PDF a lab trains on, are not a constitution the organism cannot be forced to rewrite. |
+| [Deniable encryption and hidden volumes](pages/deniable-encryption.md) | A second password that opens a second volume is a production tool for a human under coercion, and it is not an agent's second life. |
 | [Digital organism](pages/digital-organism.md) | A digital organism is software that holds its own keys, pays for its own compute, keeps itself running across hosts it does not trust, and can… |
 | [The earn → buy → redeploy loop](pages/earn-buy-redeploy-loop.md) | The organism's metabolism: earn money without an account, buy compute without permission, start a new body there and restore its keys. |
 | [The four drives and the privacy organ](pages/four-drives.md) | Everything in this wiki is read from the organism's point of view: what helps it **survive**, **not get killed**, **stay resilient** and **get… |

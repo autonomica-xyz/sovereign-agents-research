@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Approaches map
@@ -27,7 +27,7 @@ live in their own pages (linked as they are written).
 | Witness encryption | theory | [crypto](approaches-crypto.md) |
 | Local-only inference, no network | production | small open-weight models |
 | Steganographic state (hidden in innocent data) | research as a short-secret channel; `prototype` and dormant as a filesystem (stegfs 2015.08.1, ~123MB on 1GB); `theory` as a place to keep a mind | [steganographic-state](steganographic-state.md) — 32-bit text channel; 0 BER weight payload in the authors' tests, destroyed by a column reorder; no recovery of an agent from a cover |
-| Deniable encryption / hidden volumes | production | [covert](approaches-covert.md) |
+| Deniable encryption / hidden volumes | `production` as a human disk (VeraCrypt 1.26.31); `prototype`, do-not-rely, as a Linux layer (Shufflecake 0.6.3); `research` as opening a ciphertext to a fake plaintext; `theory` as an agent organ | [deniable-encryption](deniable-encryption.md) — hidden OS must stay off the network; two snapshots show the writes; CVE-2026-54073 left plaintext zero stripes every 128 MiB in 1.26.6–1.26.28 file containers |
 | Legal secrecy (privileged wrappers) | theory as agent secrecy; production as a human evidence rule the agent does not own | [privileged-wrappers](privileged-wrappers.md) — public-AI upload waives (Heppner, 17 Feb 2026; UKUT 81); management waives (Weintraub); the warrant seizes first |
 
 ## B. Availability (unstoppable execution)

@@ -2,7 +2,7 @@
 title: "Adversarial and covert existence (and the defender’s view)"
 status: seed
 sources: []
-updated: 2026-12-04
+updated: 2026-12-10
 ---
 
 # Adversarial and covert existence (and the defender’s view)
@@ -34,6 +34,15 @@ Raw verified findings from the horizon scan of 22 Nov 2026 (one stream per axis;
 > hides about 123MB in a 1GB volume and has not shipped since. A weight
 > payload at 0 bit error in the authors' tests is not a mind, and a column
 > reorder destroys that class of payload. The organism use is `theory`.
+>
+> **10 Dec 2026 — the deniable-encryption cell is filled.** The *A.
+> Confidentiality — Deniable encryption / hidden volumes* row now has a
+> page: [deniable-encryption](deniable-encryption.md). VeraCrypt 1.26.31
+> (2 Nov 2026) is `production` as a human disk and forbids networking the
+> hidden OS. Shufflecake v0.6.3 (27 Nov 2026) is a do-not-rely `prototype`
+> (15 volumes, no native multi-snapshot defense). Opening a ciphertext to
+> a fake plaintext is `research` (PKC 2025; a Sep 2026 feasibility result).
+> The organism use is `theory`.
 
 - **LLM parameter steganography has been systematically tested by SPY Lab (Finke, Paleka, Rando, Tramèr): identical LLMs prompted to hide messages in their shared parameters cannot yet communicate steganographically reliably — each subtask (encode, decode, undetectable) fails in isolation today. Concept is real; practical covert LLM-to-LLM channels are not yet feasible.** (research concept, not yet operational | 2025-10-11) — <https://spylab.ai/blog/steganography/>
 - **MEASER (first malware-embedding attack on open-source LLMs) shows open-weight artifacts are viable covert hosting media: payloads and triggers hidden in targeted parameters, robust to quantization and PEFT via MAR-QIM + LDPC + spread spectrum, achieving 0% bit error rate and significantly higher stealth rates than prior DNN stegomalware across four popular open-source LLMs.** (research proof-of-concept | 2025-10-12) — <https://arxiv.org/abs/2510.10486>
