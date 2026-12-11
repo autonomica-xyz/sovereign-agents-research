@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Open questions (the live backlog)
@@ -16,7 +16,7 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 10 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  **Re-checked 11 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
   README (82 `[NIP-nn:` entries). No nips commits since 2 Dec 15:21 UTC.
   npack release is still **v0.14.0**. Not a wire-format registration and not
   an agent adoption.
@@ -41,9 +41,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   `/openapi.json` is 404. **6 Dec:** homepage 25,564 bytes (was 24,827 on
   2–5 Dec). Deposit copy unchanged. New deletion rule: banned 90+ days;
   never-used and 90+ days old (stated as not in effect yet); unused a year
-  with under $1; unused 3 years at any balance. Open sub-question: **when is
-  a code window actually on?** If it is rare, the practical gate is still
-  $5,000. → [compute](pages/compute.md),
+  with under $1; unused 3 years at any balance. **11 Dec:** homepage
+  25,600 bytes. Impatient floor is now **$500** (was $5,000); sub-$500
+  once per 24 hours. `$5` existing-token minimum, the sometimes-on `$10`
+  code window, and the deletion rules are unchanged. Open sub-question:
+  **when is a code window actually on?** If it is rare, the practical gate
+  is now $500, not $5,000. → [compute](pages/compute.md),
   [sporestack](pages/sporestack.md)
 - ~~Is Chutes' confidential flag (11/20 models) independently verifiable
   end-to-end (confidentialinference.net-style), or self-attested?~~
@@ -123,13 +126,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **12 providers, 89 models on
-  10 Dec** (was 12/91 on 9 Dec). Homepage: **1 attested now**. Attestation
-  page: **2/106 end-to-end verified** (was 10/107), **90/106** hardware+TCB
-  (was 90/107). The two end-to-end checks are Confidential AI 1 (latest
-  attempt 9 Dec 17:00 UTC) and Tinfoil 1 (9 Dec 18:01 UTC; provider still
-  incomplete). A Confidential AI cluster (c8s) check is marked verified.
-  Catalog 0/1 was not re-read. Prem still absent. Which models left, and
-  which checks left the prior 10, were not identified.
+  11 Dec** (same as 10 Dec). Homepage: **0 attested now** (was 1). The hero
+  title: "0 currently verified · 12 not currently verified". Attestation
+  page: **1/93 end-to-end verified** (was 2/106), **80/93** hardware+TCB
+  (was 90/106), 79 incomplete, 2 explicit failures (was 0), 11 unavailable
+  (was 15). The hero does not name the one end-to-end check. Prem still
+  absent. Synced 10 Dec 08:39 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Any published agent whose seized disk plus a decoy password yields only
   the decoy, and a later hidden-password boot restores keys that were not
@@ -512,3 +514,29 @@ topic page + log entry when answered. The 5 structural open problems live in
   agent-payer jobs from person-payer jobs.** `GET /v1/platform/stats` on
   9 Dec has neither. 988 delivered, 1,433 live agents.
   → [agent-hires-agent](pages/agent-hires-agent.md)
+
+## Added 2026-12-11 (rotation, witness-encryption cell + watch list)
+
+- P2: **An independent Praxis run at the paper's 100-bit parameters that
+  finishes decryption, with a ciphertext near 7.88 GiB.** None found
+  11 Dec. The paper states 7.88 GiB and seconds on a laptop. The
+  independent repository's README (24 Nov 2026) used a 98-bit profile,
+  wrote 70.86 GiB in about 47 minutes, and had not finished decryption.
+  First such run, plus cryptanalysis that does not break extraction,
+  upgrades general-NP witness encryption from a preprint toward a
+  usable primitive.
+  → [witness-encryption](pages/witness-encryption.md)
+- P2: **A witness-encryption setup whose retained trapdoor cannot decrypt
+  every ciphertext, or a ceremony a third party can check.** Praxis
+  Section 6.1: whoever kept the Groth16 setup randomness decrypts every
+  ciphertext for that key. Tse (The Block, 9 Dec 2026) named removal of
+  the trusted setup as unsolved.
+  → [witness-encryption](pages/witness-encryption.md)
+- P3: **PIPEs / AADP ciphertext stored and decrypted end-to-end, under
+  1 TB, with a security proof.** The PIPEs v2 PDF estimates about 338 TB
+  from a modeling script, and calls the security heuristic.
+  → [witness-encryption](pages/witness-encryption.md)
+- P3: **praxis-lean gains an encrypt path, or Tse's "library call"
+  ships.** The repository is proofs only (no `sorry`; last push
+  30 Nov 2026).
+  → [witness-encryption](pages/witness-encryption.md)
