@@ -3,7 +3,7 @@ title: "SporeStack (and Slow Servers)"
 category: compute
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # SporeStack
@@ -11,12 +11,12 @@ updated: 2026-12-06
 > The archetypal machine-buyable VPS: fund a token with XMR, BTC or BCH and
 > drive servers through an API reachable over Tor and I2P, with no account.
 > EternalSeedBox was built on it. New-token issuance is **open**. As of
-> 1 Dec 2026 the homepage no longer offers a standing $10-with-a-code rate:
-> codes are sometimes activated for a $10 minimum, $5,000 creates a token
-> immediately, and a sub-$5,000 token (as little as $10) is allowed once per
-> 24 hours. The 7 Nov 2026 maintenance post said "no more new signups";
-> `POST /token` still contradicts that. As of 6 Dec 2026 unused tokens are
-> also deleted; the 90-day never-used rule is stated as not yet in effect.
+> 11 Dec 2026 the impatient floor is $500, not $5,000: codes are sometimes
+> activated for a $10 minimum, $500 creates a token immediately, and a
+> sub-$500 token (as little as $10) is allowed once per 24 hours. The
+> 7 Nov 2026 maintenance post said "no more new signups"; `POST /token`
+> still contradicts that. As of 6 Dec 2026 unused tokens are also deleted;
+> the 90-day never-used rule is stated as not yet in effect.
 
 ## Details
 
@@ -30,8 +30,14 @@ updated: 2026-12-06
   27 Nov is gone. `POST /token` is still in
   `api.sporestack.com/openapi.json` (summary "Token New"). The site-root
   `/openapi.json` is 404; the API host is the one that answers.
+- **11 Dec 2026:** homepage 25,600 bytes (was 25,564 on 6–10 Dec). The
+  impatient sentence is now "$500 will let you create a token if you are
+  impatient. Sub-$500 (as little as $10) tokens are allowed once per 24
+  hours." `$5` on an existing token, the sometimes-activated `$10` code
+  window, and the deletion rules (including "not in effect yet" on the
+  90-day never-used rule) are unchanged.
 - **6 Dec 2026:** homepage 25,564 bytes (was 24,827 on 2–5 Dec). Deposit
-  copy unchanged. New: "We delete tokens that meet the following criteria"
+  copy unchanged from 1 Dec ($5,000 impatient floor). New: "We delete tokens that meet the following criteria"
   — banned 90+ days; never used and 90+ days old ("a new policy and not in
   effect yet"); unused a whole year with less than $1; unused 3 years with
   any balance. "Not used" means no active servers or paid invoices.

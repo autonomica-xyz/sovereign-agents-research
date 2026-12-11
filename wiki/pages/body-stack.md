@@ -2,7 +2,7 @@
 title: "Body stack: Nostr + Blossom + iroh + Mesh-LLM"
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Nostr + Blossom + iroh as the body of a digital organism
@@ -56,6 +56,12 @@ not agent-specific:
   v1.4.0–1.5.0 (19 Nov), Mesh-LLM v0.78–v0.80.0 (16 Nov; commits through 21
   Nov). **The public mesh is live**: public.meshllm.cloud, snapshot 16
   nodes / 285.4 GB pooled / 34 models on v0.80.0.
+- **Watch 11 Dec:** iroh **v1.7.0** (10 Dec 19:55 UTC) turns post-quantum
+  key exchange on by default. Mesh-LLM stable tag **v0.81.0** (11 Dec
+  00:50 UTC). Notes include a micropayments guide and the 2 Dec CommitLLM
+  audit, not a new payments rail. NIP-82 still absent: 82
+  `[NIP-nn:` entries. No nips commits since 2 Dec 15:21 UTC. npack still
+  v0.14.0. ngit GitHub path 404 again.
 - **Watch 9 Dec:** nsyte **v0.29.2** (8 Dec 18:59 UTC; also v0.29.1 the same
   day). A relay that cannot return a full page is now a warning, and the
   events already received are kept. Dependency bumps only besides that.

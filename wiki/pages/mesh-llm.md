@@ -3,7 +3,7 @@ title: "Mesh LLM"
 category: technology
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 
 # Mesh LLM
@@ -37,6 +37,10 @@ updated: 2026-12-05
   drops the project's own "experimental software" sentence. That is a
   self-description edit, not a change to CommitLLM, which stays experimental
   and off by default.
+- **11 Dec 2026:** stable tag **v0.81.0** (published 11 Dec 00:50 UTC;
+  was prerelease v0.81.0-rc.2). The notes include a micropayments earnings
+  guide (docs, #2999) and the CommitLLM receipt audit already recorded on
+  2 Dec (#2981). Not a new payments rail.
 
 ## How it serves the organism
 

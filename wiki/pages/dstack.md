@@ -3,7 +3,7 @@ title: "dstack"
 category: technology
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # dstack
@@ -29,6 +29,9 @@ updated: 2026-12-09
   hardware key provider (`tdx-seal`, no KMS or SGX), and with `secure_time`
   on refuses a host-controlled clock. SDKs unchanged (Go still v0.6.1). Data
   disks are not migrated across key epochs by default.
+- **Watch 11 Dec:** release still v0.6.7. `next` merged three pulls on
+  10 Dec after 02:00 UTC: guest-OS release tags (#1748), JS SDK TypeScript 5
+  (#1733), safe syscall wrappers (#1747). Not a release.
 - **Watch 9 Dec:** release still v0.6.7. `next` merged #1709 at 01:10 UTC:
   `dstackup` requires KMS 0.6.6+, renders the 0.6 listener layout, and
   registers attested root epoch 0. Not a release.

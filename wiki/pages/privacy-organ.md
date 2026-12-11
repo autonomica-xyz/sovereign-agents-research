@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,17 +33,14 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **12 providers, 89 models on 10 Dec 2026** (was
-12/91 on 9 Dec). Homepage: **1 attested now** (Confidential AI,
-end-to-end verified). Attestation page, fetched 10 Dec: **2/106
-end-to-end verified** (was 10/107), **90/106** hardware+TCB (was 90/107).
-The two end-to-end check counts on the page are Confidential AI 1 (latest
-attempt 9 Dec 17:00 UTC) and Tinfoil 1 (latest attempt 9 Dec 18:01 UTC);
-Tinfoil the provider is still incomplete evidence. A Confidential AI
-cluster (c8s) check on the same page is marked verified. Catalog coverage
-was not re-read as a 0/1 figure. Prem still absent. Which models left
-(91→89), and which checks left the prior 10/107 set, were not identified
-check by check. Provider data synced 9 Dec 07:17 UTC.
+confidentialinference.net: **12 providers, 89 models on 11 Dec 2026**
+(same as 10 Dec). Homepage: **0 attested now** (was 1). The hero title
+reads "0 currently verified · 12 not currently verified (stale, failed,
+partial, or unobserved evidence)". Attestation page, fetched 11 Dec:
+**1/93 end-to-end verified** (was 2/106), **80/93** hardware+TCB (was
+90/106), 79 incomplete, **2 explicit failures** (was 0), 11 unavailable
+(was 15). The hero does not name the one end-to-end check. Prem still
+absent. Provider data synced 10 Dec 08:39 UTC.
 → [open problems](open-problems.md) #4.
 
 
