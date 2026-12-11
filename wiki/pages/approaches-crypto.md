@@ -2,7 +2,7 @@
 title: "Cryptographic alternatives to trusted hardware"
 status: seed
 sources: []
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 
 # Cryptographic alternatives to trusted hardware
@@ -68,6 +68,11 @@ Findings from a 23 Nov sweep; each number was read from the linked paper's own t
 Rotated-axis note (5 Dec): the functional-encryption / one-time-programs
 cell is filled on [functional-encryption](functional-encryption.md).
 Inner-product libraries are a dormant prototype. A one-time policy without
-hardware the agent holds is `theory`. Next thin crypto row is witness
-encryption (still scan bullets only; the PIPEs ciphertext size was not
-re-read this run).
+hardware the agent holds is `theory`.
+
+Rotated-axis note (11 Dec): the witness-encryption cell is filled on
+[witness-encryption](witness-encryption.md). The PIPEs PDF says on the
+order of 338 TB from a modeling script, heuristic security. Praxis
+(21 Nov 2026) is the new general-NP preprint: 7.88 GiB, not a library.
+Next thin crypto row is timelock / timed-release escrow (scan bullets
+only; drand tlock is production-with-a-committee).

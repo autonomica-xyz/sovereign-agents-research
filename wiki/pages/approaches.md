@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Approaches map
@@ -24,7 +24,7 @@ live in their own pages (linked as they are written).
 | MPC as substrate (mind secret-shared across nodes) | research | [crypto](approaches-crypto.md) |
 | Functional encryption / one-time programs | `prototype` and dormant for inner-product libraries (authors forbid production); `research` for noisy quadratic (QUILT, 15–28 min); `theory` as a mind or a one-time policy without hardware the agent holds | [functional-encryption](functional-encryption.md) |
 | Indistinguishability obfuscation (iO) | theory | [dead-ends](dead-ends.md) says "not today" — trajectory still tracked |
-| Witness encryption | theory | [crypto](approaches-crypto.md) |
+| Witness encryption | `research` as a preprint (Praxis, 7.88 GiB, no library, setup trapdoor); `research` and unstored as PIPEs (≈338 TB, heuristic); `theory` as an agent organ | [witness-encryption](witness-encryption.md) |
 | Local-only inference, no network | production | small open-weight models |
 | Steganographic state (hidden in innocent data) | research as a short-secret channel; `prototype` and dormant as a filesystem (stegfs 2015.08.1, ~123MB on 1GB); `theory` as a place to keep a mind | [steganographic-state](steganographic-state.md) — 32-bit text channel; 0 BER weight payload in the authors' tests, destroyed by a column reorder; no recovery of an agent from a cover |
 | Deniable encryption / hidden volumes | `production` as a human disk (VeraCrypt 1.26.31); `prototype`, do-not-rely, as a Linux layer (Shufflecake 0.6.3); `research` as opening a ciphertext to a fake plaintext; `theory` as an agent organ | [deniable-encryption](deniable-encryption.md) — hidden OS must stay off the network; two snapshots show the writes; CVE-2026-54073 left plaintext zero stripes every 128 MiB in 1.26.6–1.26.28 file containers |

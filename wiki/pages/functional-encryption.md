@@ -3,7 +3,7 @@ title: "Functional encryption and one-time programs"
 category: concept
 status: seed
 sources: []
-updated: 2026-12-05
+updated: 2026-12-11
 ---
 
 # Functional encryption and one-time programs
@@ -122,7 +122,7 @@ was found this run.
 
 [approaches-crypto](approaches-crypto.md) · [approaches](approaches.md) ·
 [fhe-inference](fhe-inference.md) · [dead-ends](dead-ends.md) ·
-[signal-svr3](signal-svr3.md)
+[witness-encryption](witness-encryption.md) · [signal-svr3](signal-svr3.md)
 
 ## Sources
 

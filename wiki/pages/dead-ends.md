@@ -2,7 +2,7 @@
 title: "Dead ends"
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-11-22
+updated: 2026-12-11
 ---
 
 # Dead ends (ruled out, with reasons)
@@ -14,7 +14,9 @@ From [state-of-the-art.md](../../docs/state-of-the-art.md) and
   SGX.fail break each vendor's root; a leaked attestation key lets an attacker
   join a quorum with fake members.
 - **iO / witness encryption as a key vault today** — Diamond iO: 15.8 min +
-  34.3 GB for a depth-0 circuit; 129 min + 225 GB at depth 10.
+  34.3 GB for a depth-0 circuit; 129 min + 225 GB at depth 10. A Nov 2026
+  witness-encryption preprint is 7.88 GiB and still not a vault the agent
+  holds ([witness-encryption](witness-encryption.md)).
 - **zkML at 70B** — no published 70B zk proof; zkLLM 13B <15 min is the
   frontier.
 - **Proof of deletion as anti-cloning** — impossible to prove; use a
