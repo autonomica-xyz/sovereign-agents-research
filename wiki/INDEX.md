@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-33 pages.
+34 pages.
 
 | Page | Gist |
 |---|---|
@@ -109,6 +109,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Steganographic state](pages/steganographic-state.md) | Hiding an agent's durable state inside data that looks innocent is not a mind, and it is not yet a backup. |
 | [Survival tiers (degraded modes)](pages/survival-tiers.md) | When money runs low the organism should not just stop. |
 | [Threshold custody (the self as a quorum)](pages/threshold-custody.md) | The organism's long-term key is split into shares held by independent machines, ideally on different TEE vendors and owners. |
+| [Witness encryption](pages/witness-encryption.md) | Encrypting a key to an NP statement, so that only a witness opens it, is not yet an organ. |
 | [Resilience patterns from worms](pages/worm-resilience-patterns.md) | Filling a companion to the site explainer Resilience patterns from worms (28 Nov 2026). |
 
 ## Technologies
