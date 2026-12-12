@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,14 +33,14 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **12 providers, 89 models on 11 Dec 2026**
-(same as 10 Dec). Homepage: **0 attested now** (was 1). The hero title
+confidentialinference.net: **12 providers, 88 models on 12 Dec 2026**
+(was 89 on 11 Dec). Homepage: **0 attested now**. The hero title still
 reads "0 currently verified · 12 not currently verified (stale, failed,
-partial, or unobserved evidence)". Attestation page, fetched 11 Dec:
-**1/93 end-to-end verified** (was 2/106), **80/93** hardware+TCB (was
-90/106), 79 incomplete, **2 explicit failures** (was 0), 11 unavailable
-(was 15). The hero does not name the one end-to-end check. Prem still
-absent. Provider data synced 10 Dec 08:39 UTC.
+partial, or unobserved evidence)". Attestation page, fetched 12 Dec:
+**1/97 end-to-end verified** (was 1/93), **87/97** hardware+TCB (was
+80/93), 87 incomplete (was 79), **0 explicit failures** (was 2), 9
+unavailable (was 11). The hero does not name the one end-to-end check.
+Prem still absent. Provider data synced 11 Dec 07:17 UTC.
 → [open problems](open-problems.md) #4.
 
 

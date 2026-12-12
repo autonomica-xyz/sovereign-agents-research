@@ -3,7 +3,7 @@ title: "dstack"
 category: technology
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # dstack
@@ -27,8 +27,18 @@ updated: 2026-12-11
   key-epoch crossing and `dstack-key-recovery`; v0.6.7 (1 Dec 2026) measures
   the app key epoch in RTMR3, MrConfigV3 and KMS certificates, adds a TDX
   hardware key provider (`tdx-seal`, no KMS or SGX), and with `secure_time`
-  on refuses a host-controlled clock. SDKs unchanged (Go still v0.6.1). Data
-  disks are not migrated across key epochs by default.
+  on refuses a host-controlled clock. Data disks are not migrated
+  across key epochs by default. v0.6.8 (11 Dec 2026, published
+  06:46 UTC) adds post-quantum TLS (`X25519MLKEM768`) on the KMS and
+  gateway, TLS 1.3 on the gateway proxy, and a per-app OS image list
+  that applies once the owner calls `setAllowAnyOsImage(false)` (the
+  flag stays on after the upgrade). SEV-SNP firmware 1.58+ version-5
+  reports are accepted. Guest OS tags are `os-v0.6.8`. SDKs unchanged
+  (Rust, Python, and JS 0.6.0; Go v0.6.1). Gateway kTLS offloads TLS
+  1.3 only on Linux 6.14+.
+- **Watch 12 Dec:** that release. `next` also merged a formal-verification
+  overview (#1754, 11 Dec 23:27 UTC). The map cell for formal
+  verification of critical paths is still TODO.
 - **Watch 11 Dec:** release still v0.6.7. `next` merged three pulls on
   10 Dec after 02:00 UTC: guest-OS release tags (#1748), JS SDK TypeScript 5
   (#1733), safe syscall wrappers (#1747). Not a release.
@@ -72,7 +82,7 @@ to move between bodies without losing them.
 - dstack repository — <https://github.com/Dstack-TEE/dstack>
 - dstack paper, arXiv 2509.11555 — <https://arxiv.org/abs/2509.11555>
 - dstack v0.6.1 security release — <https://github.com/Dstack-TEE/dstack/releases/tag/v0.6.1>
-- dstack v0.6.7 (1 Dec 2026) — <https://github.com/Dstack-TEE/dstack/releases/tag/v0.6.7>
+- dstack v0.6.8 (11 Dec 2026) — <https://github.com/Dstack-TEE/dstack/releases/tag/v0.6.8>
 - dstack #1709 (merged 9 Dec 2026, not a release) — <https://github.com/Dstack-TEE/dstack/pull/1709>
 - dstack-tutorial (DevProof, timelocks) — <https://github.com/amiller/dstack-tutorial>
 - ERC-733 — <https://www.erc733.org/>
