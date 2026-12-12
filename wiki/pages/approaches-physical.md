@@ -2,7 +2,7 @@
 title: "Physical and geographic hosting beyond mainstream cloud"
 status: seed
 sources: []
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 # Physical and geographic hosting beyond mainstream cloud
@@ -134,3 +134,21 @@ because that was the registered address; the exit node was in a datacenter.
 Xfinity's residential AUP (effective 1 Feb 2021, still served) can suspend
 the line for serving anyone outside the LAN. US IEEE SAIDI for 2024 is
 662.6 minutes with major event days.
+
+## Synthesis: mobile and embedded hosts
+
+Filled 12 Dec 2026. Full write-up:
+[mobile-embedded-hosts](mobile-embedded-hosts.md).
+
+The single `prototype` label was right about a harness a person
+installs and wrong about a body. hermes-openwrt (11 stars, feed
+`hermes-agent` 0.21.5-r28, last push 5 Dec 2026) runs the agent on
+vanilla OpenWrt and says a router cannot run the model. RouterClaw
+(56 stars, last push 18 Jul 2026) keeps the model at a provider and
+restores from a Windows PC after power loss. A Beryl AX spec is under
+8 W; a 9 Jan 2026 review measured 2.6 W idle, which is $4.14/year at
+the September 2026 US residential rate (18.17 ¢/kWh, preliminary).
+GSMA's eSIM page: the subscription manager can enable, disable, and
+delete the credentials for the life of the product. No agent on a
+vehicle computer was found. The 22 Nov bullet that put Ollama on the
+router does not match the README (12 Dec 2026).

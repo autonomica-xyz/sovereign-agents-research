@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Approaches map
@@ -38,7 +38,7 @@ live in their own pages (linked as they are written).
 | Permissionless compute markets (Akash, Nosana, …) | production | [compute](compute.md) |
 | Mesh/pooled compute (Mesh-LLM) | prototype | [body-stack](body-stack.md) |
 | Home-lab / self-hosted fleets | production as a human practice and as LAN software a person runs; `theory` as agent premises with no person | [home-lab-fleets](home-lab-fleets.md) — M4 idle 2.6–2.7 W (15 Nov 2024 review); $4.14/yr at the Sep 2026 US residential rate; the registered address is the warrant |
-| Mobile/embedded hosts (vehicles, routers, phones) | prototype | [physical](approaches-physical.md) |
+| Mobile/embedded hosts (vehicles, routers, phones) | `prototype` as a person-run harness; `theory` as an agent body | [mobile-embedded-hosts](mobile-embedded-hosts.md) — the router cannot run the model; Beryl AX idle 2.6 W is $4.14/yr; the SIM manager can disable the radio |
 | Orbital hosting (data centers / storage in space) | prototype | [physical](approaches-physical.md) §synthesis (seizure-resistance real; jurisdictional escape no — registry-state law follows the object, FCC deorbit clock = legal kill switch) |
 | Seabed data centers | prototype | [physical](approaches-physical.md) |
 | Jurisdictional arbitrage colocation | research | [physical](approaches-physical.md) |

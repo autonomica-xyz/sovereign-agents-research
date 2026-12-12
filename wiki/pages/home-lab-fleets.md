@@ -3,7 +3,7 @@ title: "Home-lab and self-hosted fleets"
 category: compute
 status: seed
 sources: []
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 # Home-lab and self-hosted fleets
@@ -106,6 +106,7 @@ minutes without (2.19 hours). That is the US average customer, not a UPS.
 ## Related
 
 [approaches-physical](approaches-physical.md) · [approaches](approaches.md) ·
+[mobile-embedded-hosts](mobile-embedded-hosts.md) ·
 [cost-math-dollar-a-day](cost-math-dollar-a-day.md) ·
 [stealth-hosting-scavenging](stealth-hosting-scavenging.md) ·
 [compute](compute.md)
