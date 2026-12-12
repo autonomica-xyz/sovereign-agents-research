@@ -214,7 +214,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Compute sources
 
-45 pages.
+46 pages.
 
 | Page | Gist |
 |---|---|
@@ -245,6 +245,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Unpaid hardware as substrate (IoT replication research)](pages/iot-substrate.md) | Anthropic's Frontier Red Team showed (12 Oct 2026) that small open models can stand up inference on cheap consumer devices, and sharded… |
 | [Lilypad (dormant)](pages/lilypad.md) | A decentralised compute network for AI jobs paid in crypto. |
 | [Marlin Oyster](pages/marlin-oyster.md) | A permissionless marketplace for TEE compute. |
+| [Mobile and embedded hosts](pages/mobile-embedded-hosts.md) | A travel router can run an agent harness for a few dollars a year in power, and the model is not on the router. |
 | [Morpheus (MOR)](pages/morpheus.md) | A decentralised AI network that routes inference requests to independent providers and pays them through MOR staking. |
 | [NEAR AI Cloud](pages/near-ai-cloud.md) | Confidential inference on Intel TDX plus NVIDIA confidential GPUs, using dstack as the OS layer. |
 | [Nesa](pages/nesa.md) | A decentralised inference network offering SDK and web inference with on-chain session deposits. |
