@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 # Open questions (the live backlog)
@@ -16,10 +16,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 11 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 `[NIP-nn:` entries). No nips commits since 2 Dec 15:21 UTC.
-  npack release is still **v0.14.0**. Not a wire-format registration and not
-  an agent adoption.
+  **Re-checked 12 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 `[NIP-nn:` entries). One commit since the 11 Dec check,
+  `f6a79e4` (11 Dec 22:55 UTC): typo fixes in ten NIP files, not a new
+  NIP. npack release is still **v0.14.0**. Not a wire-format
+  registration and not an agent adoption.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -44,7 +45,9 @@ topic page + log entry when answered. The 5 structural open problems live in
   with under $1; unused 3 years at any balance. **11 Dec:** homepage
   25,600 bytes. Impatient floor is now **$500** (was $5,000); sub-$500
   once per 24 hours. `$5` existing-token minimum, the sometimes-on `$10`
-  code window, and the deletion rules are unchanged. Open sub-question:
+  code window, and the deletion rules are unchanged. **12 Dec:** homepage
+  still 25,600 bytes. Deposit copy unchanged, including the $500
+  impatient floor. Open sub-question:
   **when is a code window actually on?** If it is rare, the practical gate
   is now $500, not $5,000. → [compute](pages/compute.md),
   [sporestack](pages/sporestack.md)
@@ -125,13 +128,13 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 89 models on
-  11 Dec** (same as 10 Dec). Homepage: **0 attested now** (was 1). The hero
+- confidentialinference.net provider count: **12 providers, 88 models on
+  12 Dec** (was 89 on 11 Dec). Homepage: **0 attested now**. The hero
   title: "0 currently verified · 12 not currently verified". Attestation
-  page: **1/93 end-to-end verified** (was 2/106), **80/93** hardware+TCB
-  (was 90/106), 79 incomplete, 2 explicit failures (was 0), 11 unavailable
-  (was 15). The hero does not name the one end-to-end check. Prem still
-  absent. Synced 10 Dec 08:39 UTC.
+  page: **1/97 end-to-end** (was 1/93), **87/97** hardware+TCB (was
+  80/93), 87 incomplete, 0 explicit failures (was 2), 9 unavailable
+  (was 11). The hero does not name the one end-to-end check. Prem still
+  absent. Synced 11 Dec 07:17 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Any published agent whose seized disk plus a decoy password yields only
   the decoy, and a later hidden-password boot restores keys that were not
@@ -540,3 +543,18 @@ topic page + log entry when answered. The 5 structural open problems live in
   ships.** The repository is proofs only (no `sorry`; last push
   30 Nov 2026).
   → [witness-encryption](pages/witness-encryption.md)
+
+## Added 2026-12-12 (rotation, mobile-embedded cell + watch list)
+
+- P2: **A published agent whose weights run on the router or the phone,
+  with no provider key, and whose restart does not need a person.**
+  None found 12 Dec. hermes-openwrt says a router cannot run a model.
+  RouterClaw (last push 18 Jul 2026) keeps the model at a provider and
+  restores from a Windows batch after power loss.
+  → [mobile-embedded-hosts](pages/mobile-embedded-hosts.md)
+- P3: **A published agent on a vehicle computer that is not the
+  manufacturer's telematics.** None found 12 Dec. NHTSA lists
+  over-the-air firmware-update security as research, not as a
+  demonstrated immobilizer.
+  → [mobile-embedded-hosts](pages/mobile-embedded-hosts.md)
+
