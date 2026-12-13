@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 # Open questions (the live backlog)
@@ -16,10 +16,9 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 12 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 `[NIP-nn:` entries). One commit since the 11 Dec check,
-  `f6a79e4` (11 Dec 22:55 UTC): typo fixes in ten NIP files, not a new
-  NIP. npack release is still **v0.14.0**. Not a wire-format
+  **Re-checked 13 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
+  README (82 `[NIP-nn:` entries). No commit since the 11 Dec typo-fix
+  `f6a79e4`. npack release is still **v0.14.0**. Not a wire-format
   registration and not an agent adoption.
   → [body-stack](pages/body-stack.md)
 
@@ -128,13 +127,14 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 88 models on
-  12 Dec** (was 89 on 11 Dec). Homepage: **0 attested now**. The hero
-  title: "0 currently verified · 12 not currently verified". Attestation
-  page: **1/97 end-to-end** (was 1/93), **87/97** hardware+TCB (was
-  80/93), 87 incomplete, 0 explicit failures (was 2), 9 unavailable
-  (was 11). The hero does not name the one end-to-end check. Prem still
-  absent. Synced 11 Dec 07:17 UTC.
+- confidentialinference.net provider count: **12 providers, 86 models on
+  13 Dec** (was 88 on 12 Dec). Homepage: **0 attested now**. The hero
+  title: "0 currently verified · 12 not currently verified". A hero stat
+  now reads **1 Tracked separately**. Attestation page: **1/99
+  end-to-end** (was 1/97), **87/99** hardware+TCB (was 87/97), 87
+  incomplete, 0 explicit failures, 11 unavailable (was 9). The hero does
+  not name the one end-to-end check. Prem still absent. Synced 12 Dec
+  07:17 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Any published agent whose seized disk plus a decoy password yields only
   the decoy, and a later hidden-password boot restores keys that were not
@@ -290,8 +290,10 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [cost-math-dollar-a-day](pages/cost-math-dollar-a-day.md)
 - P3: **Is confidentialinference.net's directory shrinking?** 86 → 85 → 82
   models over 25–27 Nov, then **12 providers / 81 models on 30 Nov** (Prem
-  dropped), then back up: **12/89 on 6 Dec**. Not a shrink this week. The
-  attested count left zero: 1 provider cluster-verified, 0/1 model checks.
+  dropped), then back up: **12/89 on 6 Dec**, **12/88 on 12 Dec**,
+  **12/86 on 13 Dec**. Down 3 models since 6 Dec, not a collapse.
+  Homepage attested count is still 0. Attestation page is 1/99
+  end-to-end.
   If the scrape is degrading rather than providers leaving, the directory
   stops being a usable proxy. → [privacy-organ](pages/privacy-organ.md)
 
@@ -557,4 +559,23 @@ topic page + log entry when answered. The 5 structural open problems live in
   over-the-air firmware-update security as research, not as a
   demonstrated immobilizer.
   → [mobile-embedded-hosts](pages/mobile-embedded-hosts.md)
+
+## Added 2026-12-13 (rotation, diaspora cell + watch list)
+
+- P2: **A published agent that resumes after n−k share-hosts are gone,
+  and whose capability is not a single file.** None found 13 Dec.
+  Horcrux (last push 11 Aug 2026) says there is no recovery if the
+  state file is lost. First such resume upgrades the organism use
+  from `theory`.
+  → [diaspora-partial-copies](pages/diaspora-partial-copies.md)
+- P3: **Storj's satellite repair constant, read from source, matches
+  or leaves the FAQ's 29-of-80 example.** The example is on the FAQ
+  and the repair page. The constant was not read.
+  → [diaspora-partial-copies](pages/diaspora-partial-copies.md)
+- P3: **Horcrux any push after 11 Aug 2026, or a grid that is not
+  localhost.** 0 stars.
+  → [diaspora-partial-copies](pages/diaspora-partial-copies.md)
+- P3: **A Swarm postage price in xBZZ or dollars, fetched.** Two price
+  URLs returned 404 on 13 Dec. The overhead percents are on the docs
+  page. → [diaspora-partial-copies](pages/diaspora-partial-copies.md)
 
