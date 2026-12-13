@@ -29,7 +29,7 @@ Slow; content not requested fades; small network.
 
 ## Related
 
-[ipfs](ipfs.md) · [i2p](i2p.md) · [censorship-resistant-hosting](censorship-resistant-hosting.md)
+[ipfs](ipfs.md) · [i2p](i2p.md) · [censorship-resistant-hosting](censorship-resistant-hosting.md) · [diaspora-partial-copies](diaspora-partial-copies.md)
 
 ## Sources
 

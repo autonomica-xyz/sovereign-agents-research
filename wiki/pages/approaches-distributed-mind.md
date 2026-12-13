@@ -2,7 +2,7 @@
 title: "The distributed mind: identity without a single process"
 status: seed
 sources: []
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 # The distributed mind: identity without a single process
@@ -135,3 +135,12 @@ living training document with no hash on the page. Rekor's active shard held
 (<https://rekor.sigstore.dev/api/v1/log>) and does not refuse a new one. PunkGo
 records action claims for a human approver. Agent-held refusal is `theory`.
 Full write-up: [constitution-tamper-evident](constitution-tamper-evident.md).
+
+## § Synthesis — diaspora (map cell F, filled 2026-12-13)
+
+Coded shares are a file. The map of those shares is still one capability.
+Storj's FAQ example is 29 of 80 pieces, and the account can be frozen.
+Tahoe defaults are 3-of-10. Horcrux (last push 11 Aug 2026) restores an
+agent session from one state file and says there is no recovery if that
+file is lost. A mind with no single capability is `theory`.
+Full write-up: [diaspora-partial-copies](diaspora-partial-copies.md).
