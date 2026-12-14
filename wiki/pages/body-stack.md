@@ -2,7 +2,7 @@
 title: "Body stack: Nostr + Blossom + iroh + Mesh-LLM"
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-12-11
+updated: 2026-12-14
 ---
 
 # Nostr + Blossom + iroh as the body of a digital organism
@@ -56,6 +56,15 @@ not agent-specific:
   v1.4.0–1.5.0 (19 Nov), Mesh-LLM v0.78–v0.80.0 (16 Nov; commits through 21
   Nov). **The public mesh is live**: public.meshllm.cloud, snapshot 16
   nodes / 285.4 GB pooled / 34 models on v0.80.0.
+- **Watch 14 Dec:** NIP-82 is on `nostr-protocol/nips` master. Commit
+  `8efedb1263` (13 Dec 02:58 UTC, "Zapstore spec") added `82.md` and the
+  README line. Status on the file: `draft` `optional`. Kinds: `32267`
+  application, `30063` release, `3063` asset. A later commit the same day
+  (`adf7c72659`, 23:45 UTC) removed the README kinds table and pointed at
+  a registry. Numeric `[NIP-nn:` entries: 83, including 82. npack release
+  is still **v0.14.0**. No agent adoption found in the tracked repos.
+  Relay publication of kind `32267` was not queried. ngit GitHub path 404
+  again.
 - **Watch 11 Dec:** iroh **v1.7.0** (10 Dec 19:55 UTC) turns post-quantum
   key exchange on by default. Mesh-LLM stable tag **v0.81.0** (11 Dec
   00:50 UTC). Notes include a micropayments guide and the 2 Dec CommitLLM
