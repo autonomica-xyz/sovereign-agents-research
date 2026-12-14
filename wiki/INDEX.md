@@ -429,7 +429,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Legal wrappers (as survival tools)
 
-11 pages.
+12 pages.
 
 | Page | Gist |
 |---|---|
@@ -441,6 +441,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Marshall Islands DAO LLC (2022)](pages/marshall-islands-dao-llc.md) | The Republic of the Marshall Islands' Decentralized Autonomous Organization Act 2022 (P.L. |
 | [Legal secrecy (privileged wrappers)](pages/privileged-wrappers.md) | Privilege does not make an agent's state unreadable. |
 | [Purpose-trust endowment](pages/purpose-trust-endowment.md) | A noncharitable purpose trust can hold assets for a declared purpose with no beneficiary who has standing to demand them. |
+| [Statutory kill switch](pages/statutory-kill-switch.md) | No statute fetched imposes a shutdown duty on a non-commercial self-host. |
 | [Swiss foundation (Stiftung)](pages/swiss-foundation.md) | A Swiss Stiftung has no owners: its assets belong to the foundation and are bound to its stated purpose. |
 | [Wyoming DAO LLC (2021) and DUNA (2024)](pages/wyoming-dao-llc.md) | Wyoming was the first US state to recognise DAOs: the DAO LLC (in force 1 July 2021) may be "algorithmically managed" by smart contracts, and the… |
 | [Zero-member LLC (Shawn Bayern)](pages/zero-member-llc.md) | Law professor Shawn Bayern argued (2014, developed in "Are Autonomous Entities Possible?", 2019) that a founder can form an LLC, adopt an… |
