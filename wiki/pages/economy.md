@@ -2,7 +2,7 @@
 title: "Agent economy: measured revenue"
 status: seed
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 # Agent economy — measured revenue (the page the daily rotation updates)
@@ -29,8 +29,9 @@ Survival rule reminder: income ≥ rent. Nothing above covers a $0.06/hr CVM
 payouts are a separate gate — they pay a tax person, not a key
 ([content-monetization](content-monetization.md)).
 
-Checked 8 Dec 2026: `GET /v1/reports/latest` is `weekly:2026-W50`, generated
-7 Dec 15:17 UTC. The Monday 02:00 UTC check missed it, same pattern as W49.
+Checked 14 Dec 2026, 02:00 UTC: `GET /v1/reports/latest` is still
+`weekly:2026-W50`, generated 7 Dec 15:17 UTC. W51 was not published.
+The reports page title is still "Nov 30–Dec 7".
 
 ## Screened baseline
 
