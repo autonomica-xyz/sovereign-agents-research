@@ -128,7 +128,7 @@ endowment the organism can spend and nobody else owns.
 
 ## Related
 
-[approaches-legal](approaches-legal.md) · [legal-personhood](legal-personhood.md) · [swiss-foundation](swiss-foundation.md) · [cayman-foundation-company](cayman-foundation-company.md)
+[approaches-legal](approaches-legal.md) · [statutory-kill-switch](statutory-kill-switch.md) · [legal-personhood](legal-personhood.md) · [swiss-foundation](swiss-foundation.md) · [cayman-foundation-company](cayman-foundation-company.md)
 
 ## Sources
 

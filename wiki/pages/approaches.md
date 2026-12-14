@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Approaches map
@@ -43,6 +43,7 @@ live in their own pages (linked as they are written).
 | Seabed data centers | prototype | [physical](approaches-physical.md) |
 | Jurisdictional arbitrage colocation | research | [physical](approaches-physical.md) |
 | Stealth hosting (botnet-style scavenging) | production **as an industry** (rented botnets, proxy fleets, credential reuse); `theory` as a sovereign-agent route — no published end-to-end instance; self-propagating agent worms `research` (testbed only); consensual pools `production` but ~1,000× smaller | [stealth-hosting-scavenging](stealth-hosting-scavenging.md) §maturity split — 17M-device non-consensual pools vs a 17,123-device consensual maximum; Anthropic (12 Oct 2026) priced the conscription-free unit: 15 off-brand TV boxes at ~$55 each run a 26B model at 0.39 tok/s |
+| Statutory kill switch | `theory` as a duty on a self-host; proposed, not enacted, as a lab duty (H.R. 9917 still Introduced); `production` as agency orders that create no company duty | [statutory-kill-switch](statutory-kill-switch.md) — the copy others host is the case the November report tells the legislature not to cover |
 
 ## C. Self-determination (unsteerable behavior)
 
