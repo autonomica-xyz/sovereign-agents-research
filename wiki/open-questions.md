@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Open questions (the live backlog)
@@ -16,10 +16,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [survive](pages/survive.md)
 - npack / NIP-82 software-publishing: does the wire format get registered as
   a canonical NIP, and does any *agent* adopt it as its update channel?
-  **Re-checked 13 Dec: still no.** NIP-82 absent from the nostr-protocol/nips
-  README (82 `[NIP-nn:` entries). No commit since the 11 Dec typo-fix
-  `f6a79e4`. npack release is still **v0.14.0**. Not a wire-format
-  registration and not an agent adoption.
+  **Re-checked 14 Dec: the file is in the canonical repo, marked draft.**
+  Commit `8efedb1263` (13 Dec 02:58 UTC) added `82.md` (NIP-82, Software
+  Applications, `draft` `optional`) and the README line. Kinds `32267`,
+  `30063`, and `3063`. Numeric `[NIP-nn:` entries: 83. npack release is
+  still **v0.14.0**. **Agent adoption: still no** in the tracked repos.
+  Relay publication of kind `32267` was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -118,6 +120,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   filter). A log-quorum in front of one designated driver is `prototype`
   (LogAct, 9 stars, admin client sets policy). Identity-as-quorum is
   `theory`. → [consensus-replicas](pages/consensus-replicas.md)
+- Which California bills did Executive Order N-16-26 mean? The order
+  (signed 11 Dec 2026) says members introduced bills that week on
+  emergency shutdown authority, independent verification, and recursive
+  self-improvement, and names no bill. A leginfo search page did not
+  return a dated December introduction. → [statutory-kill-switch](pages/statutory-kill-switch.md)
 
 ## P3 — monitoring
 
@@ -128,13 +135,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **12 providers, 86 models on
-  13 Dec** (was 88 on 12 Dec). Homepage: **0 attested now**. The hero
-  title: "0 currently verified · 12 not currently verified". A hero stat
-  now reads **1 Tracked separately**. Attestation page: **1/99
-  end-to-end** (was 1/97), **87/99** hardware+TCB (was 87/97), 87
-  incomplete, 0 explicit failures, 11 unavailable (was 9). The hero does
-  not name the one end-to-end check. Prem still absent. Synced 12 Dec
-  07:17 UTC.
+  14 Dec** (same headline as 13 Dec). Homepage: **0 attested now**, **1
+  Tracked separately**. Synced 13 Dec 07:17 UTC. Attestation page:
+  **1/96 end-to-end** (was 1/99), **86/96** hardware+TCB (was 87/99), 86
+  incomplete (was 87), 0 explicit failures, 9 unavailable (was 11). The
+  page does not name the one end-to-end check. Prem still absent.
   → [privacy-organ](pages/privacy-organ.md)
 - Any published agent whose seized disk plus a decoy password yields only
   the decoy, and a later hidden-password boot restores keys that were not
@@ -291,9 +296,9 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **Is confidentialinference.net's directory shrinking?** 86 → 85 → 82
   models over 25–27 Nov, then **12 providers / 81 models on 30 Nov** (Prem
   dropped), then back up: **12/89 on 6 Dec**, **12/88 on 12 Dec**,
-  **12/86 on 13 Dec**. Down 3 models since 6 Dec, not a collapse.
-  Homepage attested count is still 0. Attestation page is 1/99
-  end-to-end.
+  **12/86 on 13 Dec and 14 Dec**. Homepage attested count is still 0.
+  Attestation page is **1/96** end-to-end (was 1/99). The denominator
+  moved; the headline model count did not.
   If the scrape is degrading rather than providers leaving, the directory
   stops being a usable proxy. → [privacy-organ](pages/privacy-organ.md)
 
