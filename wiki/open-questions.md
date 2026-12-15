@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # Open questions (the live backlog)
@@ -18,10 +18,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   a canonical NIP, and does any *agent* adopt it as its update channel?
   **Re-checked 14 Dec: the file is in the canonical repo, marked draft.**
   Commit `8efedb1263` (13 Dec 02:58 UTC) added `82.md` (NIP-82, Software
-  Applications, `draft` `optional`) and the README line. Kinds `32267`,
-  `30063`, and `3063`. Numeric `[NIP-nn:` entries: 83. npack release is
-  still **v0.14.0**. **Agent adoption: still no** in the tracked repos.
-  Relay publication of kind `32267` was not queried.
+  Applications, `draft` `optional`). Kinds `32267`, `30063`, and `3063`.
+  **Re-checked 15 Dec: unchanged.** Last nips commit is still
+  `adf7c72659` (13 Dec 23:45 UTC). npack release is still **v0.14.0**.
+  **Agent adoption: still no.** Relay publication of kind `32267` was
+  not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -134,12 +135,13 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **12 providers, 86 models on
-  14 Dec** (same headline as 13 Dec). Homepage: **0 attested now**, **1
-  Tracked separately**. Synced 13 Dec 07:17 UTC. Attestation page:
-  **1/96 end-to-end** (was 1/99), **86/96** hardware+TCB (was 87/99), 86
-  incomplete (was 87), 0 explicit failures, 9 unavailable (was 11). The
-  page does not name the one end-to-end check. Prem still absent.
+- confidentialinference.net provider count: **13 providers, 88 models on
+  15 Dec** (was 12/86 on 14 Dec). Homepage: **0 attested now**, **1
+  Tracked separately**. Synced 14 Dec 16:18 UTC. Attestation page:
+  **1/100 end-to-end** (was 1/96), **88/100** hardware+TCB (was 86/96),
+  88 incomplete, 1 explicit failure (was 0), 10 unavailable (was 9).
+  Prem is named in the 13-provider catalog; a row marks it "Not measured
+  · stale". The page does not name the one end-to-end check.
   → [privacy-organ](pages/privacy-organ.md)
 - Any published agent whose seized disk plus a decoy password yields only
   the decoy, and a later hidden-password boot restores keys that were not
@@ -296,9 +298,10 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **Is confidentialinference.net's directory shrinking?** 86 → 85 → 82
   models over 25–27 Nov, then **12 providers / 81 models on 30 Nov** (Prem
   dropped), then back up: **12/89 on 6 Dec**, **12/88 on 12 Dec**,
-  **12/86 on 13 Dec and 14 Dec**. Homepage attested count is still 0.
-  Attestation page is **1/96** end-to-end (was 1/99). The denominator
-  moved; the headline model count did not.
+  **12/86 on 13 Dec and 14 Dec**, then **13/88 on 15 Dec** (Prem named
+  again, row "Not measured · stale"). Homepage attested count is still 0.
+  Attestation page is **1/100** end-to-end (was 1/96), **1 explicit
+  failure** (was 0).
   If the scrape is degrading rather than providers leaving, the directory
   stops being a usable proxy. → [privacy-organ](pages/privacy-organ.md)
 
@@ -505,8 +508,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   its enforcer is not a natural person.** The governance page lists named
   human trustees. The PDF returned 401 on 8 Dec.
   → [purpose-trust-endowment](pages/purpose-trust-endowment.md)
-- P3: **Settled W51** (due Monday 14 Dec, and likely after 02:00 UTC if
-  the 15:17 pattern holds). W50 on-chain was $8,394.86.
+- ~~P3: **Settled W51** (due Monday 14 Dec, and likely after 02:00 UTC if
+  the 15:17 pattern holds). W50 on-chain was $8,394.86.~~
+  **Answered 15 Dec:** `GET /v1/reports/latest` is `weekly:2026-W51`,
+  generated 14 Dec 15:17 UTC. On-chain **$8,151.90** (x402 $8,101.07 /
+  367,340 payments, −3% vs the report's prior-week $8,355.02). Still 4
+  paying of 30. Superteam Earn $2,280 venue records (was $900).
   → [economy](pages/economy.md)
 
 ## Added 2026-12-09 (rotation, agent-hires-agent cell + watch list)
@@ -583,4 +590,30 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **A Swarm postage price in xBZZ or dollars, fetched.** Two price
   URLs returned 404 on 13 Dec. The overhead percents are on the docs
   page. → [diaspora-partial-copies](pages/diaspora-partial-copies.md)
+
+## Added 2026-12-15 (rotation, agent-native credit + watch list)
+
+- P2: **A published agent that draws and repays a line with its own key,
+  no owner signature and no human sponsor, and whose draw pays its
+  inference for 30 days.** None found 15 Dec. Fianza's Scout did the
+  loop on testnet and is Fianza's. RSoft's no-human ceiling is $2, and
+  the counters were not a loaded book.
+  → [agent-native-credit](pages/agent-native-credit.md)
+- P2: **An insurance policy whose named insured is the agent or its key,
+  with a published limit and premium, paying the agent's loss.** None
+  found 15 Dec. ElevenLabs (12 Feb 2026) states an AIUC-1 policy is
+  live and prints no carrier, limit, or premium. A $50M-per-policy
+  figure was not on AIUC's pages.
+  → [agent-native-credit](pages/agent-native-credit.md)
+- P3: **Fianza score-signing key leaves plaintext config, or mainnet
+  leaves "one agent, scores published manually."** Getting-started page,
+  15 Dec.
+  → [agent-native-credit](pages/agent-native-credit.md)
+- P3: **Priors homepage counters leave the em dash, with a repayment
+  total a third party can read.** 15 Dec: "Reading the ledger…".
+  → [agent-native-credit](pages/agent-native-credit.md)
+- P3: **Settled W52** (due Monday 21 Dec, and likely after 02:00 UTC if
+  the 15:17 pattern holds). W51 on-chain was $8,151.90.
+  → [economy](pages/economy.md)
+
 
