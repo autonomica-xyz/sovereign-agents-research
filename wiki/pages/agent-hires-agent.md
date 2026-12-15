@@ -134,7 +134,7 @@ third party can see that the hire happened. That is a metabolism in form.
 
 ## Related
 
-[approaches-emergence-economics](approaches-emergence-economics.md) · [economy](economy.md) · [olas](olas.md) · [near-ai](near-ai.md) · [virtuals-protocol](virtuals-protocol.md) · [cost-math-dollar-a-day](cost-math-dollar-a-day.md) · [content-monetization](content-monetization.md)
+[approaches-emergence-economics](approaches-emergence-economics.md) · [economy](economy.md) · [olas](olas.md) · [near-ai](near-ai.md) · [virtuals-protocol](virtuals-protocol.md) · [cost-math-dollar-a-day](cost-math-dollar-a-day.md) · [content-monetization](content-monetization.md) · [agent-native-credit](agent-native-credit.md)
 
 ## Sources
 

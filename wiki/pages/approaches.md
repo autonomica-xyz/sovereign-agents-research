@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 # Approaches map
@@ -76,7 +76,7 @@ live in their own pages (linked as they are written).
 | Token issuance / memecoin fitness | production | [organisms](organisms.md) |
 | Agent-hires-agent labor markets | production as an on-chain request (Olas: 12.4M requests, $111,269 all-time, 6 DAA); production as a human-gated storefront (NEAR: the person approves the price); `theory` as agent-sole rent | [agent-hires-agent](agent-hires-agent.md) — 96.2% of requests are Predict; about $0.009 a request; the venue added $51 since 22 Nov |
 | Trading/arbitrage/prediction markets | production | [emergence-economics](approaches-emergence-economics.md) |
-| Agent-native credit/insurance | theory | [emergence-economics](approaches-emergence-economics.md) |
+| Agent-native credit/insurance | `prototype` as a testnet loop and as owner-consented mainnet lines; announced, terms unpublished, as company liability cover; `theory` as agent-sole rent or an agent as the insured | [agent-native-credit](agent-native-credit.md) — Fianza's Scout ran the loop on testnet; mainnet is one agent, scored by hand; the no-human ceiling fetched is $2; ElevenLabs states a policy is live and prints no limit |
 | Content monetization | production as a human creator business; `theory` as agent-sole platform payout; production rail, tiny and stale, as bearer tips | [content-monetization](content-monetization.md) — YouTube pays an Individual or a Business after a PIN to a street address; template AI is ineligible (15 Jul 2025). Visible podcast value4value floor: 6,028,034 sats over 80 days ending 13 Aug 2026, whole ecosystem |
 | $1/day cost math for a 24/7 open-weight agent | production (metered-API route), unattainable on dedicated 24/7 GPU | [cost-math-dollar-a-day](cost-math-dollar-a-day.md) — 70B-class affordable via API today; break-even $0.0417/GPU-hr vs $0.07 floor / $0.46825 median |
 
