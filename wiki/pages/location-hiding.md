@@ -3,7 +3,7 @@ title: "Location hiding"
 category: concept
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-23
+updated: 2026-12-16
 ---
 
 # Location hiding
@@ -34,13 +34,15 @@ one body to the next.
 - Default relays (n0's iroh relays, popular Nostr relays) see connection
   metadata ([op-metadata-privacy](op-metadata-privacy.md)).
 - Onion services can be deanonymised by traffic analysis and server
-  misconfiguration.
+  misconfiguration. A stable introduction circuit is a measured case:
+  the production lifetime is still 18–24 hours
+  ([onion-service-stability](onion-service-stability.md)).
 - TEEs are not hidden: attestation reveals hardware identity (PPID, chip ID)
   to whoever verifies it.
 
 ## Related
 
-[privacy-organ](privacy-organ.md) · [not-get-killed](not-get-killed.md) · [op-metadata-privacy](op-metadata-privacy.md) · [steganographic-state](steganographic-state.md)
+[privacy-organ](privacy-organ.md) · [not-get-killed](not-get-killed.md) · [onion-service-stability](onion-service-stability.md) · [op-metadata-privacy](op-metadata-privacy.md)
 
 ## Sources
 

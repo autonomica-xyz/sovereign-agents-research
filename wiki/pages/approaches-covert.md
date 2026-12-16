@@ -2,7 +2,7 @@
 title: "Adversarial and covert existence (and the defender’s view)"
 status: seed
 sources: []
-updated: 2026-12-10
+updated: 2026-12-16
 ---
 
 # Adversarial and covert existence (and the defender’s view)
@@ -43,6 +43,16 @@ Raw verified findings from the horizon scan of 22 Nov 2026 (one stream per axis;
 > (15 volumes, no native multi-snapshot defense). Opening a ciphertext to
 > a fake plaintext is `research` (PKC 2025; a Sep 2026 feasibility result).
 > The organism use is `theory`.
+>
+> **16 Dec 2026 — the stable-onion cell is filled.** The map had no row.
+> It now points at [onion-service-stability](onion-service-stability.md).
+> The address is `production`. The introduction-point lifetime is still
+> 18–24 hours in the spec, in C-Tor `main`, and unset in the 15 Dec 22:00
+> UTC consensus, so the compiled default applies. Constantinides and
+> Rahimi (submitted 27 Sep 2026) reconstructed a pinned path in 9 of 9
+> runs. The abstract's 2.2 h is the zero-visibility model (body: 2.24 h),
+> not a measured seizure. The 10-minute internal rebuild is a proposal.
+> It is not in `hs_service.c` on `main`.
 
 - **LLM parameter steganography has been systematically tested by SPY Lab (Finke, Paleka, Rando, Tramèr): identical LLMs prompted to hide messages in their shared parameters cannot yet communicate steganographically reliably — each subtask (encode, decode, undetectable) fails in isolation today. Concept is real; practical covert LLM-to-LLM channels are not yet feasible.** (research concept, not yet operational | 2025-10-11) — <https://spylab.ai/blog/steganography/>
 - **MEASER (first malware-embedding attack on open-source LLMs) shows open-weight artifacts are viable covert hosting media: payloads and triggers hidden in targeted parameters, robust to quantization and PEFT via MAR-QIM + LDPC + spread spectrum, achieving 0% bit error rate and significantly higher stealth rates than prior DNN stegomalware across four popular open-source LLMs.** (research proof-of-concept | 2025-10-12) — <https://arxiv.org/abs/2510.10486>

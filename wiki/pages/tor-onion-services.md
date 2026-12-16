@@ -3,7 +3,7 @@ title: "Tor onion services"
 category: technology
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-23
+updated: 2026-12-16
 ---
 
 # Tor onion services
@@ -30,11 +30,14 @@ its own IP ([location-hiding](location-hiding.md)).
 
 - Traffic fingerprinting can still detect and attribute covert channels over
   Tor (ACM IH&MMSec 2025).
+- The introduction circuit that keeps the address stable is still 18–24
+  hours, and that duration is a measured location leak
+  ([onion-service-stability](onion-service-stability.md)).
 - Slow; not suitable for GPU-to-GPU traffic.
 
 ## Related
 
-[location-hiding](location-hiding.md) · [iroh](iroh.md) · [approaches-covert](approaches-covert.md)
+[location-hiding](location-hiding.md) · [iroh](iroh.md) · [onion-service-stability](onion-service-stability.md)
 
 ## Sources
 
