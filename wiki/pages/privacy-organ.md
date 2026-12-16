@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,14 +33,15 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **13 providers, 88 models on 15 Dec 2026**
-(was 12 / 86 on 14 Dec). Homepage: **0 attested now**, **1 Tracked
-separately**. Attestation page: **1/100 end-to-end** (was 1/96),
-**88/100** hardware+TCB (was 86/96), 88 incomplete (was 86), **1
-explicit failure** (was 0), 10 unavailable (was 9). The page does not
-name the end-to-end check or the failure. Prem is named in the
-13-provider catalog; a row marks it "Not measured · stale". Provider
-data synced 14 Dec 16:18 UTC.
+confidentialinference.net: **13 providers, 90 models on 16 Dec 2026**
+(was 13 / 88 on 15 Dec). Homepage: **0 attested now**, **1 Tracked
+separately**. "None is currently verified by the independent
+attestation monitor." Attestation page: **1/93 end-to-end** (was
+1/100), **81/93** hardware+TCB (was 88/100), 82 incomplete (was 88),
+**0 explicit failures** (was 1), 10 unavailable. The page does not
+name the end-to-end check. Prem's homepage row is "Availability
+issue" (15 Dec had a "Not measured · stale" row). Provider data
+synced 15 Dec 16:27 UTC.
 → [open problems](open-problems.md) #4.
 
 
