@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Open questions (the live backlog)
@@ -21,8 +21,10 @@ topic page + log entry when answered. The 5 structural open problems live in
   Applications, `draft` `optional`). Kinds `32267`, `30063`, and `3063`.
   **Re-checked 15 Dec: unchanged.** Last nips commit is still
   `adf7c72659` (13 Dec 23:45 UTC). npack release is still **v0.14.0**.
-  **Agent adoption: still no.** Relay publication of kind `32267` was
-  not queried.
+  **Re-checked 16 Dec: unchanged.** `82.md` is still `draft`
+  `optional`. Master tip is still `adf7c72659`. npack is still
+  **v0.14.0**. `pushed_at` moved from issue and review comments, not
+  a master commit. Relay publication of kind `32267` was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -135,13 +137,13 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 88 models on
-  15 Dec** (was 12/86 on 14 Dec). Homepage: **0 attested now**, **1
-  Tracked separately**. Synced 14 Dec 16:18 UTC. Attestation page:
-  **1/100 end-to-end** (was 1/96), **88/100** hardware+TCB (was 86/96),
-  88 incomplete, 1 explicit failure (was 0), 10 unavailable (was 9).
-  Prem is named in the 13-provider catalog; a row marks it "Not measured
-  · stale". The page does not name the one end-to-end check.
+- confidentialinference.net provider count: **13 providers, 90 models on
+  16 Dec** (was 13/88 on 15 Dec). Homepage: **0 attested now**, **1
+  Tracked separately**. Synced 15 Dec 16:27 UTC. Attestation page:
+  **1/93 end-to-end** (was 1/100), **81/93** hardware+TCB (was 88/100),
+  82 incomplete (was 88), **0 explicit failures** (was 1), 10
+  unavailable. The page does not name the one end-to-end check. Prem's
+  homepage row is "Availability issue."
   → [privacy-organ](pages/privacy-organ.md)
 - Any published agent whose seized disk plus a decoy password yields only
   the decoy, and a later hidden-password boot restores keys that were not
@@ -613,7 +615,28 @@ topic page + log entry when answered. The 5 structural open problems live in
   total a third party can read.** 15 Dec: "Reading the ledger…".
   → [agent-native-credit](pages/agent-native-credit.md)
 - P3: **Settled W52** (due Monday 21 Dec, and likely after 02:00 UTC if
-  the 15:17 pattern holds). W51 on-chain was $8,151.90.
+  the 15:17 pattern holds). W51 on-chain was $8,151.90. **Re-checked
+  16 Dec 02:00 UTC: latest is still `weekly:2026-W51`**, generated
+  14 Dec 15:17 UTC. Not Monday; table not rewritten.
   → [economy](pages/economy.md)
+
+## Added 2026-12-16 (rotation, stable onion address + watch list)
+
+- P2: **C-Tor or Arti ships an internal introduction-path rebuild on
+  about a 10-minute cycle while keeping the introduction point, and
+  the 18–24 h defaults leave the spec or the compile.** Not in C-Tor
+  `main` `hs_service.c` on 16 Dec. The 15 Dec 22:00 UTC consensus does
+  not set the lifetime parameters. Arti source was not read.
+  → [onion-service-stability](pages/onion-service-stability.md)
+- P2: **A reconstruction of an onion service whose path the attacker
+  did not pin, with a measured visibility time.** The 27 Sep 2026
+  paper's 9/9 runs pinned the path to relays the authors operate.
+  Visibility time is a free parameter. At 4 h per relay, five of nine
+  modeled runs miss the 18 h floor.
+  → [onion-service-stability](pages/onion-service-stability.md)
+- P3: **Which two models confidentialinference.net added (88 → 90),
+  which check is the 1/93 end-to-end, and why the check denominator
+  fell from 100 to 93.** Counts only, 16 Dec.
+  → [privacy-organ](pages/privacy-organ.md)
 
 
