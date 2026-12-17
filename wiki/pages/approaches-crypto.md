@@ -2,7 +2,7 @@
 title: "Cryptographic alternatives to trusted hardware"
 status: seed
 sources: []
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Cryptographic alternatives to trusted hardware
@@ -74,5 +74,9 @@ Rotated-axis note (11 Dec): the witness-encryption cell is filled on
 [witness-encryption](witness-encryption.md). The PIPEs PDF says on the
 order of 338 TB from a modeling script, heuristic security. Praxis
 (21 Nov 2026) is the new general-NP preprint: 7.88 GiB, not a library.
-Next thin crypto row is timelock / timed-release escrow (scan bullets
-only; drand tlock is production-with-a-committee).
+Rotated-axis note (17 Dec): the timelock / timed-release cell is filled
+on [timelock-escrow](timelock-escrow.md). quicknet was still signing.
+The round opens the ciphertext for anyone who kept it. LCS35, designed
+for 35 years, fell in 3.5 years on a consumer CPU. Next thin crypto row
+is indistinguishability obfuscation (still a one-line `theory` cell;
+trajectory tracked on [dead-ends](dead-ends.md)).

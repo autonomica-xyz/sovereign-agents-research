@@ -3,7 +3,7 @@ title: "Witness encryption"
 category: concept
 status: seed
 sources: []
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Witness encryption
@@ -101,7 +101,8 @@ is a stolen key.
 ## Related
 
 [approaches-crypto](approaches-crypto.md) · [approaches](approaches.md) ·
-[functional-encryption](functional-encryption.md) · [dead-ends](dead-ends.md)
+[functional-encryption](functional-encryption.md) · [dead-ends](dead-ends.md) ·
+[timelock-escrow](timelock-escrow.md)
 
 ## Sources
 

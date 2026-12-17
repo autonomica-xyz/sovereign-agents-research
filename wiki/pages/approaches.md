@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 # Approaches map
@@ -64,7 +64,7 @@ live in their own pages (linked as they are written).
 | Threshold/MPC signing (single-vendor) | production | [survive](survive.md) |
 | Cross-vendor threshold with no human quorum | research (unshipped) | [open-problems](open-problems.md) #1 |
 | Legal wrapper with no natural-person control point | theory (no such form; nearest RMI DAO LLC keeps 4 human terminators) | [legal](approaches-legal.md) §agent-custody |
-| Timelock / timed-release escrow (no hardware) | research | [crypto](approaches-crypto.md) |
+| Timelock / timed-release escrow (no hardware) | `production` as a timed public reveal (quicknet round 34889861 served 17 Dec 2026); `research` as a puzzle a PC opened 15 years early; `theory` as a key only the agent opens | [timelock-escrow](timelock-escrow.md) — the round opens the ciphertext for anyone who kept it |
 | Bearer ecash (Cashu) cold storage | production | [privacy-organ](privacy-organ.md) |
 | Smart-contract vaults with policy | production as a scoped rail under a separate owner; `theory` as agent-sole control | [smart-contract-vaults](smart-contract-vaults.md) — Zodiac forbids the agent being an owner; 16 Nov 2026 tx moved 4,387,188.43 USDC + 1,717,918.96 syrupUSDC because a custom role policy allowed it |
 | Distributed physical key shards | production as human cold backup; `theory` as agent custody | [physical-key-shards](physical-key-shards.md) — SLIP-39 ships and Trezor defaults to it; reconstruction needs a person; no agent instance found 30 Nov 2026 |
