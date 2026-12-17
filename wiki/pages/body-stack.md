@@ -2,7 +2,7 @@
 title: "Body stack: Nostr + Blossom + iroh + Mesh-LLM"
 status: stable
 sources: [docs/nostr-blossom-iroh.md]
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 # Nostr + Blossom + iroh as the body of a digital organism
@@ -65,6 +65,10 @@ not agent-specific:
   is still **v0.14.0**. No agent adoption found in the tracked repos.
   Relay publication of kind `32267` was not queried. ngit GitHub path 404
   again.
+- **Watch 17 Dec:** nips master tip `6de9d24154` (16 Dec 19:09 UTC) adds
+  `scruple` to NIP-A3 payto types. NIP-82 at that commit is still
+  `draft` `optional`. npack `pushed_at` still 6 Dec (release was
+  v0.14.0). ngit GitHub path 404 again.
 - **Watch 11 Dec:** iroh **v1.7.0** (10 Dec 19:55 UTC) turns post-quantum
   key exchange on by default. Mesh-LLM stable tag **v0.81.0** (11 Dec
   00:50 UTC). Notes include a micropayments guide and the 2 Dec CommitLLM
