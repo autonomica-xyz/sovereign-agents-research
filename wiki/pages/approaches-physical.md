@@ -2,7 +2,7 @@
 title: "Physical and geographic hosting beyond mainstream cloud"
 status: seed
 sources: []
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 # Physical and geographic hosting beyond mainstream cloud
@@ -152,3 +152,17 @@ GSMA's eSIM page: the subscription manager can enable, disable, and
 delete the credentials for the life of the product. No agent on a
 vehicle computer was found. The 22 Nov bullet that put Ollama on the
 router does not match the README (12 Dec 2026).
+
+## Synthesis: seabed data centers
+
+Filled 18 Dec 2026. Full write-up:
+[seabed-data-centers](seabed-data-centers.md).
+
+The single `prototype` label was late about a commercial cluster and
+early about a body. Highlander/HiCloud is the only operator a
+16 Sep 2026 paper finds with a commercial underwater data center, in
+Chinese waters. Shanghai phase 1 was operating at 2.3 MW in May 2026;
+24 MW is the build-out, and that module is not fully submerged.
+Microsoft stopped building them in 2024. UNCLOS Articles 2, 60, and 80
+keep the bed, the authorization, and the removal order with the coastal
+state. The cable landing is the kill switch. No agent lease was found.

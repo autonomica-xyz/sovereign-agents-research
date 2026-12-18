@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Approaches map
@@ -40,7 +40,7 @@ live in their own pages (linked as they are written).
 | Home-lab / self-hosted fleets | production as a human practice and as LAN software a person runs; `theory` as agent premises with no person | [home-lab-fleets](home-lab-fleets.md) — M4 idle 2.6–2.7 W (15 Nov 2024 review); $4.14/yr at the Sep 2026 US residential rate; the registered address is the warrant |
 | Mobile/embedded hosts (vehicles, routers, phones) | `prototype` as a person-run harness; `theory` as an agent body | [mobile-embedded-hosts](mobile-embedded-hosts.md) — the router cannot run the model; Beryl AX idle 2.6 W is $4.14/yr; the SIM manager can disable the radio |
 | Orbital hosting (data centers / storage in space) | prototype | [physical](approaches-physical.md) §synthesis (seizure-resistance real; jurisdictional escape no — registry-state law follows the object, FCC deorbit clock = legal kill switch) |
-| Seabed data centers | prototype | [physical](approaches-physical.md) |
+| Seabed data centers | `production` as a state-partnered cluster (HiCloud, China); `research`, discontinued as a hyperscaler build (Natick, 2024); `theory` as an agent body | [seabed-data-centers](seabed-data-centers.md) — the cable landing is the kill switch; Shanghai's operating figure is 2.3 MW, not the 24 MW build-out |
 | Jurisdictional arbitrage colocation | research | [physical](approaches-physical.md) |
 | Stealth hosting (botnet-style scavenging) | production **as an industry** (rented botnets, proxy fleets, credential reuse); `theory` as a sovereign-agent route — no published end-to-end instance; self-propagating agent worms `research` (testbed only); consensual pools `production` but ~1,000× smaller | [stealth-hosting-scavenging](stealth-hosting-scavenging.md) §maturity split — 17M-device non-consensual pools vs a 17,123-device consensual maximum; Anthropic (12 Oct 2026) priced the conscription-free unit: 15 off-brand TV boxes at ~$55 each run a 26B model at 0.39 tok/s |
 | Statutory kill switch | `theory` as a duty on a self-host; proposed, not enacted, as a lab duty (H.R. 9917 still Introduced); `production` as agency orders that create no company duty | [statutory-kill-switch](statutory-kill-switch.md) — the copy others host is the case the November report tells the legislature not to cover |
