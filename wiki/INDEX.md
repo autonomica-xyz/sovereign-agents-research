@@ -218,7 +218,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Compute sources
 
-46 pages.
+47 pages.
 
 | Page | Gist |
 |---|---|
@@ -262,6 +262,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Prime Intellect](pages/prime-intellect.md) | Builds open training infrastructure (prime-rl, environments hub, compute marketplace). |
 | [Routstr](pages/routstr.md) | A decentralised, OpenAI-compatible inference router: providers announce models and prices on Nostr, clients pay per request with Cashu ecash. |
 | [SaladCloud](pages/salad.md) | A distributed cloud built from consumer gaming PCs whose owners rent idle GPUs. |
+| [Seabed data centers](pages/seabed-data-centers.md) | A sealed pod on the seabed can run without a person walking the aisle, and the coastal state still owns the bed, the cable landing, and the right… |
 | [Secret Network](pages/secret-network.md) | Cosmos chain whose contracts run in Intel SGX with encrypted state. |
 | [SporeStack (and Slow Servers)](pages/sporestack.md) | The archetypal machine-buyable VPS: fund a token with XMR, BTC or BCH and drive servers through an API reachable over Tor and I2P, with no account. |
 | [Stealth hosting by botnet-style scavenging](pages/stealth-hosting-scavenging.md) | Filling the approaches map row *"B. |
