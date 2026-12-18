@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Open questions (the live backlog)
@@ -29,6 +29,9 @@ topic page + log entry when answered. The 5 structural open problems live in
   (`scruple`), not a NIP-82 edit. `82.md` at that commit is still
   `draft` `optional`. npack `pushed_at` is still 6 Dec. Relay
   publication of kind `32267` was not queried.
+  **Re-checked 18 Dec: still draft.** Master tip is still
+  `6de9d24154`. No new NIP on master since 16 Dec. npack release is
+  still **v0.14.0**.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -141,14 +144,16 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 91 models on
-  17 Dec** (was 13/90 on 16 Dec). Homepage: **0 attested now**, **1
-  Tracked separately**. Synced 16 Dec 07:17 UTC. Attestation page:
-  **1/109 end-to-end** (was 1/93), **94/109** hardware+TCB (was 81/93),
-  95 incomplete (was 82), **0 explicit failures**, 13 unavailable
-  (was 10). The page does not name the one end-to-end check. Tinfoil's
-  row reads "1 verified · 13 incomplete" while the hero says 0 attested
-  now. Prem's row is "2 incomplete · 1 unavailable."
+- confidentialinference.net provider count: **13 providers, 94 models on
+  18 Dec** (was 13/91 on 17 Dec). Homepage: **0 attested now**, **1
+  Tracked separately**. Partially refreshed 17 Dec 07:17 UTC.
+  Attestation page: **1/106 end-to-end** (was 1/109), **93/106**
+  hardware+TCB (was 94/109), 94 incomplete (was 95), **2 explicit
+  failures** (was 0), 9 unavailable (was 13). NEAR AI's row is
+  "9 incomplete · 2 failed · 3 unavailable" (checked 17 Dec 22:05 UTC).
+  The page does not name the one end-to-end check. Tinfoil's row reads
+  "1 verified · 13 incomplete" while the hero says 0 attested now.
+  Prem's row is "2 incomplete · 1 unavailable."
   → [privacy-organ](pages/privacy-organ.md)
 - League of Entropy current threshold. Last figure on a page fetched
   17 Dec: 12 of 22 nodes (16 Oct 2023). The partner page says 15
@@ -176,6 +181,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   registry transfer of a commercial satellite (Registration Convention
   Art. II(2)); any agent/owner-operated TT&C ground segment. Either would
   upgrade orbital hosting's sovereignty grade → [physical](pages/approaches-physical.md) §synthesis.
+- Any seabed pod whose cable landing and retrieval vessel are not one
+  coastal state's to cut, or any agent that holds the seabed
+  authorization. Also: Shanghai phase 2 energized at the 24 MW
+  build-out, against the 2.3 MW phase-1 figure.
+  → [seabed-data-centers](pages/seabed-data-centers.md)
 - Wavelength (Ark-like agent wallet) cap raises past 300k sats / per-VTXO
   50k; Bark pre-signed exits shipping in other implementations.
   → [privacy-organ](pages/privacy-organ.md)
