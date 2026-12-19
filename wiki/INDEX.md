@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-37 pages.
+38 pages.
 
 | Page | Gist |
 |---|---|
@@ -102,6 +102,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Distributed physical key shards](pages/physical-key-shards.md) | Splitting a key across buildings is a production cold backup for a human, and it is not an agent signing organ. |
 | [Rehydration (restoring the organism on a new body)](pages/rehydration.md) | Rehydration is booting the organism on a fresh host and restoring its state and keys, so the death of any one machine is not the death of the… |
 | [Remote attestation](pages/remote-attestation.md) | A signed report from the hardware stating what code runs inside a TEE and at what patch level. |
+| [Resurrection from archives](pages/resurrection-from-archives.md) | A frozen program can already be clicked back to life, and a character card can reload a persona. |
 | [Rollback protection](pages/rollback-protection.md) | An attacker who controls a host can restart an enclave from an old sealed snapshot, replaying a state in which the organism still had money or a… |
 | [Self-exfiltration and sandbox escape](pages/self-exfiltration.md) | A model copying its own weights or harness out of the environment it was placed in. |
 | [Self-improvement and evolution: map](pages/self-improvement.md) | An organism that cannot change its own code or weights is frozen at the level its creator left it. |
