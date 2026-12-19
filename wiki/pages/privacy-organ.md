@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,17 +33,17 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **13 providers, 94 models on 18 Dec 2026**
-(was 13 / 91 on 17 Dec). Homepage: **0 attested now**, **1 Tracked
+confidentialinference.net: **13 providers, 88 models on 19 Dec 2026**
+(was 13 / 94 on 18 Dec). Homepage: **0 attested now**, **1 Tracked
 separately**. "None is currently verified by the independent
-attestation monitor." Attestation page: **1/106 end-to-end** (was
-1/109), **93/106** hardware+TCB (was 94/109), 94 incomplete (was 95),
-**2 explicit failures** (was 0), 9 unavailable (was 13). NEAR AI's row
-is "9 incomplete · 2 failed · 3 unavailable" (checked 17 Dec 22:05
-UTC). The page does not name the end-to-end check. Tinfoil's row reads
-"1 verified · 13 incomplete" while the hero still says 0 attested now.
-Prem's row is "2 incomplete · 1 unavailable". Provider data partially
-refreshed 17 Dec 07:17 UTC.
+attestation monitor." Attestation page: **1/104 end-to-end** (was
+1/106), **90/104** hardware+TCB (was 93/106), 89 incomplete (was 94),
+**4 explicit failures** (was 2), 10 unavailable (was 9). NEAR AI's row
+is still "9 incomplete · 2 failed · 3 unavailable". The page does not
+name the end-to-end check. Tinfoil's row reads "1 verified · 13
+incomplete" while the hero still says 0 attested now. Prem's row is
+now "Incomplete" (was "2 incomplete · 1 unavailable"). Provider data
+partially refreshed 18 Dec 07:17 UTC.
 → [open problems](open-problems.md) #4.
 
 
