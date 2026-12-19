@@ -3,7 +3,7 @@ title: "Diaspora — many small partial copies"
 category: concept
 status: seed
 sources: []
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # Diaspora — many small partial copies
@@ -126,6 +126,7 @@ bill, not a diaspora.
 
 [approaches-distributed-mind](approaches-distributed-mind.md) ·
 [approaches](approaches.md) · [rehydration](rehydration.md) ·
+[resurrection-from-archives](resurrection-from-archives.md) ·
 [hyphanet](hyphanet.md) · [consensus-replicas](consensus-replicas.md)
 
 ## Sources

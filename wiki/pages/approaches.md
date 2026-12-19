@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Approaches map
@@ -88,7 +88,7 @@ live in their own pages (linked as they are written).
 | State replication + rehydration | prototype | [survive](survive.md) |
 | Generational handover (children with own keys) | prototype | [resilience](resilience.md) |
 | Diaspora (many small partial copies) | `production` as a coded file (Storj FAQ example 29 of 80; Tahoe 3-of-10); `prototype` and dormant as a skill whose state file is the only key (Horcrux, last push 11 Aug 2026); `theory` as a mind with no single capability | [diaspora-partial-copies](diaspora-partial-copies.md) — the map is the life |
-| Resurrection from archives (spec + logs + weights) | theory | [distributed-mind](approaches-distributed-mind.md) |
+| Resurrection from archives (spec + logs + weights) | `production` as a browser click on a frozen program (Internet Archive, 250,000+ as of 20 Sep 2023) and as a persona card; `research` as a scientific VM and as a measured full-state copy; `theory` as an agent whose keys come back from an archive it does not control | [resurrection-from-archives](resurrection-from-archives.md) — the card has no key; memory alone disagrees on 55% of the early items |
 | Purpose-trust endowment (no human beneficiary) | `production` as a statute and as a human-guided mission lock; `theory` as an agent endowment | [purpose-trust-endowment](purpose-trust-endowment.md) — Delaware §3556 can pay a recipient without making it a beneficiary; the court still appoints the enforcer |
 | Lineage/speciation tracking | research | [distributed-mind](approaches-distributed-mind.md) §lineage — substrate mature (Avida, Phylotrack) but Avida dormant (OpenSSF 0 commits/90d); sample-and-reconstruct lineage is bandwidth-bound (Cerebras 226M-agent runs); no wild LLM-agent parentage record exists |
 

@@ -3,7 +3,7 @@ title: "Rehydration (restoring the organism on a new body)"
 category: concept
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-23
+updated: 2026-12-19
 ---
 
 # Rehydration
@@ -40,7 +40,7 @@ It is how the organism survives host death, supplier shutdown and seizure.
 
 ## Related
 
-[survive](survive.md) · [attestation-gated-key-release](attestation-gated-key-release.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md) · [steganographic-state](steganographic-state.md) · [diaspora-partial-copies](diaspora-partial-copies.md)
+[survive](survive.md) · [attestation-gated-key-release](attestation-gated-key-release.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md) · [steganographic-state](steganographic-state.md) · [diaspora-partial-copies](diaspora-partial-copies.md) · [resurrection-from-archives](resurrection-from-archives.md)
 
 ## Sources
 

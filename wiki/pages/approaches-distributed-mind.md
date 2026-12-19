@@ -2,7 +2,7 @@
 title: "The distributed mind: identity without a single process"
 status: seed
 sources: []
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 # The distributed mind: identity without a single process
@@ -144,3 +144,12 @@ Tahoe defaults are 3-of-10. Horcrux (last push 11 Aug 2026) restores an
 agent session from one state file and says there is no recovery if that
 file is lost. A mind with no single capability is `theory`.
 Full write-up: [diaspora-partial-copies](diaspora-partial-copies.md).
+
+## § Synthesis — resurrection from archives (map cell F, filled 2026-12-19)
+
+A browser click and a persona card already reload a frozen program and a
+prompt. They do not reload keys. Yuan (October 2026) measured a learning
+agent: a full state copy leaves zero residue; memory alone disagrees on
+55% of the early items. An agent whose keys return from an archive the
+operator does not control is `theory`.
+Full write-up: [resurrection-from-archives](resurrection-from-archives.md).
