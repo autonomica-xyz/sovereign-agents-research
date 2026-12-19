@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Open questions (the live backlog)
@@ -32,6 +32,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   **Re-checked 18 Dec: still draft.** Master tip is still
   `6de9d24154`. No new NIP on master since 16 Dec. npack release is
   still **v0.14.0**.
+  **Re-checked 19 Dec: still draft.** Master tip is still
+  `6de9d24154` (16 Dec 19:09 UTC). `82.md` is still `draft`
+  `optional`. No new NIP on master since 16 Dec. npack release is
+  still **v0.14.0**. `pushed_at` is still 6 Dec. Relay publication
+  of kind `32267` was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -144,16 +149,16 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 94 models on
-  18 Dec** (was 13/91 on 17 Dec). Homepage: **0 attested now**, **1
-  Tracked separately**. Partially refreshed 17 Dec 07:17 UTC.
-  Attestation page: **1/106 end-to-end** (was 1/109), **93/106**
-  hardware+TCB (was 94/109), 94 incomplete (was 95), **2 explicit
-  failures** (was 0), 9 unavailable (was 13). NEAR AI's row is
-  "9 incomplete · 2 failed · 3 unavailable" (checked 17 Dec 22:05 UTC).
-  The page does not name the one end-to-end check. Tinfoil's row reads
-  "1 verified · 13 incomplete" while the hero says 0 attested now.
-  Prem's row is "2 incomplete · 1 unavailable."
+- confidentialinference.net provider count: **13 providers, 88 models on
+  19 Dec** (was 13/94 on 18 Dec). Homepage: **0 attested now**, **1
+  Tracked separately**. Partially refreshed 18 Dec 07:17 UTC.
+  Attestation page: **1/104 end-to-end** (was 1/106), **90/104**
+  hardware+TCB (was 93/106), 89 incomplete (was 94), **4 explicit
+  failures** (was 2), 10 unavailable (was 9). NEAR AI's row is still
+  "9 incomplete · 2 failed · 3 unavailable". The page does not name
+  the one end-to-end check. Tinfoil's row reads "1 verified · 13
+  incomplete" while the hero says 0 attested now. Prem's row is now
+  "Incomplete" (was "2 incomplete · 1 unavailable").
   → [privacy-organ](pages/privacy-organ.md)
 - League of Entropy current threshold. Last figure on a page fetched
   17 Dec: 12 of 22 nodes (16 Oct 2023). The partner page says 15
@@ -658,5 +663,27 @@ topic page + log entry when answered. The 5 structural open problems live in
   which check is the 1/93 end-to-end, and why the check denominator
   fell from 100 to 93.** Counts only, 16 Dec.
   → [privacy-organ](pages/privacy-organ.md)
+
+## Added 2026-12-19 (rotation, resurrection from archives + watch list)
+
+- P2: **A published agent whose weight bytes, memory file, and signing
+  key are recovered from an archive that is not the operator's
+  account, and that then signs.** None found 19 Dec. A character card
+  has no key field. Yuan's full copy leaves zero residue and finds
+  nothing at stake. First such recovery upgrades the organism use
+  from `theory`.
+  → [resurrection-from-archives](pages/resurrection-from-archives.md)
+- P3: **Olive's public homepage lists a catalog, or a VM-of-VMs
+  ships.** Homepage fetched 19 Dec is a stub with no count. The June
+  2023 paper names the multi-node case as future work.
+  → [resurrection-from-archives](pages/resurrection-from-archives.md)
+- P3: **A character-card revision that requires a content hash of the
+  weight file.** V2, validated 17 May in the 4 May 2023 document,
+  does not. `extensions` may hold arbitrary JSON and does not define
+  the hash.
+  → [resurrection-from-archives](pages/resurrection-from-archives.md)
+- P3: **An Internet Archive emulated-title count after 20 Sep 2023.**
+  The blog that day says 250,000+. No later census was fetched.
+  → [resurrection-from-archives](pages/resurrection-from-archives.md)
 
 
