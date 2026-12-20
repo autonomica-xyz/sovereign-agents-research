@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Open questions (the live backlog)
@@ -135,11 +135,16 @@ topic page + log entry when answered. The 5 structural open problems live in
   filter). A log-quorum in front of one designated driver is `prototype`
   (LogAct, 9 stars, admin client sets policy). Identity-as-quorum is
   `theory`. → [consensus-replicas](pages/consensus-replicas.md)
-- Which California bills did Executive Order N-16-26 mean? The order
-  (signed 11 Dec 2026) says members introduced bills that week on
-  emergency shutdown authority, independent verification, and recursive
-  self-improvement, and names no bill. A leginfo search page did not
-  return a dated December introduction. → [statutory-kill-switch](pages/statutory-kill-switch.md)
+- ~~Which California bills did Executive Order N-16-26 mean?~~
+  **Answered 20 Dec.** The order still names no number. The introductions
+  that week which match its three topics are SB 11 (McNerney, RSI pause,
+  up to $1,000,000/day), SB 13 (McNerney, developer shutdown plan, penalty
+  blank), SB 21 (Sakakihara, commercial use over $25,000,000), SB 27
+  (Becker, unspecified compute cap), and AB 1 (Bauer-Kahan, developer
+  suspends models under its control). All introduced 7 Dec 2026, still
+  Introduced, first action day 7 Jan 2027. No text read duties a
+  non-commercial self-host. leginfo returned 403; texts are LegiScan's.
+  → [california-december-2026-bills](pages/california-december-2026-bills.md)
 
 ## P3 — monitoring
 
@@ -149,17 +154,22 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 88 models on
-  19 Dec** (was 13/94 on 18 Dec). Homepage: **0 attested now**, **1
-  Tracked separately**. Partially refreshed 18 Dec 07:17 UTC.
-  Attestation page: **1/104 end-to-end** (was 1/106), **90/104**
-  hardware+TCB (was 93/106), 89 incomplete (was 94), **4 explicit
-  failures** (was 2), 10 unavailable (was 9). NEAR AI's row is still
-  "9 incomplete · 2 failed · 3 unavailable". The page does not name
-  the one end-to-end check. Tinfoil's row reads "1 verified · 13
-  incomplete" while the hero says 0 attested now. Prem's row is now
-  "Incomplete" (was "2 incomplete · 1 unavailable").
+- confidentialinference.net provider count: **13 providers, 99 models on
+  20 Dec** (was 13/88 on 19 Dec). Homepage: **0 attested now**, **1
+  Tracked separately**. Partially refreshed 19 Dec 07:17 UTC.
+  Attestation page: **1/114 end-to-end** (was 1/104), **94/114**
+  hardware+TCB (was 90/104), 92 incomplete (was 89), **7 explicit
+  failures** (was 4), 14 unavailable (was 10). NEAR AI's row is
+  "9 incomplete · 4 failed · 3 unavailable" (was 2 failed). The page
+  does not name the one end-to-end check. Tinfoil's row reads "1
+  verified · 13 incomplete" while the hero says 0 attested now.
+  Prem's row is "1 incomplete · 1 unavailable" (was "Incomplete").
   → [privacy-organ](pages/privacy-organ.md)
+- Do SB 11, SB 13, SB 21, SB 27, or AB 1 leave Introduced after 7 Jan
+  2027, and does a later print fill SB 13's blank penalty or SB 27's
+  unspecified compute-cap percentage? A hearing, or a filled blank that
+  reaches a third-party host, upgrades the cell.
+  → [california-december-2026-bills](pages/california-december-2026-bills.md)
 - League of Entropy current threshold. Last figure on a page fetched
   17 Dec: 12 of 22 nodes (16 Oct 2023). The partner page says 15
   organizations and prints no t-of-n. Also: a post-quantum threshold
