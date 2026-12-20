@@ -30,7 +30,7 @@ Pushes organisms to wrappers with human fronts, which are seizure points.
 
 ## Related
 
-[legal-personhood](legal-personhood.md) · [delaware-aic-act](delaware-aic-act.md)
+[legal-personhood](legal-personhood.md) · [california-december-2026-bills](california-december-2026-bills.md) · [delaware-aic-act](delaware-aic-act.md)
 
 ## Sources
 

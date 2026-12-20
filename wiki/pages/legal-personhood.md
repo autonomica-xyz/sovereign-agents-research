@@ -47,7 +47,7 @@ killed, so it should never hold the keys.
 
 ## Related
 
-[approaches-legal](approaches-legal.md) · [terra0](terra0.md) · [custodian-seizure](custodian-seizure.md) · [provider-kyc](provider-kyc.md) · [purpose-trust-endowment](purpose-trust-endowment.md)
+[approaches-legal](approaches-legal.md) · [california-december-2026-bills](california-december-2026-bills.md) · [terra0](terra0.md) · [custodian-seizure](custodian-seizure.md) · [provider-kyc](provider-kyc.md) · [purpose-trust-endowment](purpose-trust-endowment.md)
 
 ## Sources
 

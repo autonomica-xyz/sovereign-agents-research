@@ -3,7 +3,7 @@ title: "Statutory kill switch"
 category: legal
 status: seed
 sources: []
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 # Statutory kill switch
@@ -12,7 +12,8 @@ updated: 2026-12-14
 > H.R. 9917 is still Introduced (last action 24 Jul 2026). S. 5417 is a
 > different bill, also Introduced, and does not define "advanced."
 > California's orders tell agencies to draft guidance and create no
-> enforceable rights. Checked 14 Dec 2026.
+> enforceable rights. The 7 Dec 2026 introductions are still Introduced.
+> Checked 20 Dec 2026.
 
 ## Details
 
@@ -90,9 +91,9 @@ recommends legislation. It is not a statute.
 Executive Order N-16-26, signed 11 Dec 2026, orders guidance on protocols
 "designed to facilitate orderly shutdowns in case of emergency and be
 implemented quickly with authorizing legislation," and draft metrics to
-inform a cap on recursive self-improvement. The preamble says bills on
-emergency shutdown authority were introduced that week. It names no bill.
-It creates no enforceable rights.
+inform a cap on recursive self-improvement. It names no bill and creates
+no enforceable rights. The bills introduced that week are on
+[california-december-2026-bills](california-december-2026-bills.md).
 
 ### Cost
 
@@ -137,7 +138,7 @@ November report tells the legislature not to cover.
 
 ## Related
 
-[approaches-legal](approaches-legal.md) · [purpose-trust-endowment](purpose-trust-endowment.md) · [stealth-hosting-scavenging](stealth-hosting-scavenging.md) · [legal-personhood](legal-personhood.md)
+[approaches-legal](approaches-legal.md) · [california-december-2026-bills](california-december-2026-bills.md) · [purpose-trust-endowment](purpose-trust-endowment.md) · [stealth-hosting-scavenging](stealth-hosting-scavenging.md) · [legal-personhood](legal-personhood.md)
 
 ## Sources
 

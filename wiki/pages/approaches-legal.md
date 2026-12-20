@@ -2,7 +2,7 @@
 title: "Legal, political and social existence paths"
 status: seed
 sources: []
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 # Legal, political and social existence paths
@@ -368,3 +368,11 @@ tit. 12, §3556 lets the trustee pay a recipient without making that recipient
 a beneficiary. The Court of Chancery still appoints the enforcer. Cayman STAR
 (Trusts Act (2021 Revision) s. 100) does the same, and s. 105 requires a trust
 corporation as trustee.
+
+## December 2026 California bills (cell filled 2026-12-20, legal axis)
+
+Synthesis: [california-december-2026-bills](california-december-2026-bills.md).
+N-16-26 (signed 11 Dec 2026) names no bill and creates no rights. SB 11,
+SB 13, SB 21, SB 27, and AB 1 were introduced 7 Dec 2026 and are still
+Introduced. Senate bills may be acted upon on or after 7 Jan 2027. No
+text read imposes a shutdown duty on a non-commercial self-host.

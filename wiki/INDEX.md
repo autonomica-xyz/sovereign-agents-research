@@ -434,12 +434,13 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Legal wrappers (as survival tools)
 
-12 pages.
+13 pages.
 
 | Page | Gist |
 |---|---|
 | [AI personhood bans (US states, 2025–2026)](pages/ai-personhood-bans.md) | Idaho (Code §5-346) and Utah (Code §63G-32-102) have enacted laws denying legal personhood to AI; Ohio's HB 469, which would declare AI… |
 | [Algorithmic entities (LoPucki, 2018)](pages/algorithmic-entities.md) | Lynn LoPucki's "Algorithmic Entities" (Washington University Law Review, 2018) argued that existing entity law already lets algorithms control… |
+| [California December 2026 AI safety bills](pages/california-december-2026-bills.md) | Executive Order N-16-26 (signed 11 Dec 2026) names no bill. |
 | [Cayman foundation company (2017)](pages/cayman-foundation-company.md) | Under the Cayman Islands' Foundation Companies Law 2017, a foundation company can have **no members** if its constitution allows it, as long as it… |
 | [Delaware Artificial Intelligence Company (AIC) Act (draft, 2026)](pages/delaware-aic-act.md) | A June 2026 draft in Delaware would create an "Artificial Intelligence Company": a perpetual entity that can sue, contract and hold property,… |
 | [Legal personhood and wrappers: the organism's view](pages/legal-personhood.md) | No jurisdiction recognises an AI as a legal person (Nov 2026), and Idaho and Utah have enacted bans. |
