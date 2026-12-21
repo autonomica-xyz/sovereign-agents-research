@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Open questions (the live backlog)
@@ -37,6 +37,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   `optional`. No new NIP on master since 16 Dec. npack release is
   still **v0.14.0**. `pushed_at` is still 6 Dec. Relay publication
   of kind `32267` was not queried.
+  **Re-checked 21 Dec: still draft.** Master tip is still
+  `6de9d24154`. `82.md` is still `draft` `optional`. No new NIP
+  on master since 16 Dec. npack release is still **v0.14.0**.
+  `pushed_at` is still 6 Dec. Relay publication of kind `32267`
+  was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -155,15 +160,15 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **13 providers, 99 models on
-  20 Dec** (was 13/88 on 19 Dec). Homepage: **0 attested now**, **1
-  Tracked separately**. Partially refreshed 19 Dec 07:17 UTC.
-  Attestation page: **1/114 end-to-end** (was 1/104), **94/114**
-  hardware+TCB (was 90/104), 92 incomplete (was 89), **7 explicit
-  failures** (was 4), 14 unavailable (was 10). NEAR AI's row is
-  "9 incomplete · 4 failed · 3 unavailable" (was 2 failed). The page
-  does not name the one end-to-end check. Tinfoil's row reads "1
-  verified · 13 incomplete" while the hero says 0 attested now.
-  Prem's row is "1 incomplete · 1 unavailable" (was "Incomplete").
+  21 Dec** (same as 20 Dec). Homepage hero: **1 attested now** (was 0),
+  **1 Tracked separately**. Tinfoil's row is Verified ("All 14 checks
+  are verified"; was "1 verified · 13 incomplete"). Attestation page:
+  **14/115 verified** (was 1/114 end-to-end), **96/115** hardware+TCB
+  (was 94/114), 80 incomplete (was 92), 7 failed, 14 unavailable.
+  The hero's 1 is a provider. The 14 is a check count. NEAR AI's row
+  is still "9 incomplete · 4 failed · 3 unavailable". Prem's title is
+  "1 of 2 checks incomplete, 1 returned no evidence." Model identity
+  timestamp 21 Dec 2026 02:01:44 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Do SB 11, SB 13, SB 21, SB 27, or AB 1 leave Introduced after 7 Jan
   2027, and does a later print fill SB 13's blank penalty or SB 27's
@@ -651,8 +656,9 @@ topic page + log entry when answered. The 5 structural open problems live in
   → [agent-native-credit](pages/agent-native-credit.md)
 - P3: **Settled W52** (due Monday 21 Dec, and likely after 02:00 UTC if
   the 15:17 pattern holds). W51 on-chain was $8,151.90. **Re-checked
-  16 Dec 02:00 UTC: latest is still `weekly:2026-W51`**, generated
-  14 Dec 15:17 UTC. Not Monday; table not rewritten.
+  21 Dec 02:00 UTC: latest is still `weekly:2026-W51`**, generated
+  14 Dec 15:17 UTC. W52 was not on `/v1/reports/latest`. Table not
+  rewritten.
   → [economy](pages/economy.md)
 
 ## Added 2026-12-16 (rotation, stable onion address + watch list)
@@ -695,5 +701,28 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **An Internet Archive emulated-title count after 20 Sep 2023.**
   The blog that day says 250,000+. No later census was fetched.
   → [resurrection-from-archives](pages/resurrection-from-archives.md)
+
+## Added 2026-12-21 (rotation, trading/arbitrage + watch list)
+
+- P2: **A public trading book whose only signer is the agent's key,
+  profitable after today's taker fee and after inference cost, covering
+  30 days of inference.** None found 21 Dec. The third-party board's
+  fleet is −$285 before AI costs, on $3,321 settled. The largest
+  ranked profit is $8.82.
+  → [trading-arbitrage](pages/trading-arbitrage.md)
+- P2: **An arbitrage extraction measured after Polymarket's taker
+  fee.** The $39,587,585.02 total (1 Apr 2024–1 Apr 2025) excluded
+  fees because the venue charged none.
+  → [trading-arbitrage](pages/trading-arbitrage.md)
+- P3: **Omenstrat or Polystrat trading ROI positive over a year with
+  staking excluded, on the Olas dashboard.** As of 20 Dec 2026 14:20
+  UTC: Omenstrat 365-day trading ROI −3%; Polystrat since 16 Jan −7%.
+  → [trading-arbitrage](pages/trading-arbitrage.md)
+- P3: **Which checks are the attestation page's 14/115 verified, and
+  whether any provider other than Tinfoil is in the hero's "1 attested
+  now."** Counts only, 21 Dec. The hero's 1 and the page's 14 are
+  different denominators.
+  → [privacy-organ](pages/privacy-organ.md)
+
 
 
