@@ -186,7 +186,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Money rails
 
-26 pages.
+27 pages.
 
 | Page | Gist |
 |---|---|
@@ -213,6 +213,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Spark (statechain L2)](pages/spark.md) | A Bitcoin layer 2 built on statechains: coins move by re-sharing a 2-of-3 FROST key between the user and Spark Operators (Lightspark, Flashnet,… |
 | [Stablecoins (USDC) as agent money](pages/stablecoins.md) | USDC on Base or Solana is what most agent clouds and x402 sellers accept. |
 | [Stripe: Machine Payments Protocol, Tempo, ACP and agent toolkit](pages/stripe-machine-payments.md) | Stripe launched the Machine Payments Protocol (MPP) with the Tempo blockchain's mainnet on 18 Mar 2026, for programmatic payments in stablecoins,… |
+| [Trading, arbitrage, and prediction markets](pages/trading-arbitrage.md) | A measured bot book extracted arbitrage in a year when the venue charged no per-trade fee. |
 | [x402 (HTTP 402 + stablecoins)](pages/x402.md) | Coinbase's HTTP-402 payment protocol, mostly USDC on Base and Solana. |
 | [Zcash](pages/zcash.md) | Proof-of-work coin (launched Oct 2016) with zero-knowledge shielded pools that hide sender, receiver and amount. |
 | [zkAPI (anonymous prepaid API credits)](pages/zkapi.md) | An experimental protocol from Open Anonymity and the Ethereum Foundation (repo `vbuterin/zkapi`, created 3 Oct 2026). |
@@ -287,7 +288,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Freysa](pages/freysa.md) | Started as an adversarial game (Nov 2024): an agent guarding a prize pool that must never approve a transfer. |
 | [NEAR Shade Agents](pages/near-shade-agents.md) | NEAR's framework for agents whose keys are never in the agent: a TEE worker makes a fresh ephemeral key each boot, registers its attestation with… |
 | [Olas (Autonolas / Pearl)](pages/olas.md) | An agent network founded in 2021 by Valory, built on the `open-autonomy` framework. |
-| [Prediction-market agents](pages/prediction-market-agents.md) | Autonomous agents trading on Polymarket and similar markets became common in 2026. |
+| [Prediction-market agents](pages/prediction-market-agents.md) | Operator-run agents trade Polymarket from their own wallets. |
 | [Ritual Chain](pages/ritual-chain.md) | An AI-native Layer 1 (mainnet 26 Oct 2026) that brands its agents "sovereign agents": they wake themselves with an on-chain scheduler, call a… |
 | [Spore.fun](pages/spore-fun.md) | An open-environment evolution experiment launched by Phala on 20 Dec 2024. |
 | [TEE_HEE_HE (Nous Research × Flashbots/Teleport)](pages/tee-hee-he.md) | October 2024 experiment by Nous Research with Flashbots-affiliated researchers: an agent in an Intel TDX enclave generated and kept the… |
