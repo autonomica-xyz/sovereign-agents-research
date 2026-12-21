@@ -2,7 +2,7 @@
 title: "Emergence and economics: sovereignty produced endogenously"
 status: seed
 sources: []
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 # Emergence and economics: sovereignty produced endogenously
@@ -71,4 +71,14 @@ Platform ads and royalties are a human payee business (`production` for the
 person, `theory` for the agent). Bearer tips can pay a key and the only
 total read this run does not look like rent. Write-up:
 [content-monetization](content-monetization.md). The raw findings above are
+unchanged.
+
+## Cell filled 21 Dec 2026 — trading, arbitrage, prediction markets
+
+A bot book extracted $39,587,585.02 in a year when Polymarket charged
+no per-trade fee. A person can run Polystrat. The forecast does not
+pay the inference. Polystrat's trading ROI, as of 20 Dec 2026 14:20
+UTC, is −18% over 30 days. Omenstrat's 365-day trading ROI is −3%;
+the +39% total includes staking. Write-up:
+[trading-arbitrage](trading-arbitrage.md). The raw findings above are
 unchanged.

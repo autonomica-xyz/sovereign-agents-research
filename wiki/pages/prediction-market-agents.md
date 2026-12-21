@@ -3,21 +3,21 @@ title: "Prediction-market agents"
 category: organism
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-12-21
 ---
 
 # Prediction-market agents
 
-> Autonomous agents trading on Polymarket and similar markets became common
-> in 2026. Results are mixed: one platform reported 37% of its agents with
-> positive P&L, while a later 90-day on-chain check found agents at −3.0%
-> ROI on small stakes.
+> Operator-run agents trade Polymarket from their own wallets. The
+> mechanism write-up, with the 21 Dec 2026 figures, is
+> [trading-arbitrage](trading-arbitrage.md).
 
 ## Details
 
-- Olas's Polystrat and many independent bots trade event outcomes.
-- Edge comes from speed and information; LLM forecasting alone rarely beats
-  the market after fees.
+- Mechanism, maturity split, and the 21 Dec 2026 figures:
+  [trading-arbitrage](trading-arbitrage.md).
+- Olas's Polystrat is one live instance of the pattern. The operator
+  runs it.
 
 ## How it serves the organism
 
@@ -29,7 +29,7 @@ Most lose money; Polymarket restricts some jurisdictions; wallets are public.
 
 ## Related
 
-[agent-economy](agent-economy.md) · [olas](olas.md) · [aixbt](aixbt.md)
+[agent-economy](agent-economy.md) · [olas](olas.md) · [aixbt](aixbt.md) · [trading-arbitrage](trading-arbitrage.md)
 
 ## Sources
 

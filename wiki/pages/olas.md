@@ -3,7 +3,7 @@ title: "Olas (Autonolas / Pearl)"
 category: organism
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 # Olas
@@ -81,7 +81,7 @@ Self-improvement from the agents' own data is a lineage memory organ.
 
 ## Related
 
-[economy](economy.md) · [agent-hires-agent](agent-hires-agent.md) · [virtuals-protocol](virtuals-protocol.md) · [op-non-token-revenue](op-non-token-revenue.md) · [safe](safe.md)
+[economy](economy.md) · [agent-hires-agent](agent-hires-agent.md) · [trading-arbitrage](trading-arbitrage.md) · [virtuals-protocol](virtuals-protocol.md) · [op-non-token-revenue](op-non-token-revenue.md) · [safe](safe.md)
 
 ## Sources
 
