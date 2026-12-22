@@ -3,7 +3,7 @@ title: "Rehydration (restoring the organism on a new body)"
 category: concept
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-19
+updated: 2026-12-22
 ---
 
 # Rehydration
@@ -22,8 +22,11 @@ updated: 2026-12-19
 - **Keys:** released by a quorum after attestation
   ([attestation-gated-key-release](attestation-gated-key-release.md)).
 - **Freshness:** a counter that cannot be rewound ([rollback-protection](rollback-protection.md)).
-- **Cross-vendor migration** has no live path; same-vendor only (Intel MigTD,
-  SEV-SNP SVSM). The practical route is redeploy plus key restore.
+- **Live migration** is a provider drain or a cloud maintenance move, not an
+  escape. Google ships it for some AMD SEV shapes and not for SEV-SNP, TDX,
+  or a guest with a GPU. A research prototype moves SEV to Hygon CSV. The
+  practical route off a vendor is still redeploy plus key restore
+  ([live-migration](live-migration.md)).
 - dstack v0.6.6 (20 Nov 2026) added key-epoch crossing and a
   `dstack-key-recovery` tool for pre-rotation epochs.
 
@@ -40,7 +43,7 @@ It is how the organism survives host death, supplier shutdown and seizure.
 
 ## Related
 
-[survive](survive.md) · [attestation-gated-key-release](attestation-gated-key-release.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md) · [steganographic-state](steganographic-state.md) · [diaspora-partial-copies](diaspora-partial-copies.md) · [resurrection-from-archives](resurrection-from-archives.md)
+[survive](survive.md) · [live-migration](live-migration.md) · [attestation-gated-key-release](attestation-gated-key-release.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md) · [steganographic-state](steganographic-state.md) · [diaspora-partial-copies](diaspora-partial-copies.md) · [resurrection-from-archives](resurrection-from-archives.md)
 
 ## Sources
 

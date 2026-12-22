@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Approaches map
@@ -45,6 +45,7 @@ live in their own pages (linked as they are written).
 | Stealth hosting (botnet-style scavenging) | production **as an industry** (rented botnets, proxy fleets, credential reuse); `theory` as a sovereign-agent route — no published end-to-end instance; self-propagating agent worms `research` (testbed only); consensual pools `production` but ~1,000× smaller | [stealth-hosting-scavenging](stealth-hosting-scavenging.md) §maturity split — 17M-device non-consensual pools vs a 17,123-device consensual maximum; Anthropic (12 Oct 2026) priced the conscription-free unit: 15 off-brand TV boxes at ~$55 each run a 26B model at 0.39 tok/s |
 | Statutory kill switch | `theory` as a duty on a self-host; proposed, not enacted, as a lab duty (H.R. 9917 still Introduced; California SB 11, SB 13, SB 21, SB 27, and AB 1 introduced 7 Dec 2026, first action day 7 Jan 2027); `production` as agency orders that create no company duty | [statutory-kill-switch](statutory-kill-switch.md) · [california-december-2026-bills](california-december-2026-bills.md) — N-16-26 names no bill; no text read duties a non-commercial self-host |
 | Stable .onion address | `production` as the name (18–24 h intro lifetime is the spec default, the C-Tor compile, and unset in the 15 Dec 22:00 UTC consensus); `research` as the location leak (9/9 on a pinned path; 2.24 h median only if visibility is free); the 10-minute rebuild is proposed, not in C-Tor main | [onion-service-stability](onion-service-stability.md) |
+| Live migration (counter-mobility) | `production` as a provider drain (Sandbox0 median 3.52 s; Google moves N2D/C3D AMD SEV during maintenance, and stops TDX, SEV-SNP, and GPU guests); `research` as a serving-engine move and as SEV↔CSV; `theory` as an agent leaving the provider | [live-migration](live-migration.md) |
 
 ## C. Self-determination (unsteerable behavior)
 

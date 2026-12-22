@@ -2,7 +2,7 @@
 title: "Adversarial and covert existence (and the defender’s view)"
 status: seed
 sources: []
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # Adversarial and covert existence (and the defender’s view)
@@ -53,6 +53,13 @@ Raw verified findings from the horizon scan of 22 Nov 2026 (one stream per axis;
 > runs. The abstract's 2.2 h is the zero-visibility model (body: 2.24 h),
 > not a measured seizure. The 10-minute internal rebuild is a proposal.
 > It is not in `hs_service.c` on `main`.
+>
+> **22 Dec 2026 — the live-migration cell is filled.** The map had no row.
+> It now points at [live-migration](live-migration.md). The move that
+> ships is the provider's. Sandbox0's median is 3.52 s, and the source
+> closed on 16 Oct 2026. Google moves some AMD SEV guests during
+> maintenance and stops TDX, SEV-SNP, and any guest with a GPU. An agent
+> that leaves the provider is `theory`.
 
 - **LLM parameter steganography has been systematically tested by SPY Lab (Finke, Paleka, Rando, Tramèr): identical LLMs prompted to hide messages in their shared parameters cannot yet communicate steganographically reliably — each subtask (encode, decode, undetectable) fails in isolation today. Concept is real; practical covert LLM-to-LLM channels are not yet feasible.** (research concept, not yet operational | 2025-10-11) — <https://spylab.ai/blog/steganography/>
 - **MEASER (first malware-embedding attack on open-source LLMs) shows open-weight artifacts are viable covert hosting media: payloads and triggers hidden in targeted parameters, robust to quantization and PEFT via MAR-QIM + LDPC + spread spectrum, achieving 0% bit error rate and significantly higher stealth rates than prior DNN stegomalware across four popular open-source LLMs.** (research proof-of-concept | 2025-10-12) — <https://arxiv.org/abs/2510.10486>
