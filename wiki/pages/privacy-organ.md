@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,16 +33,17 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **13 providers, 99 models on 21 Dec 2026**
-(same counts as 20 Dec). Homepage hero: **1 attested now**, **1
-Tracked separately**. Tinfoil's row is Verified ("All 14 checks are
-verified"). Attestation page: **14/115 verified** (was 1/114
-end-to-end), **96/115** hardware+TCB (was 94/114), 80 incomplete
-(was 92), 7 failed, 14 unavailable. The hero's 1 is a provider.
-The 14 is a check count. NEAR AI's row is still "9 incomplete · 4
-failed · 3 unavailable". Prem's title is "1 of 2 checks incomplete,
-1 returned no evidence." Model identity timestamp 21 Dec 2026
-02:01:44 UTC.
+confidentialinference.net: **13 providers, 99 models on 22 Dec 2026**
+(same counts as 21 Dec). Homepage hero: **1 attested now**, **1
+Tracked separately**. Tinfoil's title is "All 21 checks are verified"
+(was "All 14 checks are verified"). Attestation page: **21/114
+verified** (was 14/115), **101/114** hardware+TCB (was 96/115), 85
+incomplete (was 80), 0 failed (was 7), 8 unavailable (was 14). The
+hero's 1 is a provider. The 21 is a check count. NEAR AI's title is
+"13 of 14 checks incomplete, 1 returned no evidence" (was "9
+incomplete · 4 failed · 3 unavailable"). Prem's title is still "1 of
+2 checks incomplete, 1 returned no evidence." Directory synced 21 Dec
+2026 07:17 UTC.
 → [open problems](open-problems.md) #4.
 
 
