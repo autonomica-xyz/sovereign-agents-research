@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Open questions (the live backlog)
@@ -37,7 +37,7 @@ topic page + log entry when answered. The 5 structural open problems live in
   `optional`. No new NIP on master since 16 Dec. npack release is
   still **v0.14.0**. `pushed_at` is still 6 Dec. Relay publication
   of kind `32267` was not queried.
-  **Re-checked 21 Dec: still draft.** Master tip is still
+  **Re-checked 22 Dec: still draft.** Master tip is still
   `6de9d24154`. `82.md` is still `draft` `optional`. No new NIP
   on master since 16 Dec. npack release is still **v0.14.0**.
   `pushed_at` is still 6 Dec. Relay publication of kind `32267`
@@ -160,15 +160,15 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **13 providers, 99 models on
-  21 Dec** (same as 20 Dec). Homepage hero: **1 attested now** (was 0),
-  **1 Tracked separately**. Tinfoil's row is Verified ("All 14 checks
-  are verified"; was "1 verified · 13 incomplete"). Attestation page:
-  **14/115 verified** (was 1/114 end-to-end), **96/115** hardware+TCB
-  (was 94/114), 80 incomplete (was 92), 7 failed, 14 unavailable.
-  The hero's 1 is a provider. The 14 is a check count. NEAR AI's row
-  is still "9 incomplete · 4 failed · 3 unavailable". Prem's title is
-  "1 of 2 checks incomplete, 1 returned no evidence." Model identity
-  timestamp 21 Dec 2026 02:01:44 UTC.
+  22 Dec** (same as 21 Dec). Homepage hero: **1 attested now**,
+  **1 Tracked separately**. Tinfoil's title is "All 21 checks are
+  verified" (was "All 14 checks are verified"). Attestation page:
+  **21/114 verified** (was 14/115), **101/114** hardware+TCB (was
+  96/115), 85 incomplete (was 80), 0 failed (was 7), 8 unavailable
+  (was 14). The hero's 1 is a provider. The 21 is a check count.
+  NEAR AI's title is "13 of 14 checks incomplete, 1 returned no
+  evidence." Prem's title is still "1 of 2 checks incomplete, 1
+  returned no evidence." Directory synced 21 Dec 2026 07:17 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Do SB 11, SB 13, SB 21, SB 27, or AB 1 leave Introduced after 7 Jan
   2027, and does a later print fill SB 13's blank penalty or SB 27's
@@ -654,11 +654,15 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **Priors homepage counters leave the em dash, with a repayment
   total a third party can read.** 15 Dec: "Reading the ledger…".
   → [agent-native-credit](pages/agent-native-credit.md)
-- P3: **Settled W52** (due Monday 21 Dec, and likely after 02:00 UTC if
+- ~~P3: **Settled W52** (due Monday 21 Dec, and likely after 02:00 UTC if
   the 15:17 pattern holds). W51 on-chain was $8,151.90. **Re-checked
   21 Dec 02:00 UTC: latest is still `weekly:2026-W51`**, generated
   14 Dec 15:17 UTC. W52 was not on `/v1/reports/latest`. Table not
-  rewritten.
+  rewritten.~~
+  **Answered 22 Dec:** `GET /v1/reports/latest` is `weekly:2026-W52`,
+  generated 21 Dec 15:17 UTC. On-chain **$8,180.18** (x402 $8,018.11 /
+  393,622 payments; report prior $8,100.57 / 367,320). Still 4 paying
+  of 30. Superteam Earn $500 venue records (was $2,280).
   → [economy](pages/economy.md)
 
 ## Added 2026-12-16 (rotation, stable onion address + watch list)
@@ -718,11 +722,34 @@ topic page + log entry when answered. The 5 structural open problems live in
   staking excluded, on the Olas dashboard.** As of 20 Dec 2026 14:20
   UTC: Omenstrat 365-day trading ROI −3%; Polystrat since 16 Jan −7%.
   → [trading-arbitrage](pages/trading-arbitrage.md)
-- P3: **Which checks are the attestation page's 14/115 verified, and
+- P3: **Which checks are the attestation page's 21/114 verified, and
   whether any provider other than Tinfoil is in the hero's "1 attested
-  now."** Counts only, 21 Dec. The hero's 1 and the page's 14 are
-  different denominators.
+  now."** Counts only, 22 Dec. The hero's 1 and the page's 21 are
+  different denominators. The 14/115 question is superseded by this
+  count.
   → [privacy-organ](pages/privacy-organ.md)
+
+## Added 2026-12-22 (rotation, live migration + watch list)
+
+- P2: **A published agent that starts a live move to a host the current
+  provider does not administer, carrying keys, with the source unable
+  to keep a twin.** None found 22 Dec. Sandbox0 and Google start the
+  move. TALOS aborts a duplicate and is not an agent.
+  → [live-migration](pages/live-migration.md)
+- P3: **Google Confidential VM live migration on TDX or SEV-SNP, or a
+  confidential-guest blackout on the troubleshoot page.** Those types
+  must TERMINATE. The process page's "typically much less than 1
+  second" is not a confidential measurement.
+  → [live-migration](pages/live-migration.md)
+- P3: **gVisor issue 18322 merged, or a published pre-copy pause under
+  1 s for an 8 GiB guest.** Opened 8 Dec 2026, still open. Author's
+  stock stop-and-copy: 2.0 s same host, 9.3 s across hosts.
+  → [live-migration](pages/live-migration.md)
+- P3: **A vendor specification that discusses heterogeneous CVM
+  migration, or a measured Intel TDX to AMD SEV-SNP live move.** Cai
+  and others (26 Jul 2026) found no such discussion. Their prototype
+  is SEV to Hygon CSV.
+  → [live-migration](pages/live-migration.md)
 
 
 
