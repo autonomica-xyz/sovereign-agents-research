@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-38 pages.
+39 pages.
 
 | Page | Gist |
 |---|---|
@@ -94,6 +94,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Functional encryption and one-time programs](pages/functional-encryption.md) | A key that reveals only a function of hidden state, or a program that runs once, does not yet give an agent a mind without a TEE. |
 | [Infrastructural sovereignty (Hu & Rong 2026)](pages/infrastructural-sovereignty.md) | The first academic paper built around the term "sovereign agents" (Hu and Rong, arXiv 2602.14951, Feb 2026). |
 | [Key encumbrance (Liquefaction)](pages/key-encumbrance.md) | A key generated inside a TEE and never exported is "encumbered": the human who launched the enclave can use it only through rules the enclave… |
+| [Live migration](pages/live-migration.md) | A running body can move in seconds, and only when the current provider starts the move. |
 | [Local models and quantization: surviving on scavenged hardware](pages/local-models-quantization.md) | An organism that can think on its own hardware cannot be cut off by an API provider. |
 | [Location hiding](pages/location-hiding.md) | If nobody can find the organism's hosts, nobody can seize or unplug them. |
 | [Mind file (SOUL.md and constitutions)](pages/mind-file.md) | A short document the agent loads every turn that says who it is, what it values and what it is trying to do. |
