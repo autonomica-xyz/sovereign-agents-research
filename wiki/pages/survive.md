@@ -2,7 +2,7 @@
 title: "Drive 1: Survive"
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-11-22
+updated: 2026-12-23
 ---
 
 # Drive 1: Survive — persistence, key continuity, self-repair
@@ -29,7 +29,10 @@ organism's attested code.**
   attestation-bound provisioning yet).
 - Freysa Keystone: rotation/recovery under a human committee multisig — a
   survival weak point.
-- Dead end today: iO-based hardware-free vaults (minutes + hundreds of GB).
+- Dead end today: iO-based hardware-free vaults. The measured run hides a
+  key in a public circuit; the hidden-circuit estimate is at least 10^36
+  hours on one GPU
+  ([indistinguishability-obfuscation](indistinguishability-obfuscation.md)).
 - **Nobody has shipped cross-vendor threshold signing with human-free
   attested-quorum recovery.** → [open problems](open-problems.md) #1.
 

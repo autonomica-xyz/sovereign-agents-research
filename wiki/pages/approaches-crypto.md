@@ -2,7 +2,7 @@
 title: "Cryptographic alternatives to trusted hardware"
 status: seed
 sources: []
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 # Cryptographic alternatives to trusted hardware
@@ -77,6 +77,10 @@ order of 338 TB from a modeling script, heuristic security. Praxis
 Rotated-axis note (17 Dec): the timelock / timed-release cell is filled
 on [timelock-escrow](timelock-escrow.md). quicknet was still signing.
 The round opens the ciphertext for anyone who kept it. LCS35, designed
-for 35 years, fell in 3.5 years on a consumer CPU. Next thin crypto row
-is indistinguishability obfuscation (still a one-line `theory` cell;
-trajectory tracked on [dead-ends](dead-ends.md)).
+for 35 years, fell in 3.5 years on a consumer CPU.
+Rotated-axis note (23 Dec): the indistinguishability-obfuscation cell
+is filled on
+[indistinguishability-obfuscation](indistinguishability-obfuscation.md).
+The measured run hides a key in a public circuit. The hidden-circuit
+estimate is at least 10^36 hours on one GPU. Next thin crypto row is
+MPC as a substrate (still a pointer at this page, no atomic page).
