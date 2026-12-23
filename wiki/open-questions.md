@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Open questions (the live backlog)
@@ -42,6 +42,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   on master since 16 Dec. npack release is still **v0.14.0**.
   `pushed_at` is still 6 Dec. Relay publication of kind `32267`
   was not queried.
+  **Re-checked 23 Dec: still draft.** Master tip is now
+  `521ec773f108` (22 Dec 20:50 UTC), a NIP-67 auth-example fix
+  (`67.md` only). `82.md` is still `draft` `optional`. No new NIP
+  file. npack release is still **v0.14.0**. `pushed_at` is still
+  6 Dec. Relay publication of kind `32267` was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -159,17 +164,25 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 99 models on
-  22 Dec** (same as 21 Dec). Homepage hero: **1 attested now**,
-  **1 Tracked separately**. Tinfoil's title is "All 21 checks are
-  verified" (was "All 14 checks are verified"). Attestation page:
-  **21/114 verified** (was 14/115), **101/114** hardware+TCB (was
-  96/115), 85 incomplete (was 80), 0 failed (was 7), 8 unavailable
-  (was 14). The hero's 1 is a provider. The 21 is a check count.
-  NEAR AI's title is "13 of 14 checks incomplete, 1 returned no
-  evidence." Prem's title is still "1 of 2 checks incomplete, 1
-  returned no evidence." Directory synced 21 Dec 2026 07:17 UTC.
+- confidentialinference.net provider count: **16 providers, 99 models
+  on 23 Dec** (was 13 / 99 on 22 Dec). Homepage hero: **4 attested
+  now** (was 1), **1 Tracked separately**. Attestation page:
+  **30/114 verified** (was 21/114), **101/114** hardware+TCB
+  (unchanged), 76 incomplete (was 85), 0 failed, 8 unavailable.
+  The hero's 4 is a provider count. The 30 is a check count.
+  Homepage verified names: Tinfoil, PPQ.AI, Maple, Confidential AI.
+  Tinfoil's row is "21 verified". NEAR AI's row is "13 incomplete ·
+  1 unavailable". Prem's row is "2 incomplete". Directory synced
+  22 Dec 2026 20:40 UTC.
   → [privacy-organ](pages/privacy-organ.md)
+- Diamond iO hidden-circuit evaluation. Largest measured input in the
+  28 Apr 2025 post is 4 bits (public circuit, hidden key, 80-bit,
+  85.19 min, 88.05 GB). The 1 Jul 2026 estimate for the construction
+  that hides a circuit is at least 10^36 hours on one GPU. Trigger: a
+  measured hidden-circuit evaluation at 100-bit security and at least
+  101 input bits, in minutes, on rentable hardware, with no retained
+  obfuscator secret.
+  → [indistinguishability-obfuscation](pages/indistinguishability-obfuscation.md)
 - Do SB 11, SB 13, SB 21, SB 27, or AB 1 leave Introduced after 7 Jan
   2027, and does a later print fill SB 13's blank penalty or SB 27's
   unspecified compute-cap percentage? A hearing, or a filled blank that
