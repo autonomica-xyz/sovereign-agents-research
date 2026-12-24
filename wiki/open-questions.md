@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Open questions (the live backlog)
@@ -47,6 +47,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   (`67.md` only). `82.md` is still `draft` `optional`. No new NIP
   file. npack release is still **v0.14.0**. `pushed_at` is still
   6 Dec. Relay publication of kind `32267` was not queried.
+  **Re-checked 24 Dec: still draft.** Master tip is now
+  `d3918715dcf5` (23 Dec 12:42 UTC). The commit touches `A3.md`
+  only (Nano URI scheme). `82.md` is still `draft` `optional`.
+  No new NIP file. npack release is still **v0.14.0**.
+  `pushed_at` is still 6 Dec. Relay publication of kind `32267`
+  was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -164,16 +170,16 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **16 providers, 99 models
-  on 23 Dec** (was 13 / 99 on 22 Dec). Homepage hero: **4 attested
-  now** (was 1), **1 Tracked separately**. Attestation page:
-  **30/114 verified** (was 21/114), **101/114** hardware+TCB
-  (unchanged), 76 incomplete (was 85), 0 failed, 8 unavailable.
-  The hero's 4 is a provider count. The 30 is a check count.
-  Homepage verified names: Tinfoil, PPQ.AI, Maple, Confidential AI.
-  Tinfoil's row is "21 verified". NEAR AI's row is "13 incomplete ·
-  1 unavailable". Prem's row is "2 incomplete". Directory synced
-  22 Dec 2026 20:40 UTC.
+- confidentialinference.net provider count: **13 providers, 86 models
+  on 24 Dec** (was 16 / 99 on 23 Dec). Homepage hero: **4 attested
+  now** (unchanged), **1 Tracked separately**. Attestation page:
+  **30/125 verified** (was 30/114), **112/125** hardware+TCB
+  (was 101/114), 83 incomplete (was 76), 0 failed, 12 unavailable
+  (was 8). The hero's 4 is a provider count. The 30 is a check
+  count. Homepage verified names: Tinfoil, PPQ.AI, Maple, Confidential AI.
+  Tinfoil's row is "21 verified". NEAR AI's row is "12 incomplete ·
+  2 unavailable". Prem's row is "2 incomplete". Directory synced
+  23 Dec 2026 07:17 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Diamond iO hidden-circuit evaluation. Largest measured input in the
   28 Apr 2025 post is 4 bits (public circuit, hidden key, 80-bit,
@@ -763,6 +769,22 @@ topic page + log entry when answered. The 5 structural open problems live in
   and others (26 Jul 2026) found no such discussion. Their prototype
   is SEV to Hygon CSV.
   → [live-migration](pages/live-migration.md)
+
+## Added 2026-12-24 (rotation, jurisdictional arbitrage colocation + watch list)
+
+- P2: **A colo or power contract whose only party is a non-natural
+  person.** None found 24 Dec. atNorth's sales form asks for a person's
+  data. Landsvirkjun's Akureyri agreement is with atNorth, up to 12 MW.
+  → [jurisdictional-arbitrage-colocation](pages/jurisdictional-arbitrage-colocation.md)
+- P3: **Iceland's status as a Party to ETS 185, and a published search
+  of an Icelandic colo executed or refused.** Article 31 was read from
+  the treaty text archived 2 Dec 2026. The party chart was not the page
+  retrieved. → [jurisdictional-arbitrage-colocation](pages/jurisdictional-arbitrage-colocation.md)
+- P3: **An operating Próspera hall whose authorization a tribunal other
+  than the operator accepts.** The operator's page describes no hall.
+  ICSID ARB/23/2 is pending; the 26-27 Oct 2026 step is a site visit,
+  and the subject line is not a datacenter.
+  → [jurisdictional-arbitrage-colocation](pages/jurisdictional-arbitrage-colocation.md)
 
 
 
