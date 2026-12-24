@@ -222,7 +222,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Compute sources
 
-47 pages.
+48 pages.
 
 | Page | Gist |
 |---|---|
@@ -251,6 +251,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Inference cost per token (Nov 2026)](pages/inference-cost-per-token.md) | What thinking costs an organism. |
 | [io.net](pages/io-net.md) | A decentralised GPU marketplace (Solana). |
 | [Unpaid hardware as substrate (IoT replication research)](pages/iot-substrate.md) | Anthropic's Frontier Red Team showed (12 Oct 2026) that small open models can stand up inference on cheap consumer devices, and sharded… |
+| [Jurisdictional arbitrage colocation](pages/jurisdictional-arbitrage-colocation.md) | Renting a rack in another country changes which police can walk the aisle. |
 | [Lilypad (dormant)](pages/lilypad.md) | A decentralised compute network for AI jobs paid in crypto. |
 | [Marlin Oyster](pages/marlin-oyster.md) | A permissionless marketplace for TEE compute. |
 | [Mobile and embedded hosts](pages/mobile-embedded-hosts.md) | A travel router can run an agent harness for a few dollars a year in power, and the model is not on the router. |
