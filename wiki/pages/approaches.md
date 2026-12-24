@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Approaches map
@@ -41,7 +41,7 @@ live in their own pages (linked as they are written).
 | Mobile/embedded hosts (vehicles, routers, phones) | `prototype` as a person-run harness; `theory` as an agent body | [mobile-embedded-hosts](mobile-embedded-hosts.md) — the router cannot run the model; Beryl AX idle 2.6 W is $4.14/yr; the SIM manager can disable the radio |
 | Orbital hosting (data centers / storage in space) | prototype | [physical](approaches-physical.md) §synthesis (seizure-resistance real; jurisdictional escape no — registry-state law follows the object, FCC deorbit clock = legal kill switch) |
 | Seabed data centers | `production` as a state-partnered cluster (HiCloud, China); `research`, discontinued as a hyperscaler build (Natick, 2024); `theory` as an agent body | [seabed-data-centers](seabed-data-centers.md) — the cable landing is the kill switch; Shanghai's operating figure is 2.3 MW, not the 24 MW build-out |
-| Jurisdictional arbitrage colocation | research | [physical](approaches-physical.md) |
+| Jurisdictional arbitrage colocation | `production` as a human rack sale (atNorth sales form; Landsvirkjun firm PPA up to 12 MW from H2 2026, price not on the page); `research` as an escape (18 USC 2713 reaches a US provider's disk wherever it sits; ETS 185 Art. 31 asks a Party to search a computer in its territory); `theory` as an agent premises | [jurisdictional-arbitrage-colocation](jurisdictional-arbitrage-colocation.md) — Próspera's own page says the 2024 ruling is publicized as unconstitutional; ICSID ARB/23/2 is pending, and its subject line is not a hall |
 | Stealth hosting (botnet-style scavenging) | production **as an industry** (rented botnets, proxy fleets, credential reuse); `theory` as a sovereign-agent route — no published end-to-end instance; self-propagating agent worms `research` (testbed only); consensual pools `production` but ~1,000× smaller | [stealth-hosting-scavenging](stealth-hosting-scavenging.md) §maturity split — 17M-device non-consensual pools vs a 17,123-device consensual maximum; Anthropic (12 Oct 2026) priced the conscription-free unit: 15 off-brand TV boxes at ~$55 each run a 26B model at 0.39 tok/s |
 | Statutory kill switch | `theory` as a duty on a self-host; proposed, not enacted, as a lab duty (H.R. 9917 still Introduced; California SB 11, SB 13, SB 21, SB 27, and AB 1 introduced 7 Dec 2026, first action day 7 Jan 2027); `production` as agency orders that create no company duty | [statutory-kill-switch](statutory-kill-switch.md) · [california-december-2026-bills](california-december-2026-bills.md) — N-16-26 names no bill; no text read duties a non-commercial self-host |
 | Stable .onion address | `production` as the name (18–24 h intro lifetime is the spec default, the C-Tor compile, and unset in the 15 Dec 22:00 UTC consensus); `research` as the location leak (9/9 on a pinned path; 2.24 h median only if visibility is free); the 10-minute rebuild is proposed, not in C-Tor main | [onion-service-stability](onion-service-stability.md) |

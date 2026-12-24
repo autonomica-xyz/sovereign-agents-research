@@ -2,7 +2,7 @@
 title: "Physical and geographic hosting beyond mainstream cloud"
 status: seed
 sources: []
-updated: 2026-12-18
+updated: 2026-12-24
 ---
 
 # Physical and geographic hosting beyond mainstream cloud
@@ -166,3 +166,21 @@ Chinese waters. Shanghai phase 1 was operating at 2.3 MW in May 2026;
 Microsoft stopped building them in 2024. UNCLOS Articles 2, 60, and 80
 keep the bed, the authorization, and the removal order with the coastal
 state. The cable landing is the kill switch. No agent lease was found.
+
+## Synthesis: jurisdictional arbitrage colocation
+
+Filled 24 Dec 2026. Full write-up:
+[jurisdictional-arbitrage-colocation](jurisdictional-arbitrage-colocation.md).
+
+The single `research` label was late about a rack a company can ask for
+and early about an escape. atNorth's sales form is the customer door.
+Landsvirkjun's firm agreement is up to 12 MW at Akureyri from the second
+half of 2026; the price is not on the page. A bank citing the Federation
+puts Icelandic data centers at 70 MW, about 3.7% of electricity, in the
+first half of 2026, and names power, not a friendlier court, as the
+barrier. 18 U.S.C. § 2713 reaches a US provider's disk wherever it sits.
+ETS 185 Article 31 asks a Party to search a computer in its own
+territory. Próspera's own page says the September 2024 ruling is
+publicized as unconstitutional. ICSID ARB/23/2 is pending; the subject
+line is real estate, insurance, and other services, not a hall. No
+agent contract was found.

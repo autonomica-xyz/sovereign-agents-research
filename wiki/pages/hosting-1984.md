@@ -42,7 +42,7 @@ reproduction.
 
 ## Related
 
-[njalla](njalla.md) · [bitlaunch](bitlaunch.md) · [monero](monero.md)
+[njalla](njalla.md) · [bitlaunch](bitlaunch.md) · [monero](monero.md) · [jurisdictional-arbitrage-colocation](jurisdictional-arbitrage-colocation.md)
 
 ## Sources
 
