@@ -2,7 +2,7 @@
 title: "The privacy organ"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # The privacy organ (survival, not luxury)
@@ -33,17 +33,16 @@ exists so no host or attacker can see and steal keys, money, mind, location.
   wallet on Base shows anyone how close it is to death).
 
 ## Verification status
-confidentialinference.net: **16 providers, 99 models on 23 Dec 2026**
-(was 13 providers, 99 models on 22 Dec). Homepage hero: **4 attested
-now** (was 1), **1 Tracked separately**. The four verified names on
+confidentialinference.net: **13 providers, 86 models on 24 Dec 2026**
+(was 16 providers, 99 models on 23 Dec). Homepage hero: **4 attested
+now** (unchanged), **1 Tracked separately**. The four verified names on
 the homepage are Tinfoil, PPQ.AI, Maple, and Confidential AI.
-Attestation page: **30/114 verified** (was 21/114), **101/114**
-hardware+TCB (unchanged), 76 incomplete (was 85), 0 failed, 8
-unavailable. The hero's 4 is a provider count. The 30 is a check
-count. Tinfoil's row is "21 verified" (checked 22 Dec 21:04 UTC).
-NEAR AI's row is "13 incomplete · 1 unavailable" (checked 22 Dec
-23:05 UTC). Prem's row is "2 incomplete" (checked 22 Dec 20:38 UTC).
-Directory synced 22 Dec 2026 20:40 UTC.
+Attestation page: **30/125 verified** (was 30/114), **112/125**
+hardware+TCB (was 101/114), 83 incomplete (was 76), 0 failed, 12
+unavailable (was 8). The hero's 4 is a provider count. The 30 is a check
+count. Tinfoil's row is "21 verified". NEAR AI's row is "12 incomplete ·
+2 unavailable". Prem's row is "2 incomplete". Directory synced
+23 Dec 2026 07:17 UTC.
 → [open problems](open-problems.md) #4.
 
 
