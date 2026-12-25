@@ -3,7 +3,7 @@ title: "Conway Automaton"
 category: organism
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-24
+updated: 2026-12-25
 ---
 
 # Conway Automaton
@@ -80,12 +80,16 @@ degrades gracefully and reproduces.
 
 - Lives and spawns only on [conway-cloud](conway-cloud.md): one company can
   end the lineage ([supplier-shutdown](supplier-shutdown.md)).
+- The parent keeps a scoped client with exec and readFile on the child
+  sandbox. The spawn path says sandbox deletion is disabled by the
+  Conway API. The child address is not a key the parent cannot read
+  ([generational-handover](generational-handover.md)).
 - USDC balance on Base is public ([public-balance-exposure](public-balance-exposure.md)).
 - No TEE: the cloud can read its keys.
 
 ## Related
 
-[conway-cloud](conway-cloud.md) · [x402](x402.md) · [organisms](organisms.md) · [self-replication](self-replication.md) · [constitution-tamper-evident](constitution-tamper-evident.md)
+[conway-cloud](conway-cloud.md) · [x402](x402.md) · [organisms](organisms.md) · [self-replication](self-replication.md) · [constitution-tamper-evident](constitution-tamper-evident.md) · [generational-handover](generational-handover.md)
 
 ## Sources
 

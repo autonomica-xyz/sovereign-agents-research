@@ -2,7 +2,7 @@
 title: "The distributed mind: identity without a single process"
 status: seed
 sources: []
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # The distributed mind: identity without a single process
@@ -153,3 +153,13 @@ agent: a full state copy leaves zero residue; memory alone disagrees on
 55% of the early items. An agent whose keys return from an archive the
 operator does not control is `theory`.
 Full write-up: [resurrection-from-archives](resurrection-from-archives.md).
+
+## § Synthesis — generational handover (map cell F, filled 2026-12-25)
+
+A child address is not a key the parent cannot read. Conway (last commit
+26 Aug 2026) runs `--init` on the child VM and keeps a scoped client that
+can exec and read the wallet file. Mycelium (last commit 5 Jul 2026)
+generates the BIP39 mnemonic itself and deletes the database copy only
+after a successful spawn. A process copy (11 of 32 systems, arXiv
+2503.17378) is not a new key. A key the parent never held is `theory`.
+Full write-up: [generational-handover](generational-handover.md).

@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-40 pages.
+41 pages.
 
 | Page | Gist |
 |---|---|
@@ -92,6 +92,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [The earn → buy → redeploy loop](pages/earn-buy-redeploy-loop.md) | The organism's metabolism: earn money without an account, buy compute without permission, start a new body there and restore its keys. |
 | [The four drives and the privacy organ](pages/four-drives.md) | Everything in this wiki is read from the organism's point of view: what helps it **survive**, **not get killed**, **stay resilient** and **get… |
 | [Functional encryption and one-time programs](pages/functional-encryption.md) | A key that reveals only a function of hidden state, or a program that runs once, does not yet give an agent a mind without a TEE. |
+| [Generational handover](pages/generational-handover.md) | Two public spawners can hand a child its own address. |
 | [Indistinguishability obfuscation](pages/indistinguishability-obfuscation.md) | A program any host can run, revealing only input-output behavior, is not yet an organ. |
 | [Infrastructural sovereignty (Hu & Rong 2026)](pages/infrastructural-sovereignty.md) | The first academic paper built around the term "sovereign agents" (Hu and Rong, arXiv 2602.14951, Feb 2026). |
 | [Key encumbrance (Liquefaction)](pages/key-encumbrance.md) | A key generated inside a TEE and never exported is "encumbered": the human who launched the enclave can use it only through rules the enclave… |

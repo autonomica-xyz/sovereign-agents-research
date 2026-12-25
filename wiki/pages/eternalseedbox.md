@@ -3,7 +3,7 @@ title: "EternalSeedBox / Mycelium (Tribler)"
 category: organism
 status: stable
 sources: [docs/superorganism-review.md, docs/state-of-the-art.md]
-updated: 2026-11-24
+updated: 2026-12-25
 ---
 
 # EternalSeedBox / Mycelium
@@ -54,8 +54,12 @@ can be overridden by an environment variable:
   'mycelium' cold wallet". That address is injected at genesis and inherited
   by every child, so when the whole colony dies its money goes back to the
   operator.
-- **Children** get their own SSH key, BIP39 wallet and SporeStack token.
-  Write-ahead intent records make payments idempotent.
+- **Children** receive an SSH key, a BIP39 mnemonic, and a SporeStack token
+  that the parent generates. The parent writes the mnemonic and the token
+  onto the child, then on success deletes the database copy and tries to
+  remove the spawn directory. That delete is not a boundary. See
+  [generational-handover](generational-handover.md). Write-ahead intent
+  records make payments idempotent.
 - **Work:** seedboxes download and seed Creative Commons YouTube videos,
   using a cookies file.
 - **Self-description:** the README calls the project an "exploratory
@@ -70,10 +74,11 @@ can be overridden by an environment variable:
 
 ## How it serves the organism
 
-It has the best-documented reproduction logic in public code. Children hold
-their own keys and get funded inheritance, so the lineage survives the death
-of any one node. Coins go to the strongest live relative rather than being
-lost.
+It has the best-documented reproduction logic in public code. The child
+receives a mnemonic the parent generated, and a BTC inheritance, so the
+lineage can outlive one node if the handoff finishes. The parent held the
+seed during that handoff. Coins go to the strongest live relative rather
+than being lost.
 
 ## How it fails
 
@@ -90,7 +95,7 @@ lost.
 
 ## Related
 
-[superorganism](superorganism.md) · [dollynator](dollynator.md) · [tribler](tribler.md) · [sporestack](sporestack.md) · [self-replication](self-replication.md)
+[superorganism](superorganism.md) · [dollynator](dollynator.md) · [tribler](tribler.md) · [sporestack](sporestack.md) · [self-replication](self-replication.md) · [generational-handover](generational-handover.md)
 
 ## Sources
 

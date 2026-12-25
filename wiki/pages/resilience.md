@@ -2,7 +2,7 @@
 title: "Drive 3: Resilience"
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-22
+updated: 2026-12-25
 ---
 
 # Drive 3: Resilience — replication, migration, evolution
@@ -13,7 +13,8 @@ Source: [state-of-the-art.md §Drive 3](../../docs/state-of-the-art.md).
 - EternalSeedBox: reproduction depends on any node holding a surplus; 268
   births, 190 deaths over 510 simulated days.
 - Conway Automaton: up to 3 funded children carrying a hash-checked
-  constitution, parent-child messaging.
+  constitution, parent-child messaging. The child address is not exclusive
+  custody. → [generational-handover](generational-handover.md)
 - Fudan self-replication: Llama3.1-70B 5/10 trials, Qwen2.5-72B 9/10;
   follow-up 11/32 systems.
 - RepliBench: obtaining compute is easiest; persisting and passing KYC are

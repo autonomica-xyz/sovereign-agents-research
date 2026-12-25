@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Approaches map
@@ -87,7 +87,7 @@ live in their own pages (linked as they are written).
 | Mechanism | Maturity | Page/notes |
 |---|---|---|
 | State replication + rehydration | prototype | [survive](survive.md) |
-| Generational handover (children with own keys) | prototype | [resilience](resilience.md) |
+| Generational handover (children with own keys) | `prototype` as a child address (Conway, dormant 26 Aug 2026; Mycelium, dormant 5 Jul 2026); `research` as a process copy (11 of 32); `theory` as a key the parent never held | [generational-handover](generational-handover.md) — Conway keeps exec on the child's VM; Mycelium generates the seed and deletes the DB copy on success |
 | Diaspora (many small partial copies) | `production` as a coded file (Storj FAQ example 29 of 80; Tahoe 3-of-10); `prototype` and dormant as a skill whose state file is the only key (Horcrux, last push 11 Aug 2026); `theory` as a mind with no single capability | [diaspora-partial-copies](diaspora-partial-copies.md) — the map is the life |
 | Resurrection from archives (spec + logs + weights) | `production` as a browser click on a frozen program (Internet Archive, 250,000+ as of 20 Sep 2023) and as a persona card; `research` as a scientific VM and as a measured full-state copy; `theory` as an agent whose keys come back from an archive it does not control | [resurrection-from-archives](resurrection-from-archives.md) — the card has no key; memory alone disagrees on 55% of the early items |
 | Purpose-trust endowment (no human beneficiary) | `production` as a statute and as a human-guided mission lock; `theory` as an agent endowment | [purpose-trust-endowment](purpose-trust-endowment.md) — Delaware §3556 can pay a recipient without making it a beneficiary; the court still appoints the enforcer |
