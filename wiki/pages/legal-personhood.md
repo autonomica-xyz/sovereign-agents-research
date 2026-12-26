@@ -3,13 +3,14 @@ title: "Legal personhood and wrappers: the organism's view"
 category: legal
 status: stable
 sources: [wiki/pages/approaches-legal.md]
-updated: 2026-12-08
+updated: 2026-12-26
 ---
 
 # Legal personhood and wrappers
 
-> No jurisdiction recognises an AI as a legal person (Nov 2026), and Idaho and
-> Utah have enacted bans. An organism can still borrow a legal body: an LLC,
+> No statute grants an AI the status of a legal person. Utah (1 May 2024)
+> and Tennessee (23 April 2026) prohibit the grant. Idaho is recorded on
+> the bans page. An organism can still borrow a legal body: an LLC,
 > foundation or DAO entity that holds title, signs contracts, opens accounts
 > and appears in court, while its decisions come from code. Every wrapper
 > found so far keeps at least one human or licensed agent somewhere: a
@@ -47,10 +48,13 @@ killed, so it should never hold the keys.
 
 ## Related
 
-[approaches-legal](approaches-legal.md) · [california-december-2026-bills](california-december-2026-bills.md) · [terra0](terra0.md) · [custodian-seizure](custodian-seizure.md) · [provider-kyc](provider-kyc.md) · [purpose-trust-endowment](purpose-trust-endowment.md)
+[approaches-legal](approaches-legal.md) · [electronic-personhood](electronic-personhood.md) · [california-december-2026-bills](california-december-2026-bills.md) · [terra0](terra0.md) · [custodian-seizure](custodian-seizure.md) · [provider-kyc](provider-kyc.md) · [purpose-trust-endowment](purpose-trust-endowment.md)
 
 ## Sources
 
+- European Parliament, resolution of 16 February 2017 — <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52017IP0051>
+- Utah Code §63G-32-102 — <https://le.utah.gov/xcode/Title63G/Chapter32/C63G-32-S102_2024050120240501.html>
+- Tennessee Public Chapter 781 — <https://publications.tnsosfiles.com/acts/114/pub/pc0781.pdf>
 - AI personhood law tracker (2026) — <https://siliconbasedintelligence.com/ai-personhood-laws/>
 - NPR, states considering personhood bans (11 May 2026) — <https://www.npr.org/2026/05/11/nx-s1-5798754/several-states-considering-ban-on-legal-personhood-for-ai>
 - Wiki legal approaches hub — [approaches-legal](approaches-legal.md)

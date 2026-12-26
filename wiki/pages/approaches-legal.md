@@ -2,7 +2,7 @@
 title: "Legal, political and social existence paths"
 status: seed
 sources: []
-updated: 2026-12-20
+updated: 2026-12-26
 ---
 
 # Legal, political and social existence paths
@@ -376,3 +376,13 @@ N-16-26 (signed 11 Dec 2026) names no bill and creates no rights. SB 11,
 SB 13, SB 21, SB 27, and AB 1 were introduced 7 Dec 2026 and are still
 Introduced. Senate bills may be acted upon on or after 7 Jan 2027. No
 text read imposes a shutdown duty on a non-commercial self-host.
+
+## Electronic personhood (cell filled 2026-12-26, legal axis)
+
+Synthesis: [electronic-personhood](electronic-personhood.md). No statute
+read grants the agent legal personality. Parliament's 16 February 2017
+clause (OJ C 252/239) asks the Commission to explore a status
+"responsible for making good any damage," and paragraph 56 keeps
+responsibility with a human. Utah §63G-32-102 (1 May 2024) and
+Tennessee Public Chapter 781 (signed 23 April 2026) prohibit the
+grant. Tennessee still counts a corporation as a person.
