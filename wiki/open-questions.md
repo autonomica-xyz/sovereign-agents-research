@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # Open questions (the live backlog)
@@ -54,6 +54,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   `pushed_at` is still 6 Dec. Relay publication of kind `32267`
   was not queried.
   **Re-checked 25 Dec: still draft.** Master tip is still
+  `d3918715dcf5` (23 Dec 12:42 UTC). No commit on master since
+  24 Dec. `82.md` is still `draft` `optional`. No new NIP file.
+  npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
+  Relay publication of kind `32267` was not queried.
+  **Re-checked 26 Dec: still draft.** Master tip is still
   `d3918715dcf5` (23 Dec 12:42 UTC). No commit on master since
   24 Dec. `82.md` is still `draft` `optional`. No new NIP file.
   npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
@@ -176,17 +181,15 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **13 providers, 88 models
-  on 25 Dec** (was 13 / 86 on 24 Dec). Homepage hero: **3 attested
-  now** (was 4), **1 Tracked separately**. Attestation page:
-  **29/118 verified** (was 30/125), **110/118** hardware+TCB
-  (was 112/125), 79 incomplete (was 83), 2 failed (was 0), 8
-  unavailable (was 12). The hero's 3 is a provider count. The 29
-  is a check count. Homepage verified names: Tinfoil, PPQ.AI, Maple.
-  Confidential AI's row is Failed (workload identity 0 of 1).
-  Tinfoil's attestation row is "21 verified", checked 25 Dec 01:04
-  UTC. NEAR AI's homepage row is "13 incomplete · 1 unavailable".
-  Prem's row is "1 incomplete · 2 unavailable". Directory synced
-  24 Dec 2026 07:17 UTC.
+  on 26 Dec** (same as 25 Dec). Homepage hero: **3 attested now**,
+  **1 Tracked separately**. Attestation page: **29/125 verified**
+  (was 29/118), **114/125** hardware+TCB (was 110/118), 86 incomplete
+  (was 79), 1 failed (was 2), 9 unavailable (was 8). The hero's 3 is
+  a provider count. The 29 is a check count. Homepage verified names:
+  Tinfoil, PPQ.AI, Maple. Confidential AI's row is still Failed.
+  NEAR AI's homepage row is "12 incomplete · 2 unavailable" (was
+  13 · 1). Prem's row is Incomplete (was "1 incomplete · 2
+  unavailable"). Directory synced 25 Dec 2026 07:17 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Diamond iO hidden-circuit evaluation. Largest measured input in the
   28 Apr 2025 post is 4 bits (public circuit, hidden key, 80-bit,
@@ -804,6 +807,26 @@ topic page + log entry when answered. The 5 structural open problems live in
   The spawn file reads an address from stdout and does not write an
   API key into genesis.json. The init implementation was not read.
   → [generational-handover](pages/generational-handover.md)
+
+## Added 2026-12-26 (rotation, electronic personhood + watch list)
+
+- P2: **A statute that makes the agent, not a company, the legal
+  person, and a registry filing that accepts that name alone.** None
+  found 26 Dec. The 2017 clause is a liability label. Utah and
+  Tennessee prohibit the grant.
+  → [electronic-personhood](pages/electronic-personhood.md)
+- P3: **California SB 29 leaves the introduced print after 7 Jan
+  2027.** Introduced 7 Dec 2026. Status page returned 403. The text
+  page served is the introduced version.
+  → [electronic-personhood](pages/electronic-personhood.md)
+- P3: **Ohio HB 469 leaves As Introduced, or its operative sections
+  get read.** The legislature page names the House Technology and
+  Innovation Committee and prints no action date.
+  → [electronic-personhood](pages/electronic-personhood.md)
+- P3: **Idaho Code §5-346 re-read from the legislature.** The live
+  page timed out. Not restated from a mirror.
+  → [ai-personhood-bans](pages/ai-personhood-bans.md)
+
 
 
 
