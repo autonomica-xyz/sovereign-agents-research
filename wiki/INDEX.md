@@ -189,7 +189,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Money rails
 
-27 pages.
+28 pages.
 
 | Page | Gist |
 |---|---|
@@ -216,6 +216,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Spark (statechain L2)](pages/spark.md) | A Bitcoin layer 2 built on statechains: coins move by re-sharing a 2-of-3 FROST key between the user and Spark Operators (Lightspark, Flashnet,… |
 | [Stablecoins (USDC) as agent money](pages/stablecoins.md) | USDC on Base or Solana is what most agent clouds and x402 sellers accept. |
 | [Stripe: Machine Payments Protocol, Tempo, ACP and agent toolkit](pages/stripe-machine-payments.md) | Stripe launched the Machine Payments Protocol (MPP) with the Tempo blockchain's mainnet on 18 Mar 2026, for programmatic payments in stablecoins,… |
+| [Token issuance and memecoin fitness](pages/token-issuance-fitness.md) | A person can launch a coin, and a wallet can collect a cut of other people's trades. |
 | [Trading, arbitrage, and prediction markets](pages/trading-arbitrage.md) | A measured bot book extracted arbitrage in a year when the venue charged no per-trade fee. |
 | [x402 (HTTP 402 + stablecoins)](pages/x402.md) | Coinbase's HTTP-402 payment protocol, mostly USDC on Base and Solana. |
 | [Zcash](pages/zcash.md) | Proof-of-work coin (launched Oct 2016) with zero-knowledge shielded pools that hide sender, receiver and amount. |

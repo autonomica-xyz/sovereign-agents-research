@@ -21,6 +21,7 @@ has a single throat to cut.
 
 Related: [superorganism](superorganism.md) (deep-dive on Tribler),
 [body-stack](body-stack.md) (the distributed-body candidate),
+[token-issuance-fitness](token-issuance-fitness.md),
 [dead-ends](dead-ends.md).
 
 

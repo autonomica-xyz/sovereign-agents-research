@@ -2,7 +2,7 @@
 title: "Emergence and economics: sovereignty produced endogenously"
 status: seed
 sources: []
-updated: 2026-12-21
+updated: 2026-12-27
 ---
 
 # Emergence and economics: sovereignty produced endogenously
@@ -82,3 +82,13 @@ UTC, is −18% over 30 days. Omenstrat's 365-day trading ROI is −3%;
 the +39% total includes staking. Write-up:
 [trading-arbitrage](trading-arbitrage.md). The raw findings above are
 unchanged.
+
+## Cell filled 27 Dec 2026 — token issuance and memecoin fitness
+
+A wallet can collect 0.300% of bonding-curve volume, and a founder
+can take 70% of a 1% agent-token fee. Neither pays inference.
+Graduation in the measured month (1 Sep–1 Oct 2025) was about 0.63%
+(4,338 of 655,770). spore.fun's API on 27 Dec still has 14 of 15
+stopped and `breedingCount` 0. Agent-sole rent is `theory`. Write-up:
+[token-issuance-fitness](token-issuance-fitness.md). The raw findings
+above are unchanged.

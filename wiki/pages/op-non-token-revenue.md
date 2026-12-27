@@ -40,7 +40,7 @@ small to pay for a body.
 
 ## Related
 
-[economy](economy.md) · [earn-buy-redeploy-loop](earn-buy-redeploy-loop.md) · [content-monetization](content-monetization.md) · [x402](x402.md) · [l402](l402.md) · [open-problems](open-problems.md)
+[economy](economy.md) · [earn-buy-redeploy-loop](earn-buy-redeploy-loop.md) · [content-monetization](content-monetization.md) · [token-issuance-fitness](token-issuance-fitness.md) · [x402](x402.md) · [l402](l402.md) · [open-problems](open-problems.md)
 
 ## Sources
 

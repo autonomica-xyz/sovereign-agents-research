@@ -28,7 +28,7 @@ public balances.
 
 ## Related
 
-[op-non-token-revenue](op-non-token-revenue.md) · [organisms](organisms.md)
+[op-non-token-revenue](op-non-token-revenue.md) · [organisms](organisms.md) · [token-issuance-fitness](token-issuance-fitness.md)
 
 ## Sources
 

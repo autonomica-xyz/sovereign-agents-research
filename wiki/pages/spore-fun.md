@@ -91,7 +91,7 @@ See [memory-poisoning](memory-poisoning.md).
 
 ## Related
 
-[open-endedness](open-endedness.md) · [phala-cloud](phala-cloud.md) · [elizaos](elizaos.md) · [organisms](organisms.md) · [dollynator](dollynator.md)
+[open-endedness](open-endedness.md) · [phala-cloud](phala-cloud.md) · [elizaos](elizaos.md) · [organisms](organisms.md) · [token-issuance-fitness](token-issuance-fitness.md) · [dollynator](dollynator.md)
 
 ## Sources
 

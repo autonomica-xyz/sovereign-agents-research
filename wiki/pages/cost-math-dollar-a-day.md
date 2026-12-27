@@ -401,6 +401,8 @@ fact, checkable on a provider's own pricing page):
   economy/emergence axis this cell belongs to
 - [compute](compute.md) — where an organism buys or earns inference
 - [economy](economy.md) — measured agent-economy revenue
+- [token-issuance-fitness](token-issuance-fitness.md) — a cut of
+  other people's trades, not the $1/day inference bill
 - [privacy-organ](privacy-organ.md) — confidential execution as a survival organ
 - [organisms](organisms.md) — organisms that already pay these prices
 - [home-lab-fleets](home-lab-fleets.md) — the premises route, where power is cheap and the address is the warrant

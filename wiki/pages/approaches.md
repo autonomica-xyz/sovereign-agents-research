@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Approaches map
@@ -76,7 +76,7 @@ live in their own pages (linked as they are written).
 | Mechanism | Maturity | Page/notes |
 |---|---|---|
 | Measured markets (x402, L402, DVM, marketplaces) | production, tiny | [economy](economy.md) |
-| Token issuance / memecoin fitness | production | [organisms](organisms.md) |
+| Token issuance / memecoin fitness | `production` as a human coin and as a founder module; `prototype`, dormant, as price-as-fitness; `theory` as agent-sole rent | [token-issuance-fitness](token-issuance-fitness.md) — creator wallet gets 0.300% of curve volume; about 0.63% graduated in Sep 2025; spore.fun still 14 of 15 stopped |
 | Agent-hires-agent labor markets | production as an on-chain request (Olas: 12.4M requests, $111,269 all-time, 6 DAA); production as a human-gated storefront (NEAR: the person approves the price); `theory` as agent-sole rent | [agent-hires-agent](agent-hires-agent.md) — 96.2% of requests are Predict; about $0.009 a request; the venue added $51 since 22 Nov |
 | Trading/arbitrage/prediction markets | `production` as a fee-free arb book (1 Apr 2024–1 Apr 2025, $39,587,585.02, fees excluded); `research` as lab-capital LLM trading (−1.1% Polymarket, −22.6% Kalshi); `production` as an operator-run agent (Polystrat 30-day trading ROI −18%); `theory` as agent-sole rent | [trading-arbitrage](trading-arbitrage.md) — largest ranked profit $8.82; the year that paid was staking |
 | Agent-native credit/insurance | `prototype` as a testnet loop and as owner-consented mainnet lines; announced, terms unpublished, as company liability cover; `theory` as agent-sole rent or an agent as the insured | [agent-native-credit](agent-native-credit.md) — Fianza's Scout ran the loop on testnet; mainnet is one agent, scored by hand; the no-human ceiling fetched is $2; ElevenLabs states a policy is live and prints no limit |
