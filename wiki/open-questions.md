@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Open questions (the live backlog)
@@ -59,6 +59,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
   Relay publication of kind `32267` was not queried.
   **Re-checked 26 Dec: still draft.** Master tip is still
+  `d3918715dcf5` (23 Dec 12:42 UTC). No commit on master since
+  24 Dec. `82.md` is still `draft` `optional`. No new NIP file.
+  npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
+  Relay publication of kind `32267` was not queried.
+  **Re-checked 27 Dec: still draft.** Master tip is still
   `d3918715dcf5` (23 Dec 12:42 UTC). No commit on master since
   24 Dec. `82.md` is still `draft` `optional`. No new NIP file.
   npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
@@ -180,16 +185,16 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 88 models
-  on 26 Dec** (same as 25 Dec). Homepage hero: **3 attested now**,
-  **1 Tracked separately**. Attestation page: **29/125 verified**
-  (was 29/118), **114/125** hardware+TCB (was 110/118), 86 incomplete
-  (was 79), 1 failed (was 2), 9 unavailable (was 8). The hero's 3 is
-  a provider count. The 29 is a check count. Homepage verified names:
+- confidentialinference.net provider count: **13 providers, 89 models
+  on 27 Dec** (was 88). Homepage hero: **3 attested now**,
+  **1 Tracked separately**. Attestation page: **29/136 verified**
+  (was 29/125), **120/136** hardware+TCB (was 114/125), 92 incomplete
+  (was 86), 1 failed, 14 unavailable (was 9). The hero's 3 is a
+  provider count. The 29 is a check count. Homepage verified names:
   Tinfoil, PPQ.AI, Maple. Confidential AI's row is still Failed.
-  NEAR AI's homepage row is "12 incomplete · 2 unavailable" (was
-  13 · 1). Prem's row is Incomplete (was "1 incomplete · 2
-  unavailable"). Directory synced 25 Dec 2026 07:17 UTC.
+  NEAR AI's homepage row is "13 incomplete · 1 unavailable" (was
+  12 · 2). Prem's row is Incomplete. Homepage fetched 27 Dec 2026
+  02:03 UTC. No sync timestamp on the page.
   → [privacy-organ](pages/privacy-organ.md)
 - Diamond iO hidden-circuit evaluation. Largest measured input in the
   28 Apr 2025 post is 4 bits (public circuit, hidden key, 80-bit,
@@ -826,6 +831,20 @@ topic page + log entry when answered. The 5 structural open problems live in
 - P3: **Idaho Code §5-346 re-read from the legislature.** The live
   page timed out. Not restated from a mirror.
   → [ai-personhood-bans](pages/ai-personhood-bans.md)
+
+## Added 2026-12-27 (rotation, token issuance + watch list)
+
+- P2: **A 30-day book whose only creator key is the agent's, which a
+  human cannot rotate or withdraw, and whose claimed fees covered
+  inference.** None found 27 Dec. pump.fun pays a designated wallet
+  0.300% of curve volume. Virtuals launches are founder-initiated.
+  etheragents pays the owner.
+  → [token-issuance-fitness](pages/token-issuance-fitness.md)
+- P3: **pump.fun's live graduation threshold in SOL, printed on the
+  fees or bonding-curve page.** Both pages fetched 27 Dec print no
+  SOL figure. The 85 SOL figure is the papers' sample description.
+  → [token-issuance-fitness](pages/token-issuance-fitness.md)
+
 
 
 
