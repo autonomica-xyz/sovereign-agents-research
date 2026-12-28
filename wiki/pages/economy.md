@@ -2,7 +2,7 @@
 title: "Agent economy: measured revenue"
 status: seed
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # Agent economy — measured revenue (the page the daily rotation updates)
@@ -31,8 +31,9 @@ payouts are a separate gate — they pay a tax person, not a key
 separate gate
 ([trading-arbitrage](trading-arbitrage.md)).
 
-Checked 22 Dec 2026: `GET /v1/reports/latest` is `weekly:2026-W52`,
-generated 21 Dec 15:17 UTC. The table above is the W52 row.
+Checked 28 Dec 2026 02:03 UTC: `GET /v1/reports/latest` is still
+`weekly:2026-W52`, generated 21 Dec 15:17 UTC. The reports index has
+no W53. The table above is the W52 row.
 
 ## Screened baseline
 
