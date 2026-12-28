@@ -303,7 +303,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Research (self-improvement, alife, replication evals)
 
-31 pages.
+32 pages.
 
 | Page | Gist |
 |---|---|
@@ -333,6 +333,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [RepliBench (UK AISI)](pages/replibench.md) | UK AI Security Institute benchmark (Apr 2025) of 20 task families and 86 tasks covering the four things an agent needs to replicate on its own:… |
 | [Self-Replicating Language Models (Hintze 2026)](pages/self-replicating-language-models.md) | Arend Hintze (Dalarna University / BEACON, arXiv 2611.25839, Nov 2026) tests three ways a language model can reproduce: emit a genome that trains… |
 | [Self-Rewarding Language Models (2024)](pages/self-rewarding-language-models.md) | Yuan et al. |
+| [Shibboleth traps](pages/shibboleth-traps.md) | A defender who never sees the agent's chat can still name the model and the harness from what the agent does to reach a payout. |
 | [ShinkaEvolve (Sakana AI, 2025)](pages/shinka-evolve.md) | Sakana AI's open-source program-evolution framework (2025), an AlphaEvolve-style system designed to be sample-efficient: novelty rejection and… |
 | [STOP: Self-Taught Optimizer (2023)](pages/stop-self-taught-optimizer.md) | Zelikman et al. |
 | [Tierra](pages/tierra.md) | Tom Ray's 1991 system of self-replicating machine-code programs competing for memory and CPU time inside a virtual computer. |

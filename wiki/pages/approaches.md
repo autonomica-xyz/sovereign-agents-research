@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Approaches map
@@ -46,6 +46,7 @@ live in their own pages (linked as they are written).
 | Statutory kill switch | `theory` as a duty on a self-host; proposed, not enacted, as a lab duty (H.R. 9917 still Introduced; California SB 11, SB 13, SB 21, SB 27, and AB 1 introduced 7 Dec 2026, first action day 7 Jan 2027); `production` as agency orders that create no company duty | [statutory-kill-switch](statutory-kill-switch.md) · [california-december-2026-bills](california-december-2026-bills.md) — N-16-26 names no bill; no text read duties a non-commercial self-host |
 | Stable .onion address | `production` as the name (18–24 h intro lifetime is the spec default, the C-Tor compile, and unset in the 15 Dec 22:00 UTC consensus); `research` as the location leak (9/9 on a pinned path; 2.24 h median only if visibility is free); the 10-minute rebuild is proposed, not in C-Tor main | [onion-service-stability](onion-service-stability.md) |
 | Live migration (counter-mobility) | `production` as a provider drain (Sandbox0 median 3.52 s; Google moves N2D/C3D AMD SEV during maintenance, and stops TDX, SEV-SNP, and GPU guests); `research` as a serving-engine move and as SEV↔CSV; `theory` as an agent leaving the provider | [live-migration](live-migration.md) |
+| Shibboleth traps (name the model and harness from the target's telemetry) | `research` as a closed-set lab (15 models, 90–92% top-1; four harnesses, 92%); `theory` as a field net and as an evasion the agent can rely on | [shibboleth-traps](shibboleth-traps.md) — a lie drops the declaration from 95% to 8%; enrolled writing still names the model at 77%; the code repository is empty |
 
 ## C. Self-determination (unsteerable behavior)
 
