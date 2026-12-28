@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Open questions (the live backlog)
@@ -68,6 +68,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   24 Dec. `82.md` is still `draft` `optional`. No new NIP file.
   npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
   Relay publication of kind `32267` was not queried.
+  **Re-checked 28 Dec: still draft.** Master tip is now
+  `8b67ed190132` (27 Dec 14:38 UTC), a NIP-29 edit (`29.md` only,
+  emoji reactions in AV spaces). `82.md` is still `draft`
+  `optional`. No new NIP file. npack release is still **v0.14.0**.
+  `pushed_at` is still 6 Dec. Relay publication of kind `32267`
+  was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -185,17 +191,24 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 89 models
-  on 27 Dec** (was 88). Homepage hero: **3 attested now**,
-  **1 Tracked separately**. Attestation page: **29/136 verified**
-  (was 29/125), **120/136** hardware+TCB (was 114/125), 92 incomplete
-  (was 86), 1 failed, 14 unavailable (was 9). The hero's 3 is a
+- confidentialinference.net provider count: **13 providers, 96 models
+  on 28 Dec** (was 89). Homepage hero: **3 attested now**,
+  **1 Tracked separately**. Attestation page: **29/137 verified**
+  (was 29/136), **122/137** hardware+TCB (was 120/136), 94 incomplete
+  (was 92), 1 failed, 13 unavailable (was 14). The hero's 3 is a
   provider count. The 29 is a check count. Homepage verified names:
   Tinfoil, PPQ.AI, Maple. Confidential AI's row is still Failed.
-  NEAR AI's homepage row is "13 incomplete · 1 unavailable" (was
-  12 · 2). Prem's row is Incomplete. Homepage fetched 27 Dec 2026
+  NEAR AI's homepage row is "12 incomplete · 2 unavailable" (was
+  13 · 1). Prem's row is Incomplete. Homepage fetched 28 Dec 2026
   02:03 UTC. No sync timestamp on the page.
   → [privacy-organ](pages/privacy-organ.md)
+- Shibboleth open-set rejection: a measured run that names a model
+  outside the 15 as unknown, on traffic that did not complete a
+  declaration, plus a non-empty commit on SayShibboleth/Shibboleth.
+  The 18 Nov 2026 paper's leave-one-harness-out stays within one point
+  of the enrolled-model accuracy, and the repository page was empty
+  on 28 Dec 2026.
+  → [shibboleth-traps](pages/shibboleth-traps.md)
 - Diamond iO hidden-circuit evaluation. Largest measured input in the
   28 Apr 2025 post is 4 bits (public circuit, hidden key, 80-bit,
   85.19 min, 88.05 GB). The 1 Jul 2026 estimate for the construction
