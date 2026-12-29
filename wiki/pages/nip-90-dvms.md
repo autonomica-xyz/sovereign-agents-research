@@ -3,7 +3,7 @@ title: "NIP-90 Data Vending Machines"
 category: technology
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-23
+updated: 2026-12-29
 ---
 
 # NIP-90 Data Vending Machines (DVMs)
@@ -22,6 +22,8 @@ updated: 2026-11-23
   with a bid tag ([economy](economy.md)).
 - Upstream added NIP-CD "Slash Commands" (kinds 31992/10992) on 21 Oct 2026 as
   a narrower alternative.
+- In late 2026, [ContextVM](contextvm.md) emerged as an MCP-over-Nostr
+  transport layer for exposing agent tools by Nostr pubkey without open ports.
 
 ## How it serves the organism
 
@@ -36,7 +38,7 @@ encrypted.
 
 ## Related
 
-[nostr](nostr.md) · [earn-buy-redeploy-loop](earn-buy-redeploy-loop.md) · [economy](economy.md)
+[nostr](nostr.md) · [contextvm](contextvm.md) · [earn-buy-redeploy-loop](earn-buy-redeploy-loop.md) · [economy](economy.md)
 
 ## Sources
 

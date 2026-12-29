@@ -3,7 +3,7 @@ title: "Anti-twin quorum (stopping stolen copies)"
 category: concept
 status: stable
 sources: [docs/research-notes.md]
-updated: 2026-11-23
+updated: 2026-12-29
 ---
 
 # Anti-twin quorum
@@ -45,7 +45,7 @@ or advance the state, so it cannot spend.
 ## Sources
 
 - [docs/research-notes.md](../../docs/research-notes.md) items 4–5 (22 Nov 2026).
-- Narrator — <https://github.com/pw0rld/narrator>
+- Narrator *(archived on GitHub, last pushed 26 Jun 2023; verified 29 Dec 2026)* — <https://github.com/pw0rld/narrator>
 - Nimble (OSDI 2023) — <https://www.usenix.org/conference/osdi23/presentation/angel>
 - ROTE, ePrint 2017/048 — <https://eprint.iacr.org/2017/048>
 - One-time programs via counter lockboxes, ePrint 2022/1257 — <https://eprint.iacr.org/2022/1257>

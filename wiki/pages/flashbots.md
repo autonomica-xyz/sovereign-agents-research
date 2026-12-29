@@ -3,7 +3,7 @@ title: "Flashbots"
 category: actor
 status: stable
 sources: []
-updated: 2026-11-23
+updated: 2026-12-29
 ---
 
 # Flashbots
@@ -19,6 +19,11 @@ updated: 2026-11-23
 - `flashbots-images` builds reproducible VM images for TDX, so others can
   check what an enclave is running ([signed-code-distribution](signed-code-distribution.md)).
 - Its researchers are close to dstack ([andrew-miller](andrew-miller.md)).
+
+- **Reproducible TEE images (Dec 2026):** `flashbots/flashbots-images`
+  (mkosi + Nix hardened Linux images for confidential computing and MEV)
+  shipped `flashbox-l1-v0.0.8` on 17 Dec 2026 alongside
+  `flashbots/flashtestations` for on-chain attestation tooling.
 
 ## How it serves the organism
 
@@ -37,5 +42,7 @@ side projects and can stop.
 ## Sources
 
 - Flashbots — <https://www.flashbots.net/>
-- flashbots-images — <https://github.com/flashbots/flashbots-images>
+- flashbots-images (`flashbox-l1-v0.0.8`, Dec 2026) — <https://github.com/flashbots/flashbots-images>
 - Nous Research, "Setting Your Pet Rock Free" (Oct 2024) — <https://nousresearch.com/setting-your-pet-rock-free>
+
+- Flashtestations — <https://github.com/flashbots/flashtestations>

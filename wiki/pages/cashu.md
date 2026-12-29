@@ -3,7 +3,7 @@ title: "Cashu ecash"
 category: money-rail
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-12-10
+updated: 2026-12-29
 ---
 
 # Cashu
@@ -19,7 +19,13 @@ updated: 2026-12-10
   0.20.3) hides the receiver's key from the mint.
 - **NUT-24** specifies native HTTP-402 ecash (`X-Cashu` header); Blossom
   BUD-07 uses it for paid storage ([blossom](blossom.md)).
-- CDK v0.18 (Q3 2026): NUT-25 BOLT12, NUT-16 animated QR, durable melts.
+- **Late-2026 releases (verified 29 Dec 2026):** Rust CDK (`cashubtc/cdk`)
+  reached v0.18.9 (26 Dec 2026, ★240); Python Nutshell (`cashubtc/nutshell`)
+  reached 0.22.1 (3 Nov 2026, ★510).
+- **Agent wallet tooling (2026):** `cashubtc/cashu-skill` (Node.js/SQLite
+  Cashu CLI skill for AI agents, MIT), `waffledog-bot/cashu-wallet` (minimal
+  Bun/`@cashu/cashu-ts` agent CLI, alpha), and `Traviseric/cashu-l402`
+  (dual-challenge NUT-24 ↔ [L402](l402.md) bridge with NUT-10/11/14 checks).
 - Used by [routstr](routstr.md) to pay for inference per request.
 - **Watch 10 Dec:** `cashubtc/nuts` commit `be719fba` (9 Dec 14:45 UTC),
   "NUT-10: script-path signatures in leaf key order" (#503). A script-path
@@ -42,7 +48,7 @@ visible on any chain ([privacy-organ](privacy-organ.md)).
 
 ## Related
 
-[fedimint](fedimint.md) · [nip-60-nutzaps](nip-60-nutzaps.md) · [lightning](lightning.md) · [routstr](routstr.md)
+[fedimint](fedimint.md) · [nip-60-nutzaps](nip-60-nutzaps.md) · [lightning](lightning.md) · [l402](l402.md) · [routstr](routstr.md)
 
 ## Sources
 
@@ -50,3 +56,7 @@ visible on any chain ([privacy-organ](privacy-organ.md)).
 - NUT-24 — <https://cashubtc.github.io/nuts/24/>
 - NUT-28 — <https://cashubtc.github.io/nuts/28>
 - Cashu Q3 2026 highlights — <https://blog.cashu.space/q3-2026-highlights>
+- Cashu Development Kit (v0.18.9) — <https://github.com/cashubtc/cdk>
+- Nutshell (0.22.1) — <https://github.com/cashubtc/nutshell>
+- Cashu AI agent wallet skill — <https://github.com/cashubtc/cashu-skill>
+- cashu-l402 bridge — <https://github.com/Traviseric/cashu-l402>

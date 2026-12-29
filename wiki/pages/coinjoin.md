@@ -3,7 +3,7 @@ title: "CoinJoin and Bitcoin mixing"
 category: technology
 status: stable
 sources: []
-updated: 2026-11-24
+updated: 2026-12-29
 ---
 
 # CoinJoin
@@ -17,7 +17,9 @@ updated: 2026-11-24
 ## Details
 
 - Community-run Wasabi/WabiSabi coordinators and JoinMarket (maker/taker,
-  no central coordinator) still operate.
+  no central coordinator) still operate; note that the upstream repository
+  `JoinMarket-Org/joinmarket-clientserver` is **archived** on GitHub (last
+  pushed 4 Nov 2026; verified 29 Dec 2026).
 - PayJoin (BIP 77/78) mixes inside ordinary payments.
 
 ## How it serves the organism

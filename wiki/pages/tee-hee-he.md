@@ -3,7 +3,7 @@ title: "TEE_HEE_HE (Nous Research × Flashbots/Teleport)"
 category: organism
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-24
+updated: 2026-12-29
 ---
 
 # TEE_HEE_HE
@@ -49,6 +49,6 @@ recovery path.
 
 - Nous Research, "Setting Your Pet Rock Free" (Oct 2024) — <https://nousresearch.com/setting-your-pet-rock-free>
 - Technical analysis (superoo7) — <https://www.superoo7.com/posts/tee-hee/>
-- GitHub API, tee-he-he/err_err_ttyl (blocked, reason tos) — <https://api.github.com/repos/tee-he-he/err_err_ttyl>
+- GitHub API, tee-he-he/err_err_ttyl (blocked, reason tos; re-verified HTTP 403 on 29 Dec 2026) — <https://api.github.com/repos/tee-he-he/err_err_ttyl>
 - Wayback snapshot (25 Dec 2024) — <https://web.archive.org/web/20241225023215/https://github.com/tee-he-he/err_err_ttyl>
 - nousflash — <https://github.com/DamascusGit/nousflash>

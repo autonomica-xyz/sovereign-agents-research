@@ -3,7 +3,7 @@ title: "Nostr Wallet Connect (NIP-47)"
 category: money-rail
 status: stable
 sources: [docs/research-notes.md]
-updated: 2026-11-24
+updated: 2026-12-29
 ---
 
 # Nostr Wallet Connect (NIP-47)
@@ -15,7 +15,9 @@ updated: 2026-11-24
 ## Details
 
 - Connection strings carry a scoped secret; wallets enforce budgets.
-- Alby's MCP server exposes NWC to agents.
+- Alby's MCP server (`getAlby/mcp`, TypeScript, Apache-2.0, v1.1.2, Oct 2026)
+  exposes NWC, LNURL, and [L402](l402.md) to LLM agents; self-hosted **Alby
+  Hub** (`getAlby/hub`, Go, Apache-2.0, ★290) reached v1.24.11 (23 Dec 2026).
 - "LimitProbe" (Bitshala BOSS Battle, Oct 2026) stress-tested NWC spending
   limits under concurrent payments; this is one community test, not an audit.
 - Mesh-LLM documents an NWC wallet plugin ([mesh-llm](mesh-llm.md)).
@@ -44,7 +46,7 @@ bearer credential.
 
 ## Related
 
-[lightning](lightning.md) · [nostr](nostr.md) · [prompt-injection-drain](prompt-injection-drain.md)
+[lightning](lightning.md) · [nostr](nostr.md) · [contextvm](contextvm.md) · [l402](l402.md) · [prompt-injection-drain](prompt-injection-drain.md)
 
 ## Sources
 
@@ -53,3 +55,6 @@ bearer credential.
 - LimitProbe announcement (X, 4 Oct 2026) — <https://x.com/ayyoweb3/status/2106678538405339482>
 - NWC LimitProbe — <https://github.com/london160771/NWC-LimitProbe>
 - @PPQdotAI, NWC auto-topups (2 Mar 2026) — <https://x.com/PPQdotAI/status/2028493319202840777>
+
+- Alby MCP Server (v1.1.2) — <https://github.com/getAlby/mcp>
+- Alby Hub (v1.24.11) — <https://github.com/getAlby/hub>
