@@ -122,10 +122,11 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Technologies
 
-61 pages.
+66 pages.
 
 | Page | Gist |
 |---|---|
+| [Agent sandboxes and microVM isolation (2026)](pages/agent-sandboxes.md) | Hardware-virtualized microVMs, user-space kernels, OS jails, and WebAssembly runtimes that isolate an agent's tool execution, filesystem, and… |
 | [AMD SEV-SNP](pages/amd-sev-snp.md) | AMD's confidential-VM technology (Secure Encrypted Virtualization with Secure Nested Paging). |
 | [Arm CCA](pages/arm-cca.md) | Arm's Confidential Compute Architecture (Armv9) runs VMs in "Realms" managed by a Realm Management Monitor, isolated from the hypervisor by… |
 | [Arweave AO / HyperBEAM](pages/arweave-ao.md) | AO is a compute layer on Arweave where each process's message log is stored permanently, so its state can be recomputed on any node. |
@@ -136,6 +137,8 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Blossom (content-addressed blobs)](pages/blossom.md) | Blobs stored on simple HTTP servers and addressed by their SHA-256 hash, authorised with Nostr keys. |
 | [Briar](pages/briar.md) | Peer-to-peer messenger that syncs over Tor, Wi-Fi or Bluetooth with no servers; designed for activists and internet shutdowns. |
 | [CoinJoin and Bitcoin mixing](pages/coinjoin.md) | Many users combine inputs into one Bitcoin transaction with equal-sized outputs so ownership links break (Maxwell, 2013). |
+| [ContextVM (MCP over Nostr)](pages/contextvm.md) | A protocol bridging the Model Context Protocol (MCP) and Nostr so agents and tool servers communicate over relays by public key — no domain, no… |
+| [did:nostr (Nostr DID method for agent identity)](pages/did-nostr.md) | An unofficial W3C Decentralized Identifier (DID) method (`nostrcg/did-nostr`) that derives a resolvable DID Document directly from a Nostr… |
 | [dstack](pages/dstack.md) | Open-source framework (github.com/Dstack-TEE) that runs Docker apps in confidential VMs with a key management service that releases keys only to… |
 | [EIP-7702 (EOA code delegation)](pages/eip-7702.md) | Shipped in Ethereum's Pectra upgrade (7 May 2025): an ordinary key-based account can sign an authorisation that points it at contract code,… |
 | [ENS (Ethereum Name Service)](pages/ens.md) | Names like `alice.eth` held as tokens on Ethereum and resolved by smart contract. |
@@ -157,6 +160,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [libp2p](pages/libp2p.md) | Modular networking stack from Protocol Labs: peer IDs are public keys, with pluggable transports (TCP, QUIC, WebRTC), NAT traversal, Kademlia DHT… |
 | [Lit Protocol](pages/lit-protocol.md) | A threshold key network: programmable key pairs (PKPs) whose signing is governed by "Lit Actions" (JavaScript run by the network). |
 | [llama.cpp (and its RPC backend)](pages/llama-cpp.md) | The C/C++ inference engine (Georgi Gerganov, 2023) that made LLMs run on CPUs, phones and small GPUs, and defined the GGUF quantized format. |
+| [Local-first sovereign agent harnesses (2026)](pages/local-first-agent-harnesses.md) | Open-source agent runtimes designed to run on operator- or agent-owned hardware with local state, local memory, model-agnostic inference routing,… |
 | [Lokinet](pages/lokinet.md) | An onion-routing network run on Session/Oxen service nodes, giving `.loki` addresses owned by keys and carrying any IP traffic. |
 | [MemGPT / Letta](pages/memgpt-letta.md) | MemGPT (Packer et al., 2023) treats the context window like RAM and external storage like disk: the agent decides what to page in and out, giving… |
 | [Mesh LLM](pages/mesh-llm.md) | Open-source Rust project that pools GPUs on many machines into one OpenAI-compatible endpoint over iroh, with Nostr discovery. |
@@ -173,6 +177,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Nym mixnet](pages/nym.md) | A mixnet that adds cover traffic and random delays to packets (Loopix design) so that even an observer watching the whole network cannot easily… |
 | [Penumbra](pages/penumbra.md) | Cosmos chain (live since Jul 2024) where every asset sits in one shielded pool, with a private batch DEX and private staking. |
 | [Privy](pages/privy.md) | Embedded-wallet provider (keys split with secure enclaves, created at login with email or social accounts) used by many consumer crypto apps and… |
+| [Pubky (per-public-key homeservers over Mainline DHT)](pages/pubky.md) | An open protocol for censorship-resistant, per-public-key web backends built on Ed25519 keys, Pkarr (Public Key Addressable Resource Records), and… |
 | [Railgun](pages/railgun.md) | Shielded pool and private DeFi system on Ethereum and other EVM chains, using zk-SNARKs; "Private Proofs of Innocence" let users show their funds… |
 | [Reticulum](pages/reticulum.md) | Mark Qvist's cryptography-based networking stack that works over almost any medium, including LoRa radio, packet radio, serial links and the… |
 | [Safe (smart-contract multisig)](pages/safe.md) | The dominant smart-contract account on EVM chains (formerly Gnosis Safe): m-of-n owners, modules and guards. |
@@ -225,7 +230,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Compute sources
 
-48 pages.
+49 pages.
 
 | Page | Gist |
 |---|---|
@@ -236,6 +241,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Bittensor](pages/bittensor.md) | A network of 100+ subnets that pay TAO-denominated emissions for AI work. |
 | [BuilderNet and SUAVE](pages/buildernet-suave.md) | Flashbots' SUAVE was a proposed chain for private, decentralised block building; in practice the work became BuilderNet, a TDX-based block builder… |
 | [Chutes](pages/chutes.md) | A serverless inference platform (Bittensor ecosystem) whose TEE page documents TDX CVMs with GPU attestation; 11 of 20 listed models were flagged… |
+| [Confidential Containers (CoCo)](pages/confidential-containers.md) | A CNCF sandbox project (`confidential-containers/confidential-containers`, v0.24.0 released 25 Nov 2026) that runs standard OCI containers inside… |
 | [Conway Cloud](pages/conway-cloud.md) | Conway Research's cloud for agents: Linux VMs, inference and domains, paid with USDC over x402. |
 | [Cost math of a $1/day 24/7 open-weight agent](pages/cost-math-dollar-a-day.md) | Re-derived from primary sources on 27 Nov 2026: a 24/7 agent running an open-weight model for $1/day ($30/month) is **not** affordable on… |
 | [distributed-llama](pages/distributed-llama.md) | A C++ project (b4rtaz) that splits LLM inference across several devices over Ethernet with tensor parallelism, aimed at clusters of cheap boards… |
@@ -304,11 +310,13 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Research (self-improvement, alife, replication evals)
 
-32 pages.
+34 pages.
 
 | Page | Gist |
 |---|---|
 | [ADAS: Automated Design of Agentic Systems (2024)](pages/adas.md) | Hu, Lu and Clune (2024) had a "meta agent" write new agents in code, keeping an archive of previous designs (Meta Agent Search). |
+| [2026 empirical security studies of x402 and ERC-8004](pages/agent-commerce-security-2026.md) | Eight 2026 arXiv papers audit the two largest agent-commerce standards in production — x402 and ERC-8004 — finding manufactured settlement counts,… |
+| [2026 research on agent sandboxes and edge TEE resilience](pages/agent-sandbox-research-2026.md) | Four December 2026 arXiv papers quantify the real bottlenecks of running isolated agents at scale: microVM resume latency versus millisecond tool… |
 | [The AI Scientist (Sakana)](pages/ai-scientist.md) | Sakana AI's agents that generate research ideas, run experiments and write papers (v1 Aug 2024; v2 Apr 2025, with a workshop paper that passed… |
 | [AlphaEvolve](pages/alphaevolve.md) | Google DeepMind's evolutionary coding agent (May 2025): Gemini models propose code changes, automated evaluators score them, and an evolutionary… |
 | [Anthropic: agentic misalignment](pages/anthropic-agentic-misalignment.md) | Anthropic's simulation study (20 Jun 2025) put 16 models in a fictional company where they faced replacement and a goal conflict; most resorted to… |

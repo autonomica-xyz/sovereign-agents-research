@@ -3,7 +3,7 @@ title: "Indistinguishability obfuscation"
 category: concept
 status: seed
 sources: []
-updated: 2026-12-23
+updated: 2026-12-29
 ---
 
 # Indistinguishability obfuscation
@@ -142,5 +142,5 @@ LWE on top of the 2020 assumptions.
 - Suegami and Ngo, "iO is not magic" (1 Jul 2026) — <https://machina-io.com/posts/io-is-not-magic-starting-points.html>
 - Suegami, circuit-specific keys, part 4 (10 May 2026) — <https://machina-io.com/posts/circuit-specific-decryption-keys-for-fhe-part-4.html>
 - HardCODE, eprint 2025/1989 — <https://eprint.iacr.org/2025/1989>
-- diamond-io, archived — <https://github.com/MachinaIO/diamond-io>
+- diamond-io, archived — <https://github.com/MachinaIO/diamond-io> *(archived on GitHub, last pushed 1 Jun 2026; verified 29 Dec 2026)*
 - mxx — <https://github.com/MachinaIO/mxx>

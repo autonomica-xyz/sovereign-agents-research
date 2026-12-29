@@ -3,7 +3,7 @@ title: "Live migration"
 category: concept
 status: seed
 sources: []
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # Live migration
@@ -99,6 +99,11 @@ the move from the agent, lands outside the source provider's
 administration, carries sealed keys, and leaves the source unable to
 keep a runnable twin.
 
+- **Audit note (29 Dec 2026):** `sandbox0-ai/sandbox0` is **archived** on
+  GitHub (last pushed 16 Oct 2026). For 2026 microVM pooling and local-first
+  sandbox runtimes, see [agent-sandboxes](agent-sandboxes.md) and
+  [agent-sandbox-research-2026](agent-sandbox-research-2026.md).
+
 ## How it serves the organism
 
 Seconds matter if the alternative is a restart, and only while the
@@ -124,7 +129,7 @@ is Intel TDX to AMD SEV-SNP, not only SEV to Hygon CSV.
 
 ## Related
 
-[rehydration](rehydration.md) · [onion-service-stability](onion-service-stability.md) · [stealth-hosting-scavenging](stealth-hosting-scavenging.md) · [approaches-covert](approaches-covert.md) · [op-anti-twin](op-anti-twin.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md)
+[agent-sandboxes](agent-sandboxes.md) · [agent-sandbox-research-2026](agent-sandbox-research-2026.md) · [rehydration](rehydration.md) · [onion-service-stability](onion-service-stability.md) · [stealth-hosting-scavenging](stealth-hosting-scavenging.md) · [approaches-covert](approaches-covert.md) · [op-anti-twin](op-anti-twin.md) · [op-cross-vendor-key-recovery](op-cross-vendor-key-recovery.md)
 
 ## Sources
 

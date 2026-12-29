@@ -3,7 +3,7 @@ title: "Spore.fun"
 category: organism
 status: stable
 sources: [docs/state-of-the-art.md]
-updated: 2026-11-24
+updated: 2026-12-29
 ---
 
 # Spore.fun
@@ -98,6 +98,6 @@ See [memory-poisoning](memory-poisoning.md).
 - Spore in the Wild, arXiv 2506.04236 — <https://arxiv.org/abs/2506.04236>
 - spore.fun — <https://www.spore.fun/>
 - Live API (read 23 Nov 2026) — <https://www.spore.fun/api/trpc/status,listAgent?batch=1&input=%7B%7D>
-- Spore.fun docs (Phala) — <https://github.com/Phala-Network/spore-fun-docs>
+- Spore.fun docs (Phala) *(archived on GitHub, last pushed 9 Jan 2025; verified 29 Dec 2026)* — <https://github.com/Phala-Network/spore-fun-docs>
 - Shaw's swarm post (Nov 2024) — <https://x.com/shawmakesmagic/status/1857686922703024606>
 - Monitor script — <https://github.com/cutecutecuteqt/sporedotfun-monitor>
