@@ -2,7 +2,7 @@
 title: "Cryptographic alternatives to trusted hardware"
 status: seed
 sources: []
-updated: 2026-12-23
+updated: 2026-12-29
 ---
 
 # Cryptographic alternatives to trusted hardware
@@ -82,5 +82,13 @@ Rotated-axis note (23 Dec): the indistinguishability-obfuscation cell
 is filled on
 [indistinguishability-obfuscation](indistinguishability-obfuscation.md).
 The measured run hides a key in a public circuit. The hidden-circuit
-estimate is at least 10^36 hours on one GPU. Next thin crypto row is
-MPC as a substrate (still a pointer at this page, no atomic page).
+estimate is at least 10^36 hours on one GPU.
+Rotated-axis note (29 Dec): the MPC-as-substrate cell is filled on
+[mpc-substrate](mpc-substrate.md). The 22 Nov SMASH bullet in the
+raw list is right that the framework is malicious and n-party, and
+early if read as a published LLM forward pass: section 7.1 of the
+USENIX paper says the primary runs are BERT-scale and the Qwen3-0.6B
+study is operator shapes, not a full deployment. The protocol offers
+abort security.
+Next thin crypto row is local-only inference, still a one-line
+`production` cell with no page.

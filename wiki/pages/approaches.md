@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Approaches map
@@ -21,7 +21,7 @@ live in their own pages (linked as they are written).
 |---|---|---|
 | TEEs / confidential computing | production | [privacy-organ](privacy-organ.md) |
 | Fully homomorphic encryption (FHE) | research (8B near-prototype) | [crypto](approaches-crypto.md) (2026 wave: 8B decode 7.8 s/token, cost curve, DPRIVE accelerators) |
-| MPC as substrate (mind secret-shared across nodes) | research | [crypto](approaches-crypto.md) |
+| MPC as substrate (mind secret-shared across nodes) | `research` as a BERT-scale malicious n-party run (abort); `research` as a dealer-backed 7B pass (128 tokens, online LAN 640.53 s); `research` as an abstract next-token figure (31.59 s, at most 3.01 GiB/party); `theory` as an agent mind | [mpc-substrate](mpc-substrate.md) — one aborting node stops the protocol; the 7B pass still has a dealer |
 | Functional encryption / one-time programs | `prototype` and dormant for inner-product libraries (authors forbid production); `research` for noisy quadratic (QUILT, 15–28 min); `theory` as a mind or a one-time policy without hardware the agent holds | [functional-encryption](functional-encryption.md) |
 | Indistinguishability obfuscation (iO) | `theory` as an existence proof (2020, no cost); `prototype` as a public circuit with a hidden key (4-bit input, 85.19 min, 88.05 GB, 80-bit); `research` as a hidden-circuit estimate (at least 10^36 hours on one GPU); `theory` as an agent organ | [indistinguishability-obfuscation](indistinguishability-obfuscation.md) — the author who keeps the key opens the program; HardCODE puts that key in a hardware module |
 | Witness encryption | `research` as a preprint (Praxis, 7.88 GiB, no library, setup trapdoor); `research` and unstored as PIPEs (≈338 TB, heuristic); `theory` as an agent organ | [witness-encryption](witness-encryption.md) |
