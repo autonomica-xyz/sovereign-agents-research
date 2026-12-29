@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Open questions (the live backlog)
@@ -74,6 +74,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   `optional`. No new NIP file. npack release is still **v0.14.0**.
   `pushed_at` is still 6 Dec. Relay publication of kind `32267`
   was not queried.
+  **Re-checked 29 Dec: still draft.** Master tip is still
+  `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
+  28 Dec. `82.md` is still `draft` `optional`. No new NIP file.
+  npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
+  Relay publication of kind `32267` was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -191,16 +196,16 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 96 models
-  on 28 Dec** (was 89). Homepage hero: **3 attested now**,
-  **1 Tracked separately**. Attestation page: **29/137 verified**
-  (was 29/136), **122/137** hardware+TCB (was 120/136), 94 incomplete
-  (was 92), 1 failed, 13 unavailable (was 14). The hero's 3 is a
+- confidentialinference.net provider count: **13 providers, 98 models
+  on 29 Dec** (was 96). Homepage hero: **3 attested now**,
+  **1 Tracked separately**. Attestation page: **29/128 verified**
+  (was 29/137), **114/128** hardware+TCB (was 122/137), 87 incomplete
+  (was 94), 2 failed (was 1), 10 unavailable (was 13). The hero's 3 is a
   provider count. The 29 is a check count. Homepage verified names:
   Tinfoil, PPQ.AI, Maple. Confidential AI's row is still Failed.
-  NEAR AI's homepage row is "12 incomplete · 2 unavailable" (was
-  13 · 1). Prem's row is Incomplete. Homepage fetched 28 Dec 2026
-  02:03 UTC. No sync timestamp on the page.
+  NEAR AI's homepage row is still "12 incomplete · 2 unavailable".
+  Prem's row is still Incomplete. Homepage sync line: Dec 28, 2026,
+  07:17 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Shibboleth open-set rejection: a measured run that names a model
   outside the 15 as unknown, on traffic that did not complete a
@@ -217,6 +222,14 @@ topic page + log entry when answered. The 5 structural open problems live in
   101 input bits, in minutes, on rentable hardware, with no retained
   obfuscator secret.
   → [indistinguishability-obfuscation](pages/indistinguishability-obfuscation.md)
+- Dishonest-majority MPC mind. A dealer-free malicious decode of a
+  multi-billion-parameter model, weights and KV cache remaining shares,
+  with a published WAN latency and a continuation after one abort.
+  The 29 Dec page has BERT-scale malicious end-to-end runs, a
+  dealer-backed Llama2-7B pass (128 tokens, online LAN 640.53 s), and
+  an abstract next-token figure (31.59 s, at most 3.01 GiB per party)
+  that does not state the adversary.
+  → [mpc-substrate](pages/mpc-substrate.md)
 - Do SB 11, SB 13, SB 21, SB 27, or AB 1 leave Introduced after 7 Jan
   2027, and does a later print fill SB 13's blank penalty or SB 27's
   unspecified compute-cap percentage? A hearing, or a filled blank that
