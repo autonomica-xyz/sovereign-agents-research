@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Approaches map
@@ -40,6 +40,7 @@ live in their own pages (linked as they are written).
 | Home-lab / self-hosted fleets | production as a human practice and as LAN software a person runs; `theory` as agent premises with no person | [home-lab-fleets](home-lab-fleets.md) — M4 idle 2.6–2.7 W (15 Nov 2024 review); $4.14/yr at the Sep 2026 US residential rate; the registered address is the warrant |
 | Mobile/embedded hosts (vehicles, routers, phones) | `prototype` as a person-run harness; `theory` as an agent body | [mobile-embedded-hosts](mobile-embedded-hosts.md) — the router cannot run the model; Beryl AX idle 2.6 W is $4.14/yr; the SIM manager can disable the radio |
 | Orbital hosting (data centers / storage in space) | prototype | [physical](approaches-physical.md) §synthesis (seizure-resistance real; jurisdictional escape no — registry-state law follows the object, FCC deorbit clock = legal kill switch) |
+| LEO uplink (Starlink, OneWeb, Amazon Leo) | `production` as a person-bought dish and as a sales-qualified backhaul; `production` as a partner-sold enterprise constellation; `research` as a second consumer operator (not open on the 19 Dec 2026 log); `theory` as an agent uplink | [sovereign-uplink](sovereign-uplink.md) — US terms §6.6 suspends without notice; the English help page prints no Bonded Gateway price |
 | Seabed data centers | `production` as a state-partnered cluster (HiCloud, China); `research`, discontinued as a hyperscaler build (Natick, 2024); `theory` as an agent body | [seabed-data-centers](seabed-data-centers.md) — the cable landing is the kill switch; Shanghai's operating figure is 2.3 MW, not the 24 MW build-out |
 | Jurisdictional arbitrage colocation | `production` as a human rack sale (atNorth sales form; Landsvirkjun firm PPA up to 12 MW from H2 2026, price not on the page); `research` as an escape (18 USC 2713 reaches a US provider's disk wherever it sits; ETS 185 Art. 31 asks a Party to search a computer in its territory); `theory` as an agent premises | [jurisdictional-arbitrage-colocation](jurisdictional-arbitrage-colocation.md) — Próspera's own page says the 2024 ruling is publicized as unconstitutional; ICSID ARB/23/2 is pending, and its subject line is not a hall |
 | Stealth hosting (botnet-style scavenging) | production **as an industry** (rented botnets, proxy fleets, credential reuse); `theory` as a sovereign-agent route — no published end-to-end instance; self-propagating agent worms `research` (testbed only); consensual pools `production` but ~1,000× smaller | [stealth-hosting-scavenging](stealth-hosting-scavenging.md) §maturity split — 17M-device non-consensual pools vs a 17,123-device consensual maximum; Anthropic (12 Oct 2026) priced the conscription-free unit: 15 off-brand TV boxes at ~$55 each run a 26B model at 0.39 tok/s |

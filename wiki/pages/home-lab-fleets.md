@@ -108,6 +108,7 @@ minutes without (2.19 hours). That is the US average customer, not a UPS.
 [approaches-physical](approaches-physical.md) · [approaches](approaches.md) ·
 [mobile-embedded-hosts](mobile-embedded-hosts.md) ·
 [seabed-data-centers](seabed-data-centers.md) ·
+[sovereign-uplink](sovereign-uplink.md) ·
 [cost-math-dollar-a-day](cost-math-dollar-a-day.md) ·
 [stealth-hosting-scavenging](stealth-hosting-scavenging.md) ·
 [compute](compute.md)

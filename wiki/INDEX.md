@@ -278,6 +278,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [SaladCloud](pages/salad.md) | A distributed cloud built from consumer gaming PCs whose owners rent idle GPUs. |
 | [Seabed data centers](pages/seabed-data-centers.md) | A sealed pod on the seabed can run without a person walking the aisle, and the coastal state still owns the bed, the cable landing, and the right… |
 | [Secret Network](pages/secret-network.md) | Cosmos chain whose contracts run in Intel SGX with encrypted state. |
+| [Sovereign uplink](pages/sovereign-uplink.md) | A LEO dish can keep a site online when the local fiber is cut, and the company that flies the satellites can still suspend the account without notice. |
 | [SporeStack (and Slow Servers)](pages/sporestack.md) | The archetypal machine-buyable VPS: fund a token with XMR, BTC or BCH and drive servers through an API reachable over Tor and I2P, with no account. |
 | [Stealth hosting by botnet-style scavenging](pages/stealth-hosting-scavenging.md) | Filling the approaches map row *"B. |
 | [Super Protocol](pages/super-protocol.md) | A confidential AI cloud on TEEs that has pivoted to enterprise and government buyers. |

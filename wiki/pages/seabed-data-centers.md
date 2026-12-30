@@ -51,7 +51,7 @@ The landing. Cut the cable or the shore power and the pod is a pressure vessel w
 
 ## Related
 
-[approaches-physical](approaches-physical.md) · [approaches](approaches.md) · [home-lab-fleets](home-lab-fleets.md) · [mobile-embedded-hosts](mobile-embedded-hosts.md) · [statutory-kill-switch](statutory-kill-switch.md)
+[approaches-physical](approaches-physical.md) · [approaches](approaches.md) · [home-lab-fleets](home-lab-fleets.md) · [mobile-embedded-hosts](mobile-embedded-hosts.md) · [sovereign-uplink](sovereign-uplink.md)
 
 ## Sources
 
