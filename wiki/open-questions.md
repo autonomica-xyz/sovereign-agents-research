@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Open questions (the live backlog)
@@ -75,6 +75,11 @@ topic page + log entry when answered. The 5 structural open problems live in
   `pushed_at` is still 6 Dec. Relay publication of kind `32267`
   was not queried.
   **Re-checked 29 Dec: still draft.** Master tip is still
+  `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
+  28 Dec. `82.md` is still `draft` `optional`. No new NIP file.
+  npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
+  Relay publication of kind `32267` was not queried.
+  **Re-checked 30 Dec: still draft.** Master tip is still
   `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
   28 Dec. `82.md` is still `draft` `optional`. No new NIP file.
   npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
@@ -196,16 +201,17 @@ topic page + log entry when answered. The 5 structural open problems live in
 - Any published 8B hybrid-FHE (local nonlinear + encrypted linear) latency
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
-- confidentialinference.net provider count: **13 providers, 98 models
-  on 29 Dec** (was 96). Homepage hero: **3 attested now**,
-  **1 Tracked separately**. Attestation page: **29/128 verified**
-  (was 29/137), **114/128** hardware+TCB (was 122/137), 87 incomplete
-  (was 94), 2 failed (was 1), 10 unavailable (was 13). The hero's 3 is a
-  provider count. The 29 is a check count. Homepage verified names:
-  Tinfoil, PPQ.AI, Maple. Confidential AI's row is still Failed.
-  NEAR AI's homepage row is still "12 incomplete · 2 unavailable".
-  Prem's row is still Incomplete. Homepage sync line: Dec 28, 2026,
-  07:17 UTC.
+- confidentialinference.net provider count: **13 providers, 97 models
+  on 30 Dec** (was 98). Homepage hero: **2 attested now** (was 3),
+  **1 Tracked separately**. Attestation page: **28/112 verified**
+  (was 29/128), **97/112** hardware+TCB (was 114/128), 71 incomplete
+  (was 87), 2 failed (unchanged), 11 unavailable (was 10). The hero's
+  2 is a provider count. The 28 is a check count. Homepage verified
+  names: PPQ.AI, Maple. Tinfoil's row is "20 verified · 1 incomplete".
+  Confidential AI's row is still Failed. NEAR AI's homepage row is
+  "13 incomplete · 1 unavailable" (was "12 incomplete · 2
+  unavailable"). Prem's row is still Incomplete. Homepage sync line:
+  Dec 29, 2026, 07:17 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Shibboleth open-set rejection: a measured run that names a model
   outside the 15 as unknown, on traffic that did not complete a
@@ -870,6 +876,25 @@ topic page + log entry when answered. The 5 structural open problems live in
   fees or bonding-curve page.** Both pages fetched 27 Dec print no
   SOL figure. The 85 SOL figure is the papers' sample description.
   → [token-issuance-fitness](pages/token-issuance-fitness.md)
+
+## Added 2026-12-30 (rotation, sovereign uplink + watch list)
+
+- P2: **A published uplink account whose only party is an agent's key,
+  that still routes after Starlink suspends every natural-person
+  account at the site.** None found 30 Dec. US terms section 6.6
+  suspends without notice. The software license is personal and
+  revocable.
+  → [sovereign-uplink](pages/sovereign-uplink.md)
+- P3: **Amazon Leo commercial service open, with a country and a
+  price on an Amazon page.** The 19 Dec 2026 launch log still says
+  the team prepares to roll out service. More than 450 satellites
+  deployed is not a service start.
+  → [sovereign-uplink](pages/sovereign-uplink.md)
+- P3: **An English Starlink page that prints a Bonded Gateway or
+  Transit Service price.** The help page sends pricing to an
+  interest form. The marketing routes returned a JavaScript shell.
+  → [sovereign-uplink](pages/sovereign-uplink.md)
+
 
 
 
