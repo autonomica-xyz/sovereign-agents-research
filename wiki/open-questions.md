@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Open questions (the live backlog)
@@ -84,6 +84,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   28 Dec. `82.md` is still `draft` `optional`. No new NIP file.
   npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
   Relay publication of kind `32267` was not queried.
+  **Re-checked 31 Dec: still draft.** Master tip is still
+  `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
+  28 Dec. `82.md` at that commit is still `draft` `optional`.
+  No new NIP file. npack release is still **v0.14.0**.
+  `pushed_at` is still 6 Dec. Relay publication of kind `32267`
+  was not queried.
   → [body-stack](pages/body-stack.md)
 
 ## P2 — affects current bets
@@ -202,16 +208,17 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **13 providers, 97 models
-  on 30 Dec** (was 98). Homepage hero: **2 attested now** (was 3),
-  **1 Tracked separately**. Attestation page: **28/112 verified**
-  (was 29/128), **97/112** hardware+TCB (was 114/128), 71 incomplete
-  (was 87), 2 failed (unchanged), 11 unavailable (was 10). The hero's
-  2 is a provider count. The 28 is a check count. Homepage verified
-  names: PPQ.AI, Maple. Tinfoil's row is "20 verified · 1 incomplete".
-  Confidential AI's row is still Failed. NEAR AI's homepage row is
-  "13 incomplete · 1 unavailable" (was "12 incomplete · 2
-  unavailable"). Prem's row is still Incomplete. Homepage sync line:
-  Dec 29, 2026, 07:17 UTC.
+  on 31 Dec** (unchanged). Homepage hero: **2 attested now**,
+  **1 Tracked separately** (unchanged). Attestation page: **28/131
+  verified** (was 28/112), **118/131** hardware+TCB (was 97/112),
+  93 incomplete (was 71), 2 failed (unchanged), 8 unavailable
+  (was 11). The hero's 2 is a provider count. The 28 is a check
+  count. Homepage verified names: PPQ.AI, Maple. Tinfoil's row is
+  still "20 verified · 1 incomplete". Confidential AI's row is still
+  Failed. NEAR AI's homepage cell is Incomplete; its title says all
+  13 checks are incomplete (was "13 incomplete · 1 unavailable").
+  Prem's full cell was not re-read. Homepage sync line: Dec 30, 2026,
+  07:17 UTC. Attestation page last checked Dec 31, 2026, 02:04:06 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Shibboleth open-set rejection: a measured run that names a model
   outside the 15 as unknown, on traffic that did not complete a
@@ -894,6 +901,27 @@ topic page + log entry when answered. The 5 structural open problems live in
   Transit Service price.** The help page sends pricing to an
   interest form. The marketing routes returned a JavaScript shell.
   → [sovereign-uplink](pages/sovereign-uplink.md)
+
+## Added 2026-12-31 (rotation, state replication + watch list)
+
+- P2: **A published restore that opens only the latest state, whose key
+  is not sealed to the dead host, and that refuses a second copy of
+  the same snapshot.** None found 31 Dec. Firecracker shares memory
+  pages across microVMs and trusts the host. dstack says the operator
+  can restore an earlier valid disk. `sev-snp` and `tdx-seal` keys
+  stay on the current CPU.
+  → [rehydration](pages/rehydration.md)
+- P3: **A millisecond, or a byte example, on the Firecracker snapshot
+  performance section.** Commit e865bee5d6f4 (23 Dec 2026) says create
+  and resume depend on memory size, vCPU count, and device count, and
+  prints neither figure. "Very fast" is not a number.
+  → [rehydration](pages/rehydration.md)
+- P3: **A HyperBEAM process-snapshot cost or restore time on a page
+  that is not a name-system homepage.** The process-device URL
+  redirected to the ArNS homepage on 31 Dec. The 25 Nov 2025 intro
+  page claims continuation and prints no clock and no price.
+  → [rehydration](pages/rehydration.md)
+
 
 
 
