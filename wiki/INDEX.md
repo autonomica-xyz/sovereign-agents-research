@@ -104,7 +104,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Stable onion address](pages/onion-service-stability.md) | A .onion that stays findable is a production name. |
 | [Open-endedness and artificial life](pages/open-endedness.md) | Open-endedness is evolution that keeps producing new, more capable forms instead of converging. |
 | [Distributed physical key shards](pages/physical-key-shards.md) | Splitting a key across buildings is a production cold backup for a human, and it is not an agent signing organ. |
-| [Rehydration (restoring the organism on a new body)](pages/rehydration.md) | Rehydration is booting the organism on a fresh host and restoring its state and keys, so the death of any one machine is not the death of the… |
+| [Rehydration (restoring the organism on a new body)](pages/rehydration.md) | A host can resume a microVM from a snapshot it trusts, and a blob store can keep the bytes. Key release onto a new boot does not prove the disk is the latest one. |
 | [Remote attestation](pages/remote-attestation.md) | A signed report from the hardware stating what code runs inside a TEE and at what patch level. |
 | [Resurrection from archives](pages/resurrection-from-archives.md) | A frozen program can already be clicked back to life, and a character card can reload a persona. |
 | [Rollback protection](pages/rollback-protection.md) | An attacker who controls a host can restart an enclave from an old sealed snapshot, replaying a state in which the organism still had money or a… |

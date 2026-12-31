@@ -2,7 +2,7 @@
 title: "Drive 1: Survive"
 status: stable
 sources: [docs/state-of-the-art.md, docs/research-notes.md]
-updated: 2026-12-23
+updated: 2026-12-31
 ---
 
 # Drive 1: Survive — persistence, key continuity, self-repair
@@ -19,7 +19,7 @@ organism's attested code.**
 - Walrus + Seal: ciphertext on Walrus; t-of-n key servers release keys only
   when an on-chain Move policy passes.
 - Rollback protection: ROTE, Narrator (~6k updates/s), Nimble (OSDI 23).
-- Maturity: storage is production; rollback-safe rehydration is research/prototype.
+- Maturity split, 31 Dec 2026: a host-trusted microVM resume and erasure-coded bytes are `production`; key release onto a disk the operator can roll back is `production` as keys and `research` as the latest state; a relay state event is a proposal; an agent-sole latest-state boot is `theory`. → [rehydration](rehydration.md)
 
 ## 1b. Key continuity (the self)
 - NEAR Chain Signatures: MPC in TEEs, 11-of-17 on mainnet.
