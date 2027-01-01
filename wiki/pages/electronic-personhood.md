@@ -116,7 +116,7 @@ resort. A prohibition does not seize keys. It refuses the name.
 
 ## Related
 
-[legal-personhood](legal-personhood.md) · [ai-personhood-bans](ai-personhood-bans.md) · [approaches-legal](approaches-legal.md) · [delaware-aic-act](delaware-aic-act.md) · [purpose-trust-endowment](purpose-trust-endowment.md) · [california-december-2026-bills](california-december-2026-bills.md)
+[legal-personhood](legal-personhood.md) · [ai-personhood-bans](ai-personhood-bans.md) · [approaches-legal](approaches-legal.md) · [in-rem](in-rem.md) · [delaware-aic-act](delaware-aic-act.md) · [purpose-trust-endowment](purpose-trust-endowment.md) · [california-december-2026-bills](california-december-2026-bills.md)
 
 ## Sources
 

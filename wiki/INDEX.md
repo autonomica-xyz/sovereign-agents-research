@@ -104,7 +104,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Stable onion address](pages/onion-service-stability.md) | A .onion that stays findable is a production name. |
 | [Open-endedness and artificial life](pages/open-endedness.md) | Open-endedness is evolution that keeps producing new, more capable forms instead of converging. |
 | [Distributed physical key shards](pages/physical-key-shards.md) | Splitting a key across buildings is a production cold backup for a human, and it is not an agent signing organ. |
-| [Rehydration (restoring the organism on a new body)](pages/rehydration.md) | A host can resume a microVM from a snapshot it trusts, and a blob store can keep the bytes. Key release onto a new boot does not prove the disk is the latest one. |
+| [Rehydration (restoring the organism on a new body)](pages/rehydration.md) | A host can resume a microVM from a snapshot it trusts, and a blob store can keep the bytes. |
 | [Remote attestation](pages/remote-attestation.md) | A signed report from the hardware stating what code runs inside a TEE and at what patch level. |
 | [Resurrection from archives](pages/resurrection-from-archives.md) | A frozen program can already be clicked back to life, and a character card can reload a persona. |
 | [Rollback protection](pages/rollback-protection.md) | An attacker who controls a host can restart an enclave from an old sealed snapshot, replaying a state in which the organism still had money or a… |
@@ -230,7 +230,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Compute sources
 
-49 pages.
+50 pages.
 
 | Page | Gist |
 |---|---|
@@ -451,7 +451,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Legal wrappers (as survival tools)
 
-14 pages.
+15 pages.
 
 | Page | Gist |
 |---|---|
@@ -461,6 +461,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Cayman foundation company (2017)](pages/cayman-foundation-company.md) | Under the Cayman Islands' Foundation Companies Law 2017, a foundation company can have **no members** if its constitution allows it, as long as it… |
 | [Delaware Artificial Intelligence Company (AIC) Act (draft, 2026)](pages/delaware-aic-act.md) | A June 2026 draft in Delaware would create an "Artificial Intelligence Company": a perpetual entity that can sue, contract and hold property,… |
 | [Electronic personhood](pages/electronic-personhood.md) | No statute read grants an AI the status of a legal person. |
+| [In rem — the object as defendant](pages/in-rem.md) | A United States court can arrest a skeleton, or approximately 127,271 bitcoin, and name the thing as the defendant. |
 | [Legal personhood and wrappers: the organism's view](pages/legal-personhood.md) | No statute grants an AI the status of a legal person. |
 | [Marshall Islands DAO LLC (2022)](pages/marshall-islands-dao-llc.md) | The Republic of the Marshall Islands' Decentralized Autonomous Organization Act 2022 (P.L. |
 | [Legal secrecy (privileged wrappers)](pages/privileged-wrappers.md) | Privilege does not make an agent's state unreadable. |

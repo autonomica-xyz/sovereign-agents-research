@@ -2,7 +2,7 @@
 title: "Legal, political and social existence paths"
 status: seed
 sources: []
-updated: 2026-12-26
+updated: 2027-01-01
 ---
 
 # Legal, political and social existence paths
@@ -386,3 +386,11 @@ clause (OJ C 252/239) asks the Commission to explore a status
 responsibility with a human. Utah §63G-32-102 (1 May 2024) and
 Tennessee Public Chapter 781 (signed 23 April 2026) prohibit the
 grant. Tennessee still counts a corporation as a person.
+
+## In rem (cell filled 2027-01-01, legal axis)
+
+Synthesis: [in-rem](in-rem.md). The caption names the skeleton, or
+approximately 127,271 bitcoin, as the defendant. The plaintiff is the
+United States. A person files the claim. Default, before issue joined,
+is not the thing acting. The raw bullet's "primary legal actors"
+reading is the caption, not a grant.
