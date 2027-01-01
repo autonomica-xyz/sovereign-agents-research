@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Open questions (the live backlog)
@@ -85,6 +85,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   npack release is still **v0.14.0**. `pushed_at` is still 6 Dec.
   Relay publication of kind `32267` was not queried.
   **Re-checked 31 Dec: still draft.** Master tip is still
+  `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
+  28 Dec. `82.md` at that commit is still `draft` `optional`.
+  No new NIP file. npack release is still **v0.14.0**.
+  `pushed_at` is still 6 Dec. Relay publication of kind `32267`
+  was not queried.
+  **Re-checked 1 Jan: still draft.** Master tip is still
   `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
   28 Dec. `82.md` at that commit is still `draft` `optional`.
   No new NIP file. npack release is still **v0.14.0**.
@@ -208,17 +214,17 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **13 providers, 97 models
-  on 31 Dec** (unchanged). Homepage hero: **2 attested now**,
-  **1 Tracked separately** (unchanged). Attestation page: **28/131
-  verified** (was 28/112), **118/131** hardware+TCB (was 97/112),
-  93 incomplete (was 71), 2 failed (unchanged), 8 unavailable
-  (was 11). The hero's 2 is a provider count. The 28 is a check
+  on 1 Jan** (unchanged). Homepage hero: **2 attested now**,
+  **1 Tracked separately** (unchanged). Attestation page: **28/138
+  verified** (was 28/131), **120/138** hardware+TCB (was 118/131),
+  95 incomplete (was 93), 1 failed (was 2), 14 unavailable
+  (was 8). The hero's 2 is a provider count. The 28 is a check
   count. Homepage verified names: PPQ.AI, Maple. Tinfoil's row is
   still "20 verified · 1 incomplete". Confidential AI's row is still
-  Failed. NEAR AI's homepage cell is Incomplete; its title says all
-  13 checks are incomplete (was "13 incomplete · 1 unavailable").
-  Prem's full cell was not re-read. Homepage sync line: Dec 30, 2026,
-  07:17 UTC. Attestation page last checked Dec 31, 2026, 02:04:06 UTC.
+  Failed. NEAR AI's homepage cell is Incomplete; its title still
+  says all 13 checks are incomplete. Prem's full cell was not
+  re-read. Homepage sync line: Dec 31, 2026, 07:17 UTC. Attestation
+  page last checked Jan 1, 2027, 02:04:19 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Shibboleth open-set rejection: a measured run that names a model
   outside the 15 as unknown, on traffic that did not complete a
@@ -921,6 +927,23 @@ topic page + log entry when answered. The 5 structural open problems live in
   redirected to the ArNS homepage on 31 Dec. The 25 Nov 2025 intro
   page claims continuation and prints no clock and no price.
   → [rehydration](pages/rehydration.md)
+
+## Added 2027-01-01 (rotation, in rem + watch list)
+
+- P2: **A statute or judgment that gives the res capacity to sue, to
+  contract, or to take title in its own name.** None found 1 Jan. Rule
+  G(5) and 18 U.S.C. §983 say a person files the claim. The skeleton
+  caption and the 127,271-bitcoin caption are seizures.
+  → [in-rem](pages/in-rem.md)
+- P2: **A claim in a federal in rem forfeiture that a key files, signed
+  under penalty of perjury, with no natural person as the claimant.**
+  None found 1 Jan.
+  → [in-rem](pages/in-rem.md)
+- P3: **The default judgment in 1:12-cv-04760, document 41.** The PDF
+  returned 403 on 1 Jan. The docket disposition is judgment on default,
+  terminated 13 February 2013. What the judgment recites was not read.
+  → [in-rem](pages/in-rem.md)
+
 
 
 
