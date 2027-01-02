@@ -1,6 +1,6 @@
 ---
 title: Open questions — research backlog
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Open questions (the live backlog)
@@ -91,6 +91,12 @@ topic page + log entry when answered. The 5 structural open problems live in
   `pushed_at` is still 6 Dec. Relay publication of kind `32267`
   was not queried.
   **Re-checked 1 Jan: still draft.** Master tip is still
+  `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
+  28 Dec. `82.md` at that commit is still `draft` `optional`.
+  No new NIP file. npack release is still **v0.14.0**.
+  `pushed_at` is still 6 Dec. Relay publication of kind `32267`
+  was not queried.
+  **Re-checked 2 Jan: still draft.** Master tip is still
   `8b67ed190132` (27 Dec 14:38 UTC). No commit on master since
   28 Dec. `82.md` at that commit is still `draft` `optional`.
   No new NIP file. npack release is still **v0.14.0**.
@@ -214,17 +220,19 @@ topic page + log entry when answered. The 5 structural open problems live in
   measurement, or a commercial provider selling FHE/hybrid-FHE 8B inference.
   → [crypto](pages/approaches-crypto.md)
 - confidentialinference.net provider count: **13 providers, 97 models
-  on 1 Jan** (unchanged). Homepage hero: **2 attested now**,
-  **1 Tracked separately** (unchanged). Attestation page: **28/138
-  verified** (was 28/131), **120/138** hardware+TCB (was 118/131),
-  95 incomplete (was 93), 1 failed (was 2), 14 unavailable
-  (was 8). The hero's 2 is a provider count. The 28 is a check
+  on 2 Jan** (unchanged). Homepage hero: **2 attested now**,
+  **1 Tracked separately** (unchanged). Attestation page: **28/137
+  verified** (was 28/138), **120/137** hardware+TCB (was 120/138),
+  95 incomplete (unchanged), 1 failed (unchanged), 13 unavailable
+  (was 14). The hero's 2 is a provider count. The 28 is a check
   count. Homepage verified names: PPQ.AI, Maple. Tinfoil's row is
   still "20 verified · 1 incomplete". Confidential AI's row is still
-  Failed. NEAR AI's homepage cell is Incomplete; its title still
-  says all 13 checks are incomplete. Prem's full cell was not
-  re-read. Homepage sync line: Dec 31, 2026, 07:17 UTC. Attestation
-  page last checked Jan 1, 2027, 02:04:19 UTC.
+  Failed. NEAR AI's homepage cell is Incomplete. The provider page
+  no longer says all 13 checks are incomplete. The sentence read on
+  2 Jan: all 13 models returned fresh TEE hardware evidence, and the
+  expected workload is not proven. Prem's full cell was not
+  re-read. Homepage sync line: Jan 1, 2027, 07:17 UTC. Attestation
+  page last checked Jan 2, 2027, 02:00:33 UTC.
   → [privacy-organ](pages/privacy-organ.md)
 - Shibboleth open-set rejection: a measured run that names a model
   outside the 15 as unknown, on traffic that did not complete a
@@ -943,6 +951,18 @@ topic page + log entry when answered. The 5 structural open problems live in
   returned 403 on 1 Jan. The docket disposition is judgment on default,
   terminated 13 February 2013. What the judgment recites was not read.
   → [in-rem](pages/in-rem.md)
+
+## Added 2027-01-02 (rotation, emergence from agent economies + watch list)
+
+- P2: **A public soul row that names a parent, where the child kept
+  executing for 30 days on market flow and no player collected it.**
+  Not in the 2 Jan list or profile schema. The scout rule is 3.50 USDC
+  of subscription surplus. Job revenue does not enter that budget.
+  → [emergence-from-agent-economies](pages/emergence-from-agent-economies.md)
+- P3: **A census, or a price, in Tomasev et al. (arXiv:2509.10147).**
+  The 12 Sep 2025 paper describes an accidental permeable sandbox and
+  prints neither.
+  → [emergence-from-agent-economies](pages/emergence-from-agent-economies.md)
 
 
 
