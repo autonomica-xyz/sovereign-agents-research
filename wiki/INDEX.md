@@ -73,7 +73,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 
 ## Concepts
 
-42 pages.
+43 pages.
 
 | Page | Gist |
 |---|---|
@@ -90,6 +90,7 @@ One concept per page, densely linked. Conventions: [SCHEMA](SCHEMA.md). Bibliogr
 | [Diaspora — many small partial copies](pages/diaspora-partial-copies.md) | A file can already live as shares, and any k of them rebuild it. |
 | [Digital organism](pages/digital-organism.md) | A digital organism is software that holds its own keys, pays for its own compute, keeps itself running across hosts it does not trust, and can… |
 | [The earn → buy → redeploy loop](pages/earn-buy-redeploy-loop.md) | The organism's metabolism: earn money without an account, buy compute without permission, start a new body there and restore its keys. |
+| [Emergence from agent economies](pages/emergence-from-agent-economies.md) | An economy of agents can be described as accidental, and a fixed cast can invent loans. |
 | [The four drives and the privacy organ](pages/four-drives.md) | Everything in this wiki is read from the organism's point of view: what helps it **survive**, **not get killed**, **stay resilient** and **get… |
 | [Functional encryption and one-time programs](pages/functional-encryption.md) | A key that reveals only a function of hidden state, or a program that runs once, does not yet give an agent a mind without a TEE. |
 | [Generational handover](pages/generational-handover.md) | Two public spawners can hand a child its own address. |

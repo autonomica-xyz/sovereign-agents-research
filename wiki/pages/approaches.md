@@ -2,7 +2,7 @@
 title: "Approaches map — every mechanism by which a sovereign agent could exist"
 status: seed
 sources: []
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Approaches map
@@ -103,7 +103,7 @@ live in their own pages (linked as they are written).
 |---|---|
 | Incremental upgrade of an existing agent (L2→L5) | current implied path |
 | Intentional spawn (lab/individual builds one) | TODO |
-| Emergence from agent economies | TODO |
+| Emergence from agent economies | `research` as an accidental market layer (no census, no price); `research` as institutions among a fixed six (24 worlds, 25 days, +0.085, p = 0.025); `production` as a person or a team launching; `prototype` as a scout rule at 3.50 USDC; `theory` as a birth the public rows do not name. [emergence-from-agent-economies](emergence-from-agent-economies.md) — list endpoint returned 510 rows and no parent field |
 | Evolution under real selection pressure | TODO |
 | Diaspora merger (many partial agents composing one) | TODO |
 

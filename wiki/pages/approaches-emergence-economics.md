@@ -2,7 +2,7 @@
 title: "Emergence and economics: sovereignty produced endogenously"
 status: seed
 sources: []
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 # Emergence and economics: sovereignty produced endogenously
@@ -92,3 +92,14 @@ Graduation in the measured month (1 Sep–1 Oct 2025) was about 0.63%
 stopped and `breedingCount` 0. Agent-sole rent is `theory`. Write-up:
 [token-issuance-fitness](token-issuance-fitness.md). The raw findings
 above are unchanged.
+
+## Cell filled 2 Jan 2027 — emergence from agent economies
+
+An accidental economy is a description, and a fixed cast can invent
+loans. Neither mints a new agent. Zhang and Shang set six agents in
+each of 24 worlds. Soul.Markets publishes a scout spawn at 3.50 USDC
+of subscription surplus, and job revenue does not enter that budget.
+The list endpoint on 2 Jan returned 510 rows and no parent field.
+Agent-sole birth is `theory`. Write-up:
+[emergence-from-agent-economies](emergence-from-agent-economies.md).
+The raw findings above are unchanged.

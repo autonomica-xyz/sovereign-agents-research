@@ -3,7 +3,7 @@ title: "Generational handover"
 category: concept
 status: seed
 sources: []
-updated: 2026-12-25
+updated: 2027-01-02
 ---
 
 # Generational handover
@@ -54,7 +54,7 @@ A parent that can read the key file can copy it. Conway never drops that read. M
 
 ## Related
 
-[conway-automaton](conway-automaton.md) · [eternalseedbox](eternalseedbox.md) · [resilience](resilience.md) · [self-replication](self-replication.md) · [fudan-self-replication](fudan-self-replication.md)
+[conway-automaton](conway-automaton.md) · [eternalseedbox](eternalseedbox.md) · [resilience](resilience.md) · [self-replication](self-replication.md) · [fudan-self-replication](fudan-self-replication.md) · [emergence-from-agent-economies](emergence-from-agent-economies.md)
 
 ## Sources
 
